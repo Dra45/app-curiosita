@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Qual è stato il primo lungometraggio della storia interamente realizzato in computer grafica (CGI)?",
       "opzioni": [
-        "Charlie bit my finger",
-        "Hello World",
-        "Evolution of Dance",
-        "Me at the zoo"
+        "A Bug's Life",
+        "Toy Story - Il mondo dei giocattoli",
+        "Shrek",
+        "Monsters & Co."
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "Toy Story - Il mondo dei giocattoli"
     },
     {
-      "domanda": "Da cosa è composto in realtà l'iconico 'codice verde' che scorre all'inizio del film Matrix?",
+      "domanda": "Quale animale è celebre per essere l'unico al mondo a produrre feci a forma di cubo?",
       "opzioni": [
-        "Estratti di poesie giapponesi tradizionali",
-        "Coordinate geografiche di Tokio",
-        "Ricette per il sushi scannerizzate da un libro di cucina",
-        "Stringhe di codice di programmazione C++"
-      ],
-      "risposta_corretta": "Ricette per il sushi scannerizzate da un libro di cucina"
-    },
-    {
-      "domanda": "Quale tra questi animali è l'unico al mondo a produrre feci di forma perfettamente cubica?",
-      "opzioni": [
+        "Il vombato",
+        "L'ornitorinco",
         "Il capibara",
-        "Il diavolo della Tasmania",
-        "Il koala",
-        "Il vombato"
+        "Il pangolino"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Contrariamente a quanto si possa pensare, quale Paese al mondo possiede il maggior numero di isole in assoluto (oltre 260.000)?",
+      "domanda": "Alla fine degli anni '80, quale famosa azienda di bevande divenne temporaneamente posseditrice della sesta flotta di sottomarini militari più grande al mondo grazie a un accordo commerciale con l'URSS?",
       "opzioni": [
-        "La Grecia",
-        "La Svezia",
-        "L'Indonesia",
-        "Le Filippine"
+        "Coca-Cola",
+        "Pepsi",
+        "Red Bull",
+        "Monster Energy"
       ],
-      "risposta_corretta": "La Svezia"
+      "risposta_corretta": "Pepsi"
     },
     {
-      "domanda": "La guerra più breve della storia, combattuta nel 1896, è durata meno di un'ora. Tra chi è stata combattuta?",
+      "domanda": "Perché la Torre Eiffel durante l'estate diventa più alta fino a 15 centimetri rispetto all'inverno?",
       "opzioni": [
-        "Regno Unito e Zanzibar",
-        "Olanda e Inghilterra",
-        "Francia e Spagna",
-        "Stati Uniti e Messico"
+        "Per la dilatazione termica del ferro dovuta al calore",
+        "Per un meccanismo idraulico antiterremoto",
+        "Per l'aumento della pressione atmosferica estiva",
+        "Per il peso dei turisti che si concentrano in cima"
       ],
-      "risposta_corretta": "Regno Unito e Zanzibar"
+      "risposta_corretta": "Per la dilatazione termica del ferro dovuta al calore"
     },
     {
-      "domanda": "La famosa plastica con le bolle per gli imballaggi (Bubble Wrap) fu inventata nel 1957 con un intento del tutto diverso. Quale?",
+      "domanda": "Qual è stato il primo video musicale nella storia di YouTube a superare la soglia di un miliardo di visualizzazioni?",
       "opzioni": [
-        "Come isolante termico per serre",
-        "Come carta da parati lavabile in 3D",
-        "Come superficie ammortizzante per palestra",
-        "Come supporto galleggiante per le barche"
+        "Baby di Justin Bieber",
+        "Shape of You di Ed Sheeran",
+        "Despacito di Luis Fonsi",
+        "Gangnam Style di PSY"
       ],
-      "risposta_corretta": "Come carta da parati lavabile in 3D"
+      "risposta_corretta": "Gangnam Style di PSY"
+    },
+    {
+      "domanda": "Quale nazione al mondo possiede il maggior numero di fusi orari (ben 12), considerando anche tutti i suoi territori d'oltremare?",
+      "opzioni": [
+        "La Russia",
+        "La Francia",
+        "Gli Stati Uniti",
+        "Il Regno Unito"
+      ],
+      "risposta_corretta": "La Francia"
     }
   ]
 }
