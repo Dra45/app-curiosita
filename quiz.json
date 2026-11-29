@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Per quale motivo l'iconico vestito verde di Versace indossato da Jennifer Lopez ai Grammy del 2000 ha fatto la storia della tecnologia?",
+      "domanda": "Quale animale della fauna australiana è famoso per produrre feci dalla singolare forma a cubo perfetto?",
       "opzioni": [
-        "Ha ispirato la creazione di Google Immagini",
-        "Ha spinto alla nascita di Amazon Fashion",
-        "È stato il primo post virale su Instagram",
-        "Ha fatto crollare i server di Yahoo"
+        "Vombato (Wombat)",
+        "Ornitorinco",
+        "Koala",
+        "Diavolo della Tasmania"
       ],
-      "risposta_corretta": "Ha ispirato la creazione di Google Immagini"
+      "risposta_corretta": "Vombato (Wombat)"
     },
     {
-      "domanda": "Quale tra questi animali è famoso per produrre deiezioni di forma perfettamente cubica?",
+      "domanda": "Qual è stato il primissimo prodotto in assoluto ad essere scansionato con un codice a barre alla cassa di un supermercato nel 1974?",
       "opzioni": [
-        "Il vombato",
-        "Il koala",
-        "Il capibara",
-        "Il diavolo della Tasmania"
+        "Una confezione di corn flakes",
+        "Una bottiglia di latte",
+        "Una lattina di Coca-Cola",
+        "Un pacchetto di gomme da masticare"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Un pacchetto di gomme da masticare"
     },
     {
-      "domanda": "Da dove proviene in realtà il celebre 'codice verde' a cascata che si vede all'inizio del film Matrix?",
+      "domanda": "In quasi tutti i film d'animazione Pixar compare il codice 'A113'. A cosa fa riferimento questo celebre Easter Egg?",
       "opzioni": [
-        "Da spartiti musicali di musica classica tradotti in simboli",
-        "Da ricette di sushi scannerizzate da un libro di cucina giapponese",
-        "Da un algoritmo crittografico della CIA",
-        "Da righe di codice di un vecchio sistema operativo IBM"
+        "Alla data di fondazione della Pixar (11 marzo)",
+        "All'indirizzo della sede storica degli studi a Emeryville",
+        "Al numero dell'aula universitaria dove hanno studiato molti animatori",
+        "Al numero del primo server usato per il rendering di Toy Story"
       ],
-      "risposta_corretta": "Da ricette di sushi scannerizzate da un libro di cucina giapponese"
+      "risposta_corretta": "Al numero dell'aula universitaria dove hanno studiato molti animatori"
     },
     {
-      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro e costoso che i ricchi lo 'affittavano' per una serata solo per sfoggiarlo ai party come simbolo di prestigio?",
+      "domanda": "Come si chiama il punto dell'oceano più lontano da qualsiasi terra emersa, noto per essere il 'cimitero' spaziale dove vengono fatte precipitare le stazioni spaziali dismesse?",
       "opzioni": [
-        "Il frutto della passione",
-        "L'avocado",
-        "L'ananas",
-        "Il mango"
+        "Abisso Challenger",
+        "Punto Nemo",
+        "Fossa delle Marianne",
+        "Triangolo delle Bermuda"
       ],
-      "risposta_corretta": "L'ananas"
+      "risposta_corretta": "Punto Nemo"
     },
     {
-      "domanda": "Qual è l'unico Paese al mondo il cui territorio si estende in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
+      "domanda": "Per quale motivo pratico il celebre personaggio dei videogiochi Super Mario è stato disegnato con cappello e baffi nel suo gioco d'esordio?",
       "opzioni": [
-        "Brasile",
-        "Indonesia",
-        "Kiribati",
-        "Regno Unito"
+        "Per evitare di dover animare i capelli e le labbra con i pochi pixel disponibili",
+        "Perché era la divisa tipica degli idraulici di New York negli anni '80",
+        "Per un omaggio al creatore Shigeru Miyamoto",
+        "Per distinguerlo più facilmente dal fratello Luigi"
       ],
-      "risposta_corretta": "Kiribati"
+      "risposta_corretta": "Per evitare di dover animare i capelli e le labbra con i pochi pixel disponibili"
     },
     {
-      "domanda": "Qual è stato il soggetto del primissimo video mai caricato su YouTube nel 2005?",
+      "domanda": "Quale unico alimento naturale è noto per non andare mai a male, al punto che gli archeologi ne hanno trovato barattoli ancora commestibili nelle tombe degli antichi egizi?",
       "opzioni": [
-        "Uno dei fondatori davanti alla gabbia degli elefanti allo zoo",
-        "Il retroscena del concerto di una band rock",
-        "Un breve sketch comico girato in una stanza universitaria",
-        "Un gatto che suona la tastiera"
+        "Il sciroppo d'acero",
+        "Il miele",
+        "L'olio d'oliva",
+        "Il riso basmati"
       ],
-      "risposta_corretta": "Uno dei fondatori davanti alla gabbia degli elefanti allo zoo"
+      "risposta_corretta": "Il miele"
     }
   ]
 }
