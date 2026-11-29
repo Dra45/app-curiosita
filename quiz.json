@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primo lungometraggio della storia interamente realizzato in computer grafica (CGI)?",
+      "domanda": "Per quale motivo l'iconico vestito verde di Versace indossato da Jennifer Lopez ai Grammy del 2000 ha fatto la storia della tecnologia?",
       "opzioni": [
-        "A Bug's Life",
-        "Toy Story - Il mondo dei giocattoli",
-        "Shrek",
-        "Monsters & Co."
+        "Ha ispirato la creazione di Google Immagini",
+        "Ha spinto alla nascita di Amazon Fashion",
+        "È stato il primo post virale su Instagram",
+        "Ha fatto crollare i server di Yahoo"
       ],
-      "risposta_corretta": "Toy Story - Il mondo dei giocattoli"
+      "risposta_corretta": "Ha ispirato la creazione di Google Immagini"
     },
     {
-      "domanda": "Quale animale è celebre per essere l'unico al mondo a produrre feci a forma di cubo?",
+      "domanda": "Quale tra questi animali è famoso per produrre deiezioni di forma perfettamente cubica?",
       "opzioni": [
         "Il vombato",
-        "L'ornitorinco",
+        "Il koala",
         "Il capibara",
-        "Il pangolino"
+        "Il diavolo della Tasmania"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Alla fine degli anni '80, quale famosa azienda di bevande divenne temporaneamente posseditrice della sesta flotta di sottomarini militari più grande al mondo grazie a un accordo commerciale con l'URSS?",
+      "domanda": "Da dove proviene in realtà il celebre 'codice verde' a cascata che si vede all'inizio del film Matrix?",
       "opzioni": [
-        "Coca-Cola",
-        "Pepsi",
-        "Red Bull",
-        "Monster Energy"
+        "Da spartiti musicali di musica classica tradotti in simboli",
+        "Da ricette di sushi scannerizzate da un libro di cucina giapponese",
+        "Da un algoritmo crittografico della CIA",
+        "Da righe di codice di un vecchio sistema operativo IBM"
       ],
-      "risposta_corretta": "Pepsi"
+      "risposta_corretta": "Da ricette di sushi scannerizzate da un libro di cucina giapponese"
     },
     {
-      "domanda": "Perché la Torre Eiffel durante l'estate diventa più alta fino a 15 centimetri rispetto all'inverno?",
+      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro e costoso che i ricchi lo 'affittavano' per una serata solo per sfoggiarlo ai party come simbolo di prestigio?",
       "opzioni": [
-        "Per la dilatazione termica del ferro dovuta al calore",
-        "Per un meccanismo idraulico antiterremoto",
-        "Per l'aumento della pressione atmosferica estiva",
-        "Per il peso dei turisti che si concentrano in cima"
+        "Il frutto della passione",
+        "L'avocado",
+        "L'ananas",
+        "Il mango"
       ],
-      "risposta_corretta": "Per la dilatazione termica del ferro dovuta al calore"
+      "risposta_corretta": "L'ananas"
     },
     {
-      "domanda": "Qual è stato il primo video musicale nella storia di YouTube a superare la soglia di un miliardo di visualizzazioni?",
+      "domanda": "Qual è l'unico Paese al mondo il cui territorio si estende in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
       "opzioni": [
-        "Baby di Justin Bieber",
-        "Shape of You di Ed Sheeran",
-        "Despacito di Luis Fonsi",
-        "Gangnam Style di PSY"
+        "Brasile",
+        "Indonesia",
+        "Kiribati",
+        "Regno Unito"
       ],
-      "risposta_corretta": "Gangnam Style di PSY"
+      "risposta_corretta": "Kiribati"
     },
     {
-      "domanda": "Quale nazione al mondo possiede il maggior numero di fusi orari (ben 12), considerando anche tutti i suoi territori d'oltremare?",
+      "domanda": "Qual è stato il soggetto del primissimo video mai caricato su YouTube nel 2005?",
       "opzioni": [
-        "La Russia",
-        "La Francia",
-        "Gli Stati Uniti",
-        "Il Regno Unito"
+        "Uno dei fondatori davanti alla gabbia degli elefanti allo zoo",
+        "Il retroscena del concerto di una band rock",
+        "Un breve sketch comico girato in una stanza universitaria",
+        "Un gatto che suona la tastiera"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Uno dei fondatori davanti alla gabbia degli elefanti allo zoo"
     }
   ]
 }
