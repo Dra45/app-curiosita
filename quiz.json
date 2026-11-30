@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale animale della fauna australiana è famoso per produrre feci dalla singolare forma a cubo perfetto?",
+      "domanda": "Quale famoso effetto sonoro cinematografico, registrato negli anni '50, è diventato un celebre \"inside joke\" inserito in centinaia di film come Star Wars, Indiana Jones e Il Signore degli Anelli?",
       "opzioni": [
-        "Vombato (Wombat)",
-        "Ornitorinco",
+        "Il ruggito del T-Rex",
+        "Il soffio del drago",
+        "Il fischio del treno",
+        "L'Urlo di Wilhelm"
+      ],
+      "risposta_corretta": "L'Urlo di Wilhelm"
+    },
+    {
+      "domanda": "Da dove deriva il curioso nome della tecnologia wireless \"Bluetooth\", sviluppata alla fine degli anni '90?",
+      "opzioni": [
+        "Da un re vichingo del X secolo famoso per il suo dente scuro",
+        "Dall'acronimo dei cognomi dei tre ingegneri inventori",
+        "Da una citazione di un famoso libro di fantascienza",
+        "Dal colore del LED del primo prototipo funzionante"
+      ],
+      "risposta_corretta": "Da un re vichingo del X secolo famoso per il suo dente scuro"
+    },
+    {
+      "domanda": "Nel 1932, l'esercito australiano fu ingaggiato in una bizzarra operazione militare ufficiale per contenere la popolazione di quali animali, finendo incredibilmente battuto?",
+      "opzioni": [
+        "Dingo selvatici",
+        "Canguri rossi",
         "Koala",
-        "Diavolo della Tasmania"
+        "Emu"
       ],
-      "risposta_corretta": "Vombato (Wombat)"
+      "risposta_corretta": "Emu"
     },
     {
-      "domanda": "Qual è stato il primissimo prodotto in assoluto ad essere scansionato con un codice a barre alla cassa di un supermercato nel 1974?",
+      "domanda": "Quale nazione al mondo detiene il record per il maggior numero di isole all'interno del proprio territorio (oltre 220.000)?",
       "opzioni": [
-        "Una confezione di corn flakes",
-        "Una bottiglia di latte",
-        "Una lattina di Coca-Cola",
-        "Un pacchetto di gomme da masticare"
+        "Grecia",
+        "Filippine",
+        "Svezia",
+        "Indonesia"
       ],
-      "risposta_corretta": "Un pacchetto di gomme da masticare"
+      "risposta_corretta": "Svezia"
     },
     {
-      "domanda": "In quasi tutti i film d'animazione Pixar compare il codice 'A113'. A cosa fa riferimento questo celebre Easter Egg?",
+      "domanda": "Il vombato, un simpatico marsupiale australiano, possiede una caratteristica unica nel regno animale che evita alle sue marcature territoriali di rotolare via. Quale?",
       "opzioni": [
-        "Alla data di fondazione della Pixar (11 marzo)",
-        "All'indirizzo della sede storica degli studi a Emeryville",
-        "Al numero dell'aula universitaria dove hanno studiato molti animatori",
-        "Al numero del primo server usato per il rendering di Toy Story"
+        "Le sue zampe posteriori sono orientate all'indietro",
+        "Le sue impronte sono del tutto identiche a quelle umane",
+        "Le sue feci hanno una forma cubica",
+        "La sua pelle cambia colore in base alla temperatura"
       ],
-      "risposta_corretta": "Al numero dell'aula universitaria dove hanno studiato molti animatori"
+      "risposta_corretta": "Le sue feci hanno una forma cubica"
     },
     {
-      "domanda": "Come si chiama il punto dell'oceano più lontano da qualsiasi terra emersa, noto per essere il 'cimitero' spaziale dove vengono fatte precipitare le stazioni spaziali dismesse?",
+      "domanda": "Alla fine degli anni '80, per quale incredibile motivo la PepsiCo divenne temporaneamente proprietaria della sesta flotta militare sottomarina più grande al mondo?",
       "opzioni": [
-        "Abisso Challenger",
-        "Punto Nemo",
-        "Fossa delle Marianne",
-        "Triangolo delle Bermuda"
+        "Fu una trovata pubblicitaria per un concorso a premi",
+        "Accettò navi da guerra e sottomarini dall'URSS come pagamento",
+        "Finanziò una spedizione militare per la ricerca di relitti",
+        "Per proteggere le sue navi commerciali dai pirati"
       ],
-      "risposta_corretta": "Punto Nemo"
-    },
-    {
-      "domanda": "Per quale motivo pratico il celebre personaggio dei videogiochi Super Mario è stato disegnato con cappello e baffi nel suo gioco d'esordio?",
-      "opzioni": [
-        "Per evitare di dover animare i capelli e le labbra con i pochi pixel disponibili",
-        "Perché era la divisa tipica degli idraulici di New York negli anni '80",
-        "Per un omaggio al creatore Shigeru Miyamoto",
-        "Per distinguerlo più facilmente dal fratello Luigi"
-      ],
-      "risposta_corretta": "Per evitare di dover animare i capelli e le labbra con i pochi pixel disponibili"
-    },
-    {
-      "domanda": "Quale unico alimento naturale è noto per non andare mai a male, al punto che gli archeologi ne hanno trovato barattoli ancora commestibili nelle tombe degli antichi egizi?",
-      "opzioni": [
-        "Il sciroppo d'acero",
-        "Il miele",
-        "L'olio d'oliva",
-        "Il riso basmati"
-      ],
-      "risposta_corretta": "Il miele"
+      "risposta_corretta": "Accettò navi da guerra e sottomarini dall'URSS come pagamento"
     }
   ]
 }
