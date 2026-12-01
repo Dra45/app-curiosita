@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale famoso effetto sonoro cinematografico, registrato negli anni '50, è diventato un celebre \"inside joke\" inserito in centinaia di film come Star Wars, Indiana Jones e Il Signore degli Anelli?",
+      "domanda": "Qual è il titolo del primo storico video in assoluto caricato su YouTube nel 2005?",
       "opzioni": [
-        "Il ruggito del T-Rex",
-        "Il soffio del drago",
-        "Il fischio del treno",
-        "L'Urlo di Wilhelm"
+        "Evolution of Dance",
+        "Me at the zoo",
+        "Charlie bit my finger",
+        "Hello World!"
       ],
-      "risposta_corretta": "L'Urlo di Wilhelm"
+      "risposta_corretta": "Me at the zoo"
     },
     {
-      "domanda": "Da dove deriva il curioso nome della tecnologia wireless \"Bluetooth\", sviluppata alla fine degli anni '90?",
+      "domanda": "Nel film 'Jurassic Park' (1993), il terrificante ruggito del T-Rex è stato creato combinando i suoni di vari animali. Quale tra questi era il suono principale?",
       "opzioni": [
-        "Da un re vichingo del X secolo famoso per il suo dente scuro",
-        "Dall'acronimo dei cognomi dei tre ingegneri inventori",
-        "Da una citazione di un famoso libro di fantascienza",
-        "Dal colore del LED del primo prototipo funzionante"
+        "Un orso grizzly",
+        "Un leone africano",
+        "Un coccodrillo marino",
+        "Un cucciolo di elefante"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per il suo dente scuro"
+      "risposta_corretta": "Un cucciolo di elefante"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano fu ingaggiato in una bizzarra operazione militare ufficiale per contenere la popolazione di quali animali, finendo incredibilmente battuto?",
+      "domanda": "Quale tra questi animali è famoso per essere l'unico al mondo a produrre feci di forma cubica?",
       "opzioni": [
-        "Dingo selvatici",
-        "Canguri rossi",
-        "Koala",
-        "Emu"
+        "Il vombato",
+        "Il diavolo della Tasmania",
+        "L'ornitorinco",
+        "Il koala"
       ],
-      "risposta_corretta": "Emu"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quale nazione al mondo detiene il record per il maggior numero di isole all'interno del proprio territorio (oltre 220.000)?",
+      "domanda": "Quale stato possiede più laghi naturali al mondo rispetto a qualsiasi altra nazione (più di tutti gli altri paesi messi insieme)?",
       "opzioni": [
-        "Grecia",
-        "Filippine",
-        "Svezia",
-        "Indonesia"
+        "Brasile",
+        "Stati Uniti",
+        "Russia",
+        "Canada"
       ],
-      "risposta_corretta": "Svezia"
+      "risposta_corretta": "Canada"
     },
     {
-      "domanda": "Il vombato, un simpatico marsupiale australiano, possiede una caratteristica unica nel regno animale che evita alle sue marcature territoriali di rotolare via. Quale?",
+      "domanda": "Nel 1932, l'esercito australiano combatté una famosa ed insolita 'guerra' contro una massiccia invasione di quali animali, finendo per perdere?",
       "opzioni": [
-        "Le sue zampe posteriori sono orientate all'indietro",
-        "Le sue impronte sono del tutto identiche a quelle umane",
-        "Le sue feci hanno una forma cubica",
-        "La sua pelle cambia colore in base alla temperatura"
+        "Dingo",
+        "Emù",
+        "Conigli selvatici",
+        "Canguri"
       ],
-      "risposta_corretta": "Le sue feci hanno una forma cubica"
+      "risposta_corretta": "Emù"
     },
     {
-      "domanda": "Alla fine degli anni '80, per quale incredibile motivo la PepsiCo divenne temporaneamente proprietaria della sesta flotta militare sottomarina più grande al mondo?",
+      "domanda": "In quale nazione è stata inventata la celebre e discussa 'Pizza Hawaiana' con l'ananas?",
       "opzioni": [
-        "Fu una trovata pubblicitaria per un concorso a premi",
-        "Accettò navi da guerra e sottomarini dall'URSS come pagamento",
-        "Finanziò una spedizione militare per la ricerca di relitti",
-        "Per proteggere le sue navi commerciali dai pirati"
+        "Australia",
+        "Germania",
+        "Stati Uniti (nelle isole Hawaii)",
+        "Canada"
       ],
-      "risposta_corretta": "Accettò navi da guerra e sottomarini dall'URSS come pagamento"
+      "risposta_corretta": "Canada"
     }
   ]
 }
