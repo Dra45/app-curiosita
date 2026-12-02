@@ -1,62 +1,62 @@
 {
   "domande": [
     {
-      "domanda": "Qual è il titolo del primo storico video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Prima di diventare il colosso che tutti conosciamo, con quale bizzarro nome era stato inizialmente battezzato il motore di ricerca Google?",
       "opzioni": [
-        "Evolution of Dance",
-        "Me at the zoo",
-        "Charlie bit my finger",
-        "Hello World!"
+        "WebFinder",
+        "PageRank",
+        "BackRub",
+        "SearchMaster"
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "BackRub"
     },
     {
-      "domanda": "Nel film 'Jurassic Park' (1993), il terrificante ruggito del T-Rex è stato creato combinando i suoni di vari animali. Quale tra questi era il suono principale?",
+      "domanda": "Per girare la spettacolare scena dell'incidente aereo nel film 'Tenet', come ha deciso di agire il regista Christopher Nolan?",
       "opzioni": [
-        "Un orso grizzly",
-        "Un leone africano",
-        "Un coccodrillo marino",
-        "Un cucciolo di elefante"
+        "Ha ricreato l'intera scena in grafica computerizzata (CGI)",
+        "Ha usato un modello in scala ridotta",
+        "Ha riutilizzato sequenze da uno scarto di montaggio",
+        "Ha comprato e fatto schiantare un vero Boeing 747"
       ],
-      "risposta_corretta": "Un cucciolo di elefante"
+      "risposta_corretta": "Ha comprato e fatto schiantare un vero Boeing 747"
     },
     {
-      "domanda": "Quale tra questi animali è famoso per essere l'unico al mondo a produrre feci di forma cubica?",
+      "domanda": "Qual è l'unico mammifero al mondo noto per produrre feci dalla caratteristica forma a cubo?",
       "opzioni": [
         "Il vombato",
-        "Il diavolo della Tasmania",
         "L'ornitorinco",
-        "Il koala"
+        "Il capibara",
+        "Il pangolino"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quale stato possiede più laghi naturali al mondo rispetto a qualsiasi altra nazione (più di tutti gli altri paesi messi insieme)?",
+      "domanda": "Nel 1989, grazie a uno storico accordo commerciale con l'Unione Sovietica, quale nota azienda si trovò temporaneamente a possedere la sesta flotta militare più grande del mondo?",
       "opzioni": [
-        "Brasile",
-        "Stati Uniti",
-        "Russia",
-        "Canada"
+        "McDonald's",
+        "Ford",
+        "Pepsi",
+        "Coca-Cola"
       ],
-      "risposta_corretta": "Canada"
+      "risposta_corretta": "Pepsi"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano combatté una famosa ed insolita 'guerra' contro una massiccia invasione di quali animali, finendo per perdere?",
+      "domanda": "Considerando anche tutti i suoi territori d'oltremare sparsi per il pianeta, qual è la nazione che attraversa il maggior numero di fusi orari?",
       "opzioni": [
-        "Dingo",
-        "Emù",
-        "Conigli selvatici",
-        "Canguri"
+        "La Francia",
+        "La Russia",
+        "Gli Stati Uniti",
+        "Il Regno Unito"
       ],
-      "risposta_corretta": "Emù"
+      "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "In quale nazione è stata inventata la celebre e discussa 'Pizza Hawaiana' con l'ananas?",
+      "domanda": "A dispetto del nome che richiama mari tropicali, in quale paese è stata inventata negli anni '60 la controversa 'Pizza Hawaiana' con ananas?",
       "opzioni": [
         "Australia",
-        "Germania",
-        "Stati Uniti (nelle isole Hawaii)",
-        "Canada"
+        "Canada",
+        "Stati Uniti",
+        "Regno Unito"
       ],
       "risposta_corretta": "Canada"
     }
