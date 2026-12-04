@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della celebre tecnologia senza fili 'Bluetooth'?",
+      "domanda": "Quale celebre dipinto ha direttamente ispirato una delle emoji più famose e usate al mondo per esprimere shock e sconcerto?",
       "opzioni": [
-        "Da un codice segreto utilizzato dalla marina americana durante la Guerra Fredda",
-        "Da un re vichingo del X secolo famoso per aver unito le tribù scandinave",
-        "Dal colore del primo auricolare prototipo mai realizzato",
-        "Da un acronimo di un laboratorio di telecomunicazioni svedese"
+        "La Danza di Henri Matisse",
+        "La Notte Stellata di Van Gogh",
+        "L'Urlo di Edvard Munch",
+        "Il Bacio di Gustav Klimt"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito le tribù scandinave"
+      "risposta_corretta": "L'Urlo di Edvard Munch"
     },
     {
-      "domanda": "Quale tra questi animali produce naturalmente feci a forma di cubo perfetto?",
+      "domanda": "Nel film culto 'Matrix' (1999), da cosa era composto in realtà il celebre codice verde a cascata che scorre sullo schermo?",
       "opzioni": [
-        "Il bradipo",
-        "Il lemure di notte",
-        "Il vombato",
-        "L'ornitorinco"
+        "Frammenti di codice sorgente di Windows 95",
+        "Poesie d'amore in alfabeto cirillico",
+        "Dati finanziari della borsa di Tokyo",
+        "Ricette di sushi giapponesi digitalizzate"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Ricette di sushi giapponesi digitalizzate"
     },
     {
-      "domanda": "Da dove proviene in realtà la famosa 'pioggia verde' di codice che appare nelle prime scene del film Matrix?",
+      "domanda": "Quale tra questi animali ha la caratteristica straordinaria di possedere tre cuori e il sangue di colore blu?",
       "opzioni": [
-        "Da righe di codice sorgente del vecchio sistema MS-DOS",
-        "Da equazioni matematiche di fisica quantistica",
-        "Da un elenco telefonico della città di Tokyo",
-        "Da ricette di sushi giapponese digitalizzate e scansionate"
+        "La medusa quadrata",
+        "Il polpo",
+        "Lo squalo balena",
+        "La balenottera azzurra"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponese digitalizzate e scansionate"
+      "risposta_corretta": "Il polpo"
     },
     {
-      "domanda": "Quale tra questi Paesi del mondo non possiede nemmeno un fiume permanente sul proprio territorio?",
+      "domanda": "Quale nazione insulare dell'Oceania ha la particolarità unica di non avere ufficialmente alcuna capitale dichiarata?",
       "opzioni": [
-        "Egitto",
-        "Bolivia",
-        "Arabia Saudita",
-        "Islanda"
+        "Nauru",
+        "Tuvalu",
+        "Islanda",
+        "Lussemburgo"
       ],
-      "risposta_corretta": "Arabia Saudita"
+      "risposta_corretta": "Nauru"
     },
     {
-      "domanda": "In quale Paese è stata inventata la celebre (e discussa) pizza con l'ananas, conosciuta come 'Pizza Hawaii'?",
+      "domanda": "Prima di diventare il famoso condimento da fast-food che tutti conosciamo, per cosa veniva venduto il Ketchup nelle farmacie americane negli anni '30 dell'Ottocento?",
       "opzioni": [
-        "Australia",
-        "Canada",
-        "Stati Uniti",
-        "Italia"
+        "Come disinfettante per le ferite superficiali",
+        "Come medicinale per l'indigestione",
+        "Come integratore di ferro per atleti",
+        "Come sciroppo per placare la tosse"
       ],
-      "risposta_corretta": "Canada"
+      "risposta_corretta": "Come medicinale per l'indigestione"
     },
     {
-      "domanda": "Qual è il soggetto del primissimo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Quale iconico personaggio dei videogiochi nacque da un'idea del suo creatore mentre guardava una pizza a cui mancava una fetta?",
       "opzioni": [
-        "Un ragazzo allo zoo davanti al recinto degli elefanti",
-        "Un test tecnico con una schermata a colori e una sveglia",
-        "Una parodia amatoriale della sigla dei Simpson",
-        "Un gatto che tenta di suonare un pianoforte"
+        "Sonic",
+        "Pac-Man",
+        "Super Mario",
+        "Kirby"
       ],
-      "risposta_corretta": "Un ragazzo allo zoo davanti al recinto degli elefanti"
+      "risposta_corretta": "Pac-Man"
     }
   ]
 }
