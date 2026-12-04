@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale celebre dipinto ha direttamente ispirato una delle emoji più famose e usate al mondo per esprimere shock e sconcerto?",
+      "domanda": "Nel celebre film 'Matrix', da cosa è stato realmente creato l'iconico effetto della 'pioggia di codice verde'?",
       "opzioni": [
-        "La Danza di Henri Matisse",
-        "La Notte Stellata di Van Gogh",
-        "L'Urlo di Edvard Munch",
-        "Il Bacio di Gustav Klimt"
+        "Da una sequenza casuale di equazioni matematiche",
+        "Da una scansione del codice sorgente di Windows 95",
+        "Da ricette di sushi giapponesi scansionate da un libro di cucina",
+        "Da traduzioni in codice binario di poesie romantiche"
       ],
-      "risposta_corretta": "L'Urlo di Edvard Munch"
+      "risposta_corretta": "Da ricette di sushi giapponesi scansionate da un libro di cucina"
     },
     {
-      "domanda": "Nel film culto 'Matrix' (1999), da cosa era composto in realtà il celebre codice verde a cascata che scorre sullo schermo?",
+      "domanda": "Nel 2010 è avvenuto il primo acquisto documentato di un bene reale fatto con Bitcoin. Che cosa è stato comprato?",
       "opzioni": [
-        "Frammenti di codice sorgente di Windows 95",
-        "Poesie d'amore in alfabeto cirillico",
-        "Dati finanziari della borsa di Tokyo",
-        "Ricette di sushi giapponesi digitalizzate"
+        "Un biglietto di un concerto rock",
+        "Un libro di fantascienza su Amazon",
+        "Un laptop usufruibile per il mining",
+        "Due pizze a domicilio"
       ],
-      "risposta_corretta": "Ricette di sushi giapponesi digitalizzate"
+      "risposta_corretta": "Due pizze a domicilio"
     },
     {
-      "domanda": "Quale tra questi animali ha la caratteristica straordinaria di possedere tre cuori e il sangue di colore blu?",
+      "domanda": "La guerra più breve della storia è stata combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar. Quanto è durata?",
       "opzioni": [
-        "La medusa quadrata",
-        "Il polpo",
-        "Lo squalo balena",
-        "La balenottera azzurra"
+        "Circa 4 ore",
+        "Esattamente 24 ore",
+        "Poco meno di 10 minuti",
+        "Circa 38 minuti"
       ],
-      "risposta_corretta": "Il polpo"
+      "risposta_corretta": "Circa 38 minuti"
     },
     {
-      "domanda": "Quale nazione insulare dell'Oceania ha la particolarità unica di non avere ufficialmente alcuna capitale dichiarata?",
+      "domanda": "Natura curiosa: quale unico animale al mondo produce feci di forma perfettamente cubica?",
       "opzioni": [
-        "Nauru",
-        "Tuvalu",
-        "Islanda",
-        "Lussemburgo"
+        "Il vombato",
+        "Il bradipo",
+        "Il diavolo della Tasmania",
+        "Il koala"
       ],
-      "risposta_corretta": "Nauru"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Prima di diventare il famoso condimento da fast-food che tutti conosciamo, per cosa veniva venduto il Ketchup nelle farmacie americane negli anni '30 dell'Ottocento?",
+      "domanda": "Se pensiamo alle piramidi storiche, viene subito in mente l'Egitto. Quale Stato ne ospita in realtà il numero maggiore al mondo?",
       "opzioni": [
-        "Come disinfettante per le ferite superficiali",
-        "Come medicinale per l'indigestione",
-        "Come integratore di ferro per atleti",
-        "Come sciroppo per placare la tosse"
+        "Il Sudan",
+        "Il Perù",
+        "Il Messico",
+        "Il Guatemala"
       ],
-      "risposta_corretta": "Come medicinale per l'indigestione"
+      "risposta_corretta": "Il Sudan"
     },
     {
-      "domanda": "Quale iconico personaggio dei videogiochi nacque da un'idea del suo creatore mentre guardava una pizza a cui mancava una fetta?",
+      "domanda": "Qual è stato il primissimo video nella storia di YouTube a superare la cifra record di 1 miliardo di visualizzazioni?",
       "opzioni": [
-        "Sonic",
-        "Pac-Man",
-        "Super Mario",
-        "Kirby"
+        "\"Baby\" di Justin Bieber",
+        "\"Gangnam Style\" di Psy",
+        "\"Charlie bit my finger\"",
+        "\"Despacito\" di Luis Fonsi"
       ],
-      "risposta_corretta": "Pac-Man"
+      "risposta_corretta": "\"Gangnam Style\" di Psy"
     }
   ]
 }
