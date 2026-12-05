@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della tecnologia senza fili \"Bluetooth\" che utilizziamo ogni giorno?",
+      "domanda": "Nel 2010, un programmatore ha effettuato il primo acquisto documentato nella storia usando 10.000 Bitcoin. Cosa ha comprato?",
       "opzioni": [
-        "Da un romanzo di fantascienza degli anni '70",
-        "Da un'errata traduzione di un termine militare",
-        "Da un re vichingo danese del X secolo",
-        "Dal nome in codice del laboratorio Ericsson"
+        "Un computer usatissimo",
+        "Una chitarra elettrica",
+        "Due pizze",
+        "Un biglietto aereo di sola andata"
       ],
-      "risposta_corretta": "Da un re vichingo danese del X secolo"
+      "risposta_corretta": "Due pizze"
     },
     {
-      "domanda": "Quale iconico suono è stato registrato per creare il sibilo della spada laser in Star Wars?",
+      "domanda": "Per trasmettere subito un senso di profonda saggezza, il creatore del pupazzo di Yoda in Star Wars ha modellato il suo sguardo basandosi sugli occhi di quale personaggio storico?",
       "opzioni": [
-        "Lo strofinamento di due cavi elettrici ad alta tensione",
-        "Il rumore del motore di un'auto al minimo",
-        "Il fischio del vento dentro un tubo di metallo",
-        "Il ronzio di un vecchio proiettore cinematografico unito all'interferenza di una TV"
+        "Sigmund Freud",
+        "Albert Einstein",
+        "Winston Churchill",
+        "Charlie Chaplin"
       ],
-      "risposta_corretta": "Il ronzio di un vecchio proiettore cinematografico unito all'interferenza di una TV"
+      "risposta_corretta": "Albert Einstein"
     },
     {
-      "domanda": "Quale tra questi animali è famoso per produrre feci a forma di cubo, uniche nel regno animale?",
+      "domanda": "Quale tra questi animali ha la dolcissima abitudine di tenersi 'per mano' mentre dorme in acqua per evitare che la corrente lo porti via?",
       "opzioni": [
-        "Il koala",
-        "L'ornitorinco",
-        "Il capibara",
-        "Il vombato"
+        "I castori",
+        "Le foche monache",
+        "Le lontre marine",
+        "I pinguini imperatore"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Le lontre marine"
     },
     {
-      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro da venire affittato dai ricchi come simbolo di status per sfoggiarlo ai party?",
+      "domanda": "Nel 1932, l'esercito di quale nazione ha combattuto un'ufficiale quanto bizzarra 'guerra' contro una popolazione di grandi volatili... finendo clamorosamente per perderla?",
       "opzioni": [
-        "Il kiwi",
-        "Il mango",
-        "Il frutto della passione",
-        "L'ananas"
+        "Sudafrica (contro i pinguini)",
+        "Nuova Zelanda (contro i kiwi)",
+        "Argentina (contro i fenicotteri)",
+        "Australia (contro gli emù)"
       ],
-      "risposta_corretta": "L'ananas"
+      "risposta_corretta": "Australia (contro gli emù)"
     },
     {
-      "domanda": "Quale nazione possiede il maggior numero di fusi orari al mondo, considerando anche i suoi territori d'oltremare?",
+      "domanda": "Qual è l'unica nazione al mondo ad avere il proprio territorio distribuito in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
       "opzioni": [
-        "La Russia",
-        "La Cina",
-        "La Francia",
-        "Gli Stati Uniti"
+        "Kiribati",
+        "Regno Unito",
+        "Brasile",
+        "Indonesia"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Kiribati"
     },
     {
-      "domanda": "Prima di essere chiamato \"Mario\", qual era il nome del celebre idraulico Nintendo al suo debutto nel videogioco Donkey Kong?",
+      "domanda": "Quale tormentone musicale globale ha ottenuto così tante visualizzazioni nel 2014 da 'rompere' il contatore di YouTube, costringendo gli ingegneri ad aggiornare il codice del sito?",
       "opzioni": [
-        "Little Runner",
-        "Jumpman",
-        "Red Cap",
-        "Mr. Video"
+        "Baby",
+        "Despacito",
+        "Harlem Shake",
+        "Gangnam Style"
       ],
-      "risposta_corretta": "Jumpman"
+      "risposta_corretta": "Gangnam Style"
     }
   ]
 }
