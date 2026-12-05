@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel celebre film 'Matrix', da cosa è stato realmente creato l'iconico effetto della 'pioggia di codice verde'?",
+      "domanda": "Da dove deriva il nome della tecnologia senza fili \"Bluetooth\" che utilizziamo ogni giorno?",
       "opzioni": [
-        "Da una sequenza casuale di equazioni matematiche",
-        "Da una scansione del codice sorgente di Windows 95",
-        "Da ricette di sushi giapponesi scansionate da un libro di cucina",
-        "Da traduzioni in codice binario di poesie romantiche"
+        "Da un romanzo di fantascienza degli anni '70",
+        "Da un'errata traduzione di un termine militare",
+        "Da un re vichingo danese del X secolo",
+        "Dal nome in codice del laboratorio Ericsson"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponesi scansionate da un libro di cucina"
+      "risposta_corretta": "Da un re vichingo danese del X secolo"
     },
     {
-      "domanda": "Nel 2010 è avvenuto il primo acquisto documentato di un bene reale fatto con Bitcoin. Che cosa è stato comprato?",
+      "domanda": "Quale iconico suono è stato registrato per creare il sibilo della spada laser in Star Wars?",
       "opzioni": [
-        "Un biglietto di un concerto rock",
-        "Un libro di fantascienza su Amazon",
-        "Un laptop usufruibile per il mining",
-        "Due pizze a domicilio"
+        "Lo strofinamento di due cavi elettrici ad alta tensione",
+        "Il rumore del motore di un'auto al minimo",
+        "Il fischio del vento dentro un tubo di metallo",
+        "Il ronzio di un vecchio proiettore cinematografico unito all'interferenza di una TV"
       ],
-      "risposta_corretta": "Due pizze a domicilio"
+      "risposta_corretta": "Il ronzio di un vecchio proiettore cinematografico unito all'interferenza di una TV"
     },
     {
-      "domanda": "La guerra più breve della storia è stata combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar. Quanto è durata?",
+      "domanda": "Quale tra questi animali è famoso per produrre feci a forma di cubo, uniche nel regno animale?",
       "opzioni": [
-        "Circa 4 ore",
-        "Esattamente 24 ore",
-        "Poco meno di 10 minuti",
-        "Circa 38 minuti"
-      ],
-      "risposta_corretta": "Circa 38 minuti"
-    },
-    {
-      "domanda": "Natura curiosa: quale unico animale al mondo produce feci di forma perfettamente cubica?",
-      "opzioni": [
-        "Il vombato",
-        "Il bradipo",
-        "Il diavolo della Tasmania",
-        "Il koala"
+        "Il koala",
+        "L'ornitorinco",
+        "Il capibara",
+        "Il vombato"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Se pensiamo alle piramidi storiche, viene subito in mente l'Egitto. Quale Stato ne ospita in realtà il numero maggiore al mondo?",
+      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro da venire affittato dai ricchi come simbolo di status per sfoggiarlo ai party?",
       "opzioni": [
-        "Il Sudan",
-        "Il Perù",
-        "Il Messico",
-        "Il Guatemala"
+        "Il kiwi",
+        "Il mango",
+        "Il frutto della passione",
+        "L'ananas"
       ],
-      "risposta_corretta": "Il Sudan"
+      "risposta_corretta": "L'ananas"
     },
     {
-      "domanda": "Qual è stato il primissimo video nella storia di YouTube a superare la cifra record di 1 miliardo di visualizzazioni?",
+      "domanda": "Quale nazione possiede il maggior numero di fusi orari al mondo, considerando anche i suoi territori d'oltremare?",
       "opzioni": [
-        "\"Baby\" di Justin Bieber",
-        "\"Gangnam Style\" di Psy",
-        "\"Charlie bit my finger\"",
-        "\"Despacito\" di Luis Fonsi"
+        "La Russia",
+        "La Cina",
+        "La Francia",
+        "Gli Stati Uniti"
       ],
-      "risposta_corretta": "\"Gangnam Style\" di Psy"
+      "risposta_corretta": "La Francia"
+    },
+    {
+      "domanda": "Prima di essere chiamato \"Mario\", qual era il nome del celebre idraulico Nintendo al suo debutto nel videogioco Donkey Kong?",
+      "opzioni": [
+        "Little Runner",
+        "Jumpman",
+        "Red Cap",
+        "Mr. Video"
+      ],
+      "risposta_corretta": "Jumpman"
     }
   ]
 }
