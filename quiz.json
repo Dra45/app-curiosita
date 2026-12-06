@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel 2010, un programmatore ha effettuato il primo acquisto documentato nella storia usando 10.000 Bitcoin. Cosa ha comprato?",
+      "domanda": "Quale tra questi animali è famoso per produrre escrementi di una peculiare forma cubica?",
       "opzioni": [
-        "Un computer usatissimo",
-        "Una chitarra elettrica",
-        "Due pizze",
-        "Un biglietto aereo di sola andata"
+        "Il vombato",
+        "Il bradipo",
+        "Il koala",
+        "L'ornitorinco"
       ],
-      "risposta_corretta": "Due pizze"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Per trasmettere subito un senso di profonda saggezza, il creatore del pupazzo di Yoda in Star Wars ha modellato il suo sguardo basandosi sugli occhi di quale personaggio storico?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth', usata ogni giorno sui nostri smartphone?",
       "opzioni": [
-        "Sigmund Freud",
-        "Albert Einstein",
-        "Winston Churchill",
-        "Charlie Chaplin"
+        "Da un famoso pirata del XVII secolo",
+        "Da un tipo di minerale bluastro scandinavo",
+        "Da un re vichingo del X secolo",
+        "Da un nome in codice della NASA degli anni '90"
       ],
-      "risposta_corretta": "Albert Einstein"
+      "risposta_corretta": "Da un re vichingo del X secolo"
     },
     {
-      "domanda": "Quale tra questi animali ha la dolcissima abitudine di tenersi 'per mano' mentre dorme in acqua per evitare che la corrente lo porti via?",
+      "domanda": "Da cosa è stato creato il famoso codice verde a cascata (la 'pioggia digitale') che si vede all'inizio del film Matrix?",
       "opzioni": [
-        "I castori",
-        "Le foche monache",
-        "Le lontre marine",
-        "I pinguini imperatore"
+        "Da equazioni matematiche complesse",
+        "Da estratti di giornali giapponesi di economia",
+        "Da ricette di sushi scansionate da un libro di cucina",
+        "Da codici segreti della Guerra Fredda"
       ],
-      "risposta_corretta": "Le lontre marine"
+      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina"
     },
     {
-      "domanda": "Nel 1932, l'esercito di quale nazione ha combattuto un'ufficiale quanto bizzarra 'guerra' contro una popolazione di grandi volatili... finendo clamorosamente per perderla?",
+      "domanda": "In quale di queste nazioni europee è pressoché impossibile trovare zanzare a causa del suo clima e della sua geografia?",
       "opzioni": [
-        "Sudafrica (contro i pinguini)",
-        "Nuova Zelanda (contro i kiwi)",
-        "Argentina (contro i fenicotteri)",
-        "Australia (contro gli emù)"
+        "Norvegia",
+        "Irlanda",
+        "Svizzera",
+        "Islanda"
       ],
-      "risposta_corretta": "Australia (contro gli emù)"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Qual è l'unica nazione al mondo ad avere il proprio territorio distribuito in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
+      "domanda": "La guerra più breve della storia scritta, combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar, è durata circa:",
       "opzioni": [
-        "Kiribati",
-        "Regno Unito",
-        "Brasile",
-        "Indonesia"
+        "6 ore",
+        "15 minuti",
+        "Meno di un'ora",
+        "2 giorni"
       ],
-      "risposta_corretta": "Kiribati"
+      "risposta_corretta": "Meno di un'ora"
     },
     {
-      "domanda": "Quale tormentone musicale globale ha ottenuto così tante visualizzazioni nel 2014 da 'rompere' il contatore di YouTube, costringendo gli ingegneri ad aggiornare il codice del sito?",
+      "domanda": "L'inventore del celebre tubo rigido delle patatine Pringles, Fredric Baur, desiderava così tanto la sua creazione che ha chiesto di:",
       "opzioni": [
-        "Baby",
-        "Despacito",
-        "Harlem Shake",
-        "Gangnam Style"
+        "Brevettare il pacchetto usando inchiostro commestibile",
+        "Essere cremato e sepolto all'interno di un tubo di Pringles",
+        "Battezzare l'azienda col nome di sua figlia Pringle",
+        "Avere una statua a forma di tubo sulla sua tomba"
       ],
-      "risposta_corretta": "Gangnam Style"
+      "risposta_corretta": "Essere cremato e sepolto all'interno di un tubo di Pringles"
     }
   ]
 }
