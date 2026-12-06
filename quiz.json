@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale tra questi animali è famoso per produrre escrementi di una peculiare forma cubica?",
+      "domanda": "Da dove deriva il nome della celebre tecnologia wireless \"Bluetooth\"?",
       "opzioni": [
-        "Il vombato",
-        "Il bradipo",
-        "Il koala",
-        "L'ornitorinco"
-      ],
-      "risposta_corretta": "Il vombato"
-    },
-    {
-      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth', usata ogni giorno sui nostri smartphone?",
-      "opzioni": [
-        "Da un famoso pirata del XVII secolo",
-        "Da un tipo di minerale bluastro scandinavo",
+        "Dal colore blu dei primi cavi per le antenne",
+        "Da un errore di battitura del suo inventore",
         "Da un re vichingo del X secolo",
-        "Da un nome in codice della NASA degli anni '90"
+        "Da un codice segreto usato nella Guerra Fredda"
       ],
       "risposta_corretta": "Da un re vichingo del X secolo"
     },
     {
-      "domanda": "Da cosa è stato creato il famoso codice verde a cascata (la 'pioggia digitale') che si vede all'inizio del film Matrix?",
+      "domanda": "Quale tra questi simpatici animali australiani è famoso per produrre feci a forma di cubo?",
       "opzioni": [
-        "Da equazioni matematiche complesse",
-        "Da estratti di giornali giapponesi di economia",
-        "Da ricette di sushi scansionate da un libro di cucina",
-        "Da codici segreti della Guerra Fredda"
+        "Il koala",
+        "Il diavolo della Tasmania",
+        "L'ornitorinco",
+        "Il vombato"
       ],
-      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "In quale di queste nazioni europee è pressoché impossibile trovare zanzare a causa del suo clima e della sua geografia?",
+      "domanda": "Prima di diventare una star dei videogiochi con il nome di Mario, qual era il nome originale dell'idraulico Nintendo?",
       "opzioni": [
+        "Red Cap",
+        "Carpenter Man",
+        "Plumber Boy",
+        "Jumpman"
+      ],
+      "risposta_corretta": "Jumpman"
+    },
+    {
+      "domanda": "Nel 1932, l'esercito australiano condusse un'insolita e reale operazione militare (da cui uscì sconfitto) contro quale animale?",
+      "opzioni": [
+        "Gli emù",
+        "I coccodrilli",
+        "I dingo",
+        "I canguri"
+      ],
+      "risposta_corretta": "Gli emù"
+    },
+    {
+      "domanda": "In quale di queste nazioni europee le zanzare sono completamente assenti a causa del clima e della geografia?",
+      "opzioni": [
+        "Islanda",
         "Norvegia",
         "Irlanda",
-        "Svizzera",
-        "Islanda"
+        "Finlandia"
       ],
       "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "La guerra più breve della storia scritta, combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar, è durata circa:",
+      "domanda": "Quale famoso prodotto ludico per bambini fu inventato negli anni '30 per pulire la carta da parati dalla fuliggine?",
       "opzioni": [
-        "6 ore",
-        "15 minuti",
-        "Meno di un'ora",
-        "2 giorni"
+        "Il Pongo",
+        "La sabbia cinetica",
+        "Il Play-Doh",
+        "Lo Slime"
       ],
-      "risposta_corretta": "Meno di un'ora"
-    },
-    {
-      "domanda": "L'inventore del celebre tubo rigido delle patatine Pringles, Fredric Baur, desiderava così tanto la sua creazione che ha chiesto di:",
-      "opzioni": [
-        "Brevettare il pacchetto usando inchiostro commestibile",
-        "Essere cremato e sepolto all'interno di un tubo di Pringles",
-        "Battezzare l'azienda col nome di sua figlia Pringle",
-        "Avere una statua a forma di tubo sulla sua tomba"
-      ],
-      "risposta_corretta": "Essere cremato e sepolto all'interno di un tubo di Pringles"
+      "risposta_corretta": "Il Play-Doh"
     }
   ]
 }
