@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da cosa è stato originariamente ispirato l'iconico 'codice verde' a cascata nel film Matrix?",
+      "domanda": "Prima di diventare il colosso della tecnologia che tutti conosciamo, con quale nome insolito fu originariamente battezzato il motore di ricerca Google da Larry Page e Sergey Brin?",
       "opzioni": [
-        "Ricette per il sushi in giapponese",
-        "Un insieme di spartiti musicali di Bach",
-        "Un vecchio manuale di programmazione C++",
-        "Segnali di avvistamento radar"
+        "BackRub",
+        "WebQuery",
+        "PageSearch",
+        "NetScan"
       ],
-      "risposta_corretta": "Ricette per il sushi in giapponese"
+      "risposta_corretta": "BackRub"
     },
     {
-      "domanda": "Nel 2010 è avvenuta la prima transazione reale della storia usando i Bitcoin. Che cosa è stato acquistato?",
+      "domanda": "L'inconfondibile ronzio della spada laser di Star Wars è stato creato dal sound designer Ben Burtt combinando il rumore di un vecchio televisore con quello di quale altro apparecchio?",
       "opzioni": [
-        "Un abbonamento a un quotidiano",
-        "Una tazza da caffè",
-        "Un biglietto per un concerto",
-        "Due pizze a domicilio"
+        "Il motore di un proiettore cinematografico",
+        "Un rasoio elettrico",
+        "Un microonde in funzione",
+        "Un ventilatore da soffitto"
       ],
-      "risposta_corretta": "Due pizze a domicilio"
+      "risposta_corretta": "Il motore di un proiettore cinematografico"
     },
     {
-      "domanda": "Quale tra questi animali ha la particolarità unica al mondo di produrre feci a forma di cubo?",
+      "domanda": "Nel regno animale esistono molte curiosità bizzarre: quale tra queste creature è l'unica al mondo a produrre feci di forma perfettamente cubica?",
       "opzioni": [
-        "Il vombato",
-        "Il koala",
         "Il capibara",
-        "Il diavolo della Tasmania"
+        "L'ornitorinco",
+        "Il bradipo",
+        "Il vombato"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quanto è durata la guerra Anglo-Zanzibariana del 1896, considerata la più breve della storia?",
+      "domanda": "Contando anche i suoi territori d'oltremare sparsi per il pianeta, quale Paese detiene il record mondiale per il maggior numero di fusi orari (ben 12)?",
       "opzioni": [
-        "Quasi una settimana",
-        "Esattamente 3 giorni",
-        "Circa 12 ore",
-        "Circa 38 minuti"
+        "Gli Stati Uniti",
+        "La Russia",
+        "La Cina",
+        "La Francia"
       ],
-      "risposta_corretta": "Circa 38 minuti"
+      "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "In quale di questi paesi non esistono le zanzare a causa delle particolari condizioni climatiche e geologiche?",
+      "domanda": "Nel 1866, il Liechtenstein inviò in guerra un piccolo esercito composto da 80 soldati per sorvegliare un valico alpino. Quanti ne tornarono a casa alla fine del conflitto?",
       "opzioni": [
-        "Islanda",
-        "Norvegia",
-        "Finlandia",
-        "Groenlandia"
+        "81 soldati",
+        "79 soldati",
+        "80 soldati",
+        "0 soldati"
       ],
-      "risposta_corretta": "Islanda"
+      "risposta_corretta": "81 soldati"
     },
     {
-      "domanda": "Chi è il celebre astronauta che nel 2013 è diventato virale cantando 'Space Oddity' di David Bowie a bordo della Stazione Spaziale Internazionale?",
+      "domanda": "Chi ha disegnato nel 1969 il celebre e iconico logo a forma di margherita del famoso marchio di lecca-lecca Chupa Chups?",
       "opzioni": [
-        "Buzz Aldrin",
-        "Chris Hadfield",
-        "Tim Peake",
-        "Samantha Cristoforetti"
+        "Andy Warhol",
+        "Pablo Picasso",
+        "Keith Haring",
+        "Salvador Dalí"
       ],
-      "risposta_corretta": "Chris Hadfield"
+      "risposta_corretta": "Salvador Dalí"
     }
   ]
 }
