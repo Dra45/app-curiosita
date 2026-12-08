@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primo video in assoluto ad essere caricato su YouTube nel 2005?",
+      "domanda": "Da cosa è stato originariamente ispirato l'iconico 'codice verde' a cascata nel film Matrix?",
       "opzioni": [
-        "Hello World",
-        "Charlie bit my finger",
-        "Evolution of Dance",
-        "Me at the zoo"
+        "Ricette per il sushi in giapponese",
+        "Un insieme di spartiti musicali di Bach",
+        "Un vecchio manuale di programmazione C++",
+        "Segnali di avvistamento radar"
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "Ricette per il sushi in giapponese"
     },
     {
-      "domanda": "I wombati, simpatici marsupiali australiani, sono famosi per una caratteristica biologica unica e bizzarra. Quale?",
+      "domanda": "Nel 2010 è avvenuta la prima transazione reale della storia usando i Bitcoin. Che cosa è stato acquistato?",
       "opzioni": [
-        "Riescono a dormire a testa in giù come i pipistrelli",
-        "Hanno la lingua blu cobalto",
-        "Producono escrementi a forma di cubo",
-        "Cambiano colore del pelo in base alla temperatura"
+        "Un abbonamento a un quotidiano",
+        "Una tazza da caffè",
+        "Un biglietto per un concerto",
+        "Due pizze a domicilio"
       ],
-      "risposta_corretta": "Producono escrementi a forma di cubo"
+      "risposta_corretta": "Due pizze a domicilio"
     },
     {
-      "domanda": "Nel celebre film 'Matrix', da dove proviene visivamente il famoso codice verde a cascata che scorre sugli schermi?",
+      "domanda": "Quale tra questi animali ha la particolarità unica al mondo di produrre feci a forma di cubo?",
       "opzioni": [
-        "Da un algoritmo di crittografia della Guerra Fredda",
-        "Da ricette di sushi giapponese scannerizzate",
-        "Da pagine casuali della guida telefonica di Tokyo",
-        "Dal codice sorgente del primo videogioco Pac-Man"
+        "Il vombato",
+        "Il koala",
+        "Il capibara",
+        "Il diavolo della Tasmania"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponese scannerizzate"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "In quale Paese si trova la città chiamata 'Batman', che negli anni 2000 ha persino minacciato di fare causa alla Warner Bros per l'uso del nome?",
+      "domanda": "Quanto è durata la guerra Anglo-Zanzibariana del 1896, considerata la più breve della storia?",
       "opzioni": [
-        "Messico",
-        "Grecia",
-        "Romania",
-        "Turchia"
+        "Quasi una settimana",
+        "Esattamente 3 giorni",
+        "Circa 12 ore",
+        "Circa 38 minuti"
       ],
-      "risposta_corretta": "Turchia"
+      "risposta_corretta": "Circa 38 minuti"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano fu ingaggiato in una bizzarra 'guerra' ufficiale (e la perse!) contro quale specie animale?",
+      "domanda": "In quale di questi paesi non esistono le zanzare a causa delle particolari condizioni climatiche e geologiche?",
       "opzioni": [
-        "I canguri rossi",
-        "I rospi delle canne",
-        "I dingo",
-        "Gli emù"
+        "Islanda",
+        "Norvegia",
+        "Finlandia",
+        "Groenlandia"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Quale celebre marchio di snack ha progettato la forma delle proprie patatine e del relativo tubo usando calcoli di geometria iperbolica per evitare che si rompessero durante il trasporto?",
+      "domanda": "Chi è il celebre astronauta che nel 2013 è diventato virale cantando 'Space Oddity' di David Bowie a bordo della Stazione Spaziale Internazionale?",
       "opzioni": [
-        "Pringles",
-        "San Carlo",
-        "Lay's",
-        "Doritos"
+        "Buzz Aldrin",
+        "Chris Hadfield",
+        "Tim Peake",
+        "Samantha Cristoforetti"
       ],
-      "risposta_corretta": "Pringles"
+      "risposta_corretta": "Chris Hadfield"
     }
   ]
 }
