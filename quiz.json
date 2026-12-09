@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Prima di diventare il colosso della tecnologia che tutti conosciamo, con quale nome insolito fu originariamente battezzato il motore di ricerca Google da Larry Page e Sergey Brin?",
+      "domanda": "Quale animale ha la straordinaria capacità di rigenerare le proprie cellule fino a tornare allo stadio giovanile, rendendosi di fatto 'biologicamente immortale'?",
       "opzioni": [
-        "BackRub",
-        "WebQuery",
-        "PageSearch",
-        "NetScan"
+        "Il tardigrado",
+        "Lo squalo della Groenlandia",
+        "La tartaruga gigante delle Galapagos",
+        "La medusa Turritopsis dohrnii"
       ],
-      "risposta_corretta": "BackRub"
+      "risposta_corretta": "La medusa Turritopsis dohrnii"
     },
     {
-      "domanda": "L'inconfondibile ronzio della spada laser di Star Wars è stato creato dal sound designer Ben Burtt combinando il rumore di un vecchio televisore con quello di quale altro apparecchio?",
+      "domanda": "Nel film 'Matrix' (1999), da dove provengono i caratteri verdi del celebre codice a cascata che scorre sullo schermo?",
       "opzioni": [
-        "Il motore di un proiettore cinematografico",
-        "Un rasoio elettrico",
-        "Un microonde in funzione",
-        "Un ventilatore da soffitto"
+        "Da un generatore casuale di codice C++",
+        "Da ricette di sushi giapponese scansionate",
+        "Dai nomi dei dipendenti della casa di produzione",
+        "Da antichi testi di astronomia araba"
       ],
-      "risposta_corretta": "Il motore di un proiettore cinematografico"
+      "risposta_corretta": "Da ricette di sushi giapponese scansionate"
     },
     {
-      "domanda": "Nel regno animale esistono molte curiosità bizzarre: quale tra queste creature è l'unica al mondo a produrre feci di forma perfettamente cubica?",
+      "domanda": "Nel 1932, l'esercito australiano intraprese una famosa e bizzarra operazione militare (poi persa) contro quale specie animale?",
       "opzioni": [
-        "Il capibara",
-        "L'ornitorinco",
-        "Il bradipo",
-        "Il vombato"
+        "I canguri rossi",
+        "I dingo",
+        "I rospi delle canne",
+        "Gli emù"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Gli emù"
     },
     {
-      "domanda": "Contando anche i suoi territori d'oltremare sparsi per il pianeta, quale Paese detiene il record mondiale per il maggior numero di fusi orari (ben 12)?",
+      "domanda": "Come si intitola il primissimo video mai caricato su YouTube nel lontano aprile 2005?",
       "opzioni": [
-        "Gli Stati Uniti",
-        "La Russia",
-        "La Cina",
-        "La Francia"
+        "My first video",
+        "Testing camera",
+        "Hello World!",
+        "Me at the zoo"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Me at the zoo"
     },
     {
-      "domanda": "Nel 1866, il Liechtenstein inviò in guerra un piccolo esercito composto da 80 soldati per sorvegliare un valico alpino. Quanti ne tornarono a casa alla fine del conflitto?",
+      "domanda": "Quale di questi celebri luoghi della Terra si trova in una zona che nessun paese al mondo rivendica (una vera 'terra di nessuno')?",
       "opzioni": [
-        "81 soldati",
-        "79 soldati",
-        "80 soldati",
-        "0 soldati"
+        "La valle di Bir Tawil",
+        "Il Deserto del Namib",
+        "L'Atollo di Bikini",
+        "L'Isola Bouvet"
       ],
-      "risposta_corretta": "81 soldati"
+      "risposta_corretta": "La valle di Bir Tawil"
     },
     {
-      "domanda": "Chi ha disegnato nel 1969 il celebre e iconico logo a forma di margherita del famoso marchio di lecca-lecca Chupa Chups?",
+      "domanda": "La vaniglia, una delle spezie più diffuse e amate al mondo, deriva dai baccelli di quale tipo di pianta?",
       "opzioni": [
-        "Andy Warhol",
-        "Pablo Picasso",
-        "Keith Haring",
-        "Salvador Dalí"
+        "Un'orchidea",
+        "Un arbusto del caffè",
+        "Un albero di cacao selvatico",
+        "Una felce gigante"
       ],
-      "risposta_corretta": "Salvador Dalí"
+      "risposta_corretta": "Un'orchidea"
     }
   ]
 }
