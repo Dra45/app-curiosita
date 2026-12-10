@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è l'unico animale noto al mondo in grado di produrre escrementi di forma cubica?",
+      "domanda": "Qual è stato il primo video in assoluto caricato su YouTube nel 2005?",
       "opzioni": [
-        "Koala",
-        "Tasso australiano",
-        "Vombato (Wombat)",
-        "Platipo"
+        "Me at the zoo",
+        "Hello World!",
+        "Evolution of Dance",
+        "Charlie bit my finger"
       ],
-      "risposta_corretta": "Vombato (Wombat)"
+      "risposta_corretta": "Me at the zoo"
     },
     {
-      "domanda": "Nel 1995 è stato acquistato il primissimo articolo nella storia di Amazon.com. Di cosa si trattava?",
+      "domanda": "Quale famoso effetto sonoro, registrato nel 1951, viene riutilizzato come citazione cult in centinaia di film tra cui Star Wars e Indiana Jones?",
       "opzioni": [
-        "Un libro di scienza",
-        "Un floppy disk",
-        "Un CD dei Beatles",
-        "Una tazza da caffè"
+        "Il ruggito di Godzilla",
+        "Il boato THX",
+        "Il sospiro di Howard",
+        "L'urlo di Wilhelm"
       ],
-      "risposta_corretta": "Un libro di scienza"
+      "risposta_corretta": "L'urlo di Wilhelm"
     },
     {
-      "domanda": "Il celebre ruggito del T-Rex nel film 'Jurassic Park' (1993) è stato creato sovrapponendo i versi di vari animali. Quale tra questi era la componente principale del suono?",
+      "domanda": "I vombati, simpatici marsupiali australiani, hanno una particolarità unica nel regno animale legata alla forma dei loro escrementi. Che forma hanno?",
       "opzioni": [
-        "Un cucciolo di elefante",
-        "Una tigre siberiana",
-        "Un leone marino",
-        "Un alligatore"
+        "Perfettamente sferica",
+        "A spirale",
+        "Piatta a disco",
+        "Cubica"
       ],
-      "risposta_corretta": "Un cucciolo di elefante"
+      "risposta_corretta": "Cubica"
     },
     {
-      "domanda": "Quale incredibile curiosità riguarda il 'Punto Nemo', il luogo dell'oceano più distante da qualsiasi terra emersa?",
+      "domanda": "Qual è l'unico Paese al mondo ad avere una bandiera nazionale che non è né rettangolare né quadrata, ma formata da due triangoli sovrapposti?",
       "opzioni": [
-        "Ospita la fossa marina più profonda del pianeta",
-        "Gli esseri umani più vicini sono spesso gli astronauti della Stazione Spaziale",
-        "È il luogo con la più alta concentrazione di relitti navali",
-        "È l'unico punto della Terra in cui non esistono correnti marine"
+        "Bhutan",
+        "Sri Lanka",
+        "Madagascar",
+        "Nepal"
       ],
-      "risposta_corretta": "Gli esseri umani più vicini sono spesso gli astronauti della Stazione Spaziale"
+      "risposta_corretta": "Nepal"
     },
     {
-      "domanda": "Oggi siamo abituati a vedere le carote di colore arancione, ma in origine erano viola o gialle. Chi ha selezionato e diffuso la varietà arancione nel XVII secolo?",
+      "domanda": "Inventata nel 1886 da un farmacista americano come sciroppo medicinale contro il mal di testa e la stanchezza, quale celebre bevanda è nata per caso?",
       "opzioni": [
-        "Gli agricoltori olandesi",
-        "I mercanti della Repubblica di Venezia",
-        "I giardinieri reali inglesi",
-        "I monaci benedettini francesi"
+        "Coca-Cola",
+        "Dr Pepper",
+        "Red Bull",
+        "Pepsi"
       ],
-      "risposta_corretta": "Gli agricoltori olandesi"
+      "risposta_corretta": "Coca-Cola"
     },
     {
-      "domanda": "Prima di diventare un fenomeno globale con il nome di 'Minecraft', come si chiamava il videogioco nelle sue primissime fasi di sviluppo?",
+      "domanda": "Qual è il franchise mediatico di maggior incasso della storia, superando persino colossi come Star Wars, Marvel e Harry Potter?",
       "opzioni": [
-        "Craft & Build",
-        "Block World",
-        "Miner Quest",
-        "Cave Game"
+        "Super Mario",
+        "Barbie",
+        "Topolino (Mickey & Friends)",
+        "Pokémon"
       ],
-      "risposta_corretta": "Cave Game"
+      "risposta_corretta": "Pokémon"
     }
   ]
 }
