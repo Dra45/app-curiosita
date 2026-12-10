@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale animale ha la straordinaria capacità di rigenerare le proprie cellule fino a tornare allo stadio giovanile, rendendosi di fatto 'biologicamente immortale'?",
+      "domanda": "Qual è l'unico animale noto al mondo in grado di produrre escrementi di forma cubica?",
       "opzioni": [
-        "Il tardigrado",
-        "Lo squalo della Groenlandia",
-        "La tartaruga gigante delle Galapagos",
-        "La medusa Turritopsis dohrnii"
+        "Koala",
+        "Tasso australiano",
+        "Vombato (Wombat)",
+        "Platipo"
       ],
-      "risposta_corretta": "La medusa Turritopsis dohrnii"
+      "risposta_corretta": "Vombato (Wombat)"
     },
     {
-      "domanda": "Nel film 'Matrix' (1999), da dove provengono i caratteri verdi del celebre codice a cascata che scorre sullo schermo?",
+      "domanda": "Nel 1995 è stato acquistato il primissimo articolo nella storia di Amazon.com. Di cosa si trattava?",
       "opzioni": [
-        "Da un generatore casuale di codice C++",
-        "Da ricette di sushi giapponese scansionate",
-        "Dai nomi dei dipendenti della casa di produzione",
-        "Da antichi testi di astronomia araba"
+        "Un libro di scienza",
+        "Un floppy disk",
+        "Un CD dei Beatles",
+        "Una tazza da caffè"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponese scansionate"
+      "risposta_corretta": "Un libro di scienza"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano intraprese una famosa e bizzarra operazione militare (poi persa) contro quale specie animale?",
+      "domanda": "Il celebre ruggito del T-Rex nel film 'Jurassic Park' (1993) è stato creato sovrapponendo i versi di vari animali. Quale tra questi era la componente principale del suono?",
       "opzioni": [
-        "I canguri rossi",
-        "I dingo",
-        "I rospi delle canne",
-        "Gli emù"
+        "Un cucciolo di elefante",
+        "Una tigre siberiana",
+        "Un leone marino",
+        "Un alligatore"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Un cucciolo di elefante"
     },
     {
-      "domanda": "Come si intitola il primissimo video mai caricato su YouTube nel lontano aprile 2005?",
+      "domanda": "Quale incredibile curiosità riguarda il 'Punto Nemo', il luogo dell'oceano più distante da qualsiasi terra emersa?",
       "opzioni": [
-        "My first video",
-        "Testing camera",
-        "Hello World!",
-        "Me at the zoo"
+        "Ospita la fossa marina più profonda del pianeta",
+        "Gli esseri umani più vicini sono spesso gli astronauti della Stazione Spaziale",
+        "È il luogo con la più alta concentrazione di relitti navali",
+        "È l'unico punto della Terra in cui non esistono correnti marine"
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "Gli esseri umani più vicini sono spesso gli astronauti della Stazione Spaziale"
     },
     {
-      "domanda": "Quale di questi celebri luoghi della Terra si trova in una zona che nessun paese al mondo rivendica (una vera 'terra di nessuno')?",
+      "domanda": "Oggi siamo abituati a vedere le carote di colore arancione, ma in origine erano viola o gialle. Chi ha selezionato e diffuso la varietà arancione nel XVII secolo?",
       "opzioni": [
-        "La valle di Bir Tawil",
-        "Il Deserto del Namib",
-        "L'Atollo di Bikini",
-        "L'Isola Bouvet"
+        "Gli agricoltori olandesi",
+        "I mercanti della Repubblica di Venezia",
+        "I giardinieri reali inglesi",
+        "I monaci benedettini francesi"
       ],
-      "risposta_corretta": "La valle di Bir Tawil"
+      "risposta_corretta": "Gli agricoltori olandesi"
     },
     {
-      "domanda": "La vaniglia, una delle spezie più diffuse e amate al mondo, deriva dai baccelli di quale tipo di pianta?",
+      "domanda": "Prima di diventare un fenomeno globale con il nome di 'Minecraft', come si chiamava il videogioco nelle sue primissime fasi di sviluppo?",
       "opzioni": [
-        "Un'orchidea",
-        "Un arbusto del caffè",
-        "Un albero di cacao selvatico",
-        "Una felce gigante"
+        "Craft & Build",
+        "Block World",
+        "Miner Quest",
+        "Cave Game"
       ],
-      "risposta_corretta": "Un'orchidea"
+      "risposta_corretta": "Cave Game"
     }
   ]
 }
