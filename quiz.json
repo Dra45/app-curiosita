@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Quale parola è stata trasmessa come primo messaggio della storia su ARPANET (l'antenato di Internet) prima che il sistema andasse in crash?",
       "opzioni": [
-        "Me at the zoo",
-        "Hello World!",
-        "Evolution of Dance",
-        "Charlie bit my finger"
+        "LO",
+        "HELLO",
+        "WORLD",
+        "LOGIN"
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "LO"
     },
     {
-      "domanda": "Quale famoso effetto sonoro, registrato nel 1951, viene riutilizzato come citazione cult in centinaia di film tra cui Star Wars e Indiana Jones?",
+      "domanda": "Il celebre ed inconfondibile effetto sonoro della spada laser in Star Wars è stato creato combinando il ronzio di un vecchio televisore con il rumore di quale altro oggetto?",
       "opzioni": [
-        "Il ruggito di Godzilla",
-        "Il boato THX",
-        "Il sospiro di Howard",
-        "L'urlo di Wilhelm"
+        "Un proiettore cinematografico guasto",
+        "Un motore di un'automobile",
+        "Un frullatore da cucina",
+        "Un forno a microonde"
       ],
-      "risposta_corretta": "L'urlo di Wilhelm"
+      "risposta_corretta": "Un proiettore cinematografico guasto"
     },
     {
-      "domanda": "I vombati, simpatici marsupiali australiani, hanno una particolarità unica nel regno animale legata alla forma dei loro escrementi. Che forma hanno?",
+      "domanda": "Quale tra questi animali australiani ha la particolarità unica al mondo di produrre escrementi di forma perfettamente cubica?",
       "opzioni": [
-        "Perfettamente sferica",
-        "A spirale",
-        "Piatta a disco",
-        "Cubica"
+        "Il vombato",
+        "Il diavolo della Tasmania",
+        "L'ornitorinco",
+        "Il koala"
       ],
-      "risposta_corretta": "Cubica"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Qual è l'unico Paese al mondo ad avere una bandiera nazionale che non è né rettangolare né quadrata, ma formata da due triangoli sovrapposti?",
+      "domanda": "In quale territorio si trova l'aeroporto la cui pista di decollo è famosa per essere attraversata a livello stradale da un viale cittadino molto trafficato?",
       "opzioni": [
-        "Bhutan",
-        "Sri Lanka",
-        "Madagascar",
-        "Nepal"
+        "Spagna",
+        "Malta",
+        "Gibilterra (Territorio d'oltremare britannico)",
+        "Portogallo"
       ],
-      "risposta_corretta": "Nepal"
+      "risposta_corretta": "Gibilterra (Territorio d'oltremare britannico)"
     },
     {
-      "domanda": "Inventata nel 1886 da un farmacista americano come sciroppo medicinale contro il mal di testa e la stanchezza, quale celebre bevanda è nata per caso?",
+      "domanda": "Nel 2019, la foto di quale semplice oggetto è diventata un fenomeno globale superando Kylie Jenner per numero di 'mi piace' su Instagram?",
       "opzioni": [
-        "Coca-Cola",
-        "Dr Pepper",
-        "Red Bull",
-        "Pepsi"
+        "Un uovo",
+        "Una tazza di caffè",
+        "Un gatto nero",
+        "Un trancio di pizza"
       ],
-      "risposta_corretta": "Coca-Cola"
+      "risposta_corretta": "Un uovo"
     },
     {
-      "domanda": "Qual è il franchise mediatico di maggior incasso della storia, superando persino colossi come Star Wars, Marvel e Harry Potter?",
+      "domanda": "Prima di diventare il famoso imballaggio protettivo per spedizioni, per quale scopo era stato originariamente inventato il Pluriball (la plastica con le bolle)?",
       "opzioni": [
-        "Super Mario",
-        "Barbie",
-        "Topolino (Mickey & Friends)",
-        "Pokémon"
+        "Imbottitura per tute spaziali",
+        "Carta da parati tridimensionale e lavabile",
+        "Isolante termico per frigoriferi",
+        "Tappetino antiscivolo per docce"
       ],
-      "risposta_corretta": "Pokémon"
+      "risposta_corretta": "Carta da parati tridimensionale e lavabile"
     }
   ]
 }
