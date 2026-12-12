@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale celebre servizio di Google è nato a causa dell'incredibile volume di ricerche generate dall'iconico abito verde Versace indossato da Jennifer Lopez ai Grammy del 2000?",
+      "domanda": "Come si chiama l'iconico effetto sonoro dell'urlo utilizzato in oltre 400 film di Hollywood, da Star Wars a Il Signore degli Anelli?",
       "opzioni": [
-        "Google Immagini",
-        "Google Translate",
-        "Google Maps",
-        "Google Trends"
+        "Spielberg Shout",
+        "Hollywood Howl",
+        "Kubrick Cry",
+        "Wilhelm Scream"
       ],
-      "risposta_corretta": "Google Immagini"
+      "risposta_corretta": "Wilhelm Scream"
     },
     {
-      "domanda": "Quale animale marino possiede tre cuori, sangue blu e un cervello a forma di ciambella che circonda il suo esofago?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Lo squalo balena",
-        "La medusa immortale",
-        "Il delfino",
-        "Il polpo"
+        "Dall'acronimo di Blue Transmission Network",
+        "Dal soprannome del gatto del suo inventore",
+        "Da un codice militare della Guerra Fredda",
+        "Da un re vichingo del X secolo chiamato Harald Bluetooth"
       ],
-      "risposta_corretta": "Il polpo"
+      "risposta_corretta": "Da un re vichingo del X secolo chiamato Harald Bluetooth"
     },
     {
-      "domanda": "Nel capolavoro cinematografico 'Jurassic Park' (1993), come è stato realizzato il celebre verso di comunicazione tra i Velociraptor?",
+      "domanda": "Nel 1932, l'esercito australiano combatté una vera e propria 'guerra' ufficiale (e la perse!) contro quale specie animale?",
       "opzioni": [
-        "Sincronizzando i suoni di un delfino e di un tricheco",
-        "Mixando il soffio di un gatto con il verso di un'oca",
-        "Rallentando il ruggito di un leone e un puma",
-        "Registrando il rumore delle tartarughe marine durante l'accoppiamento"
+        "I Dingo",
+        "I Canguri",
+        "Gli Emu",
+        "I Rospi delle canne"
       ],
-      "risposta_corretta": "Registrando il rumore delle tartarughe marine durante l'accoppiamento"
+      "risposta_corretta": "Gli Emu"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano è stato ingaggiato in un'insolita 'guerra' ufficiale (poi clamorosamente persa) contro quale animale?",
+      "domanda": "Quale insolita e curiosa forma geometrica hanno gli escrementi del vombato, un marsupiale australiano?",
       "opzioni": [
-        "I canguri",
-        "I dingo",
-        "Gli emù",
-        "I koala"
+        "Cubica",
+        "Stellata",
+        "Piramidale",
+        "Sferica"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Cubica"
     },
     {
-      "domanda": "Quale tra queste nazioni ha il primato geografico di essere l'unica al mondo a trovarsi contemporaneamente in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
+      "domanda": "Qual è lo Stato del mondo che possiede il maggior numero di fusi orari, considerando anche i suoi territori d'oltremare?",
       "opzioni": [
-        "Brasile",
-        "Madagascar",
-        "Kiribati",
-        "Indonesia"
+        "Stati Uniti",
+        "Francia",
+        "Russia",
+        "Cina"
       ],
-      "risposta_corretta": "Kiribati"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Qual è il contenuto del primissimo video storico caricato su YouTube il 23 aprile 2005?",
+      "domanda": "Quale celebre personaggio dei videogiochi era originariamente conosciuto con il nome di 'Jumpman' al suo debutto nel 1981?",
       "opzioni": [
-        "Una sfida in skateboard finita con una caduta divertente",
-        "Un gatto che suona un pianoforte giocattolo",
-        "Un breve test audio-video in uno studio casalingo",
-        "Un ragazzo allo zoo davanti al recinto degli elefanti"
+        "Crash Bandicoot",
+        "Pac-Man",
+        "Mario",
+        "Sonic"
       ],
-      "risposta_corretta": "Un ragazzo allo zoo davanti al recinto degli elefanti"
+      "risposta_corretta": "Mario"
     }
   ]
 }
