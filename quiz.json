@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel 2010 è avvenuta la prima transazione commerciale in Bitcoin della storia. Che cosa è stato acquistato?",
+      "domanda": "Qual è stato il soggetto del primissimo video caricato su YouTube nel 2005?",
       "opzioni": [
-        "Due pizze a domicilio",
-        "Un biglietto aereo",
-        "Un paio di scarpe da ginnastica",
-        "Un computer usato"
+        "Un ragazzo allo zoo davanti agli elefanti",
+        "Un test tecnico con una schermata blu",
+        "Un gatto che gioca con un gomitolo",
+        "Un'esibizione di chitarra in una cameretta"
       ],
-      "risposta_corretta": "Due pizze a domicilio"
+      "risposta_corretta": "Un ragazzo allo zoo davanti agli elefanti"
     },
     {
-      "domanda": "Come è stato creato il famosissimo e terrificante ruggito originale di Godzilla nel film del 1954?",
+      "domanda": "Come è stato creato il famosissimo ruggito del T-Rex nel film \"Jurassic Park\" del 1993?",
       "opzioni": [
-        "Rallentando il suono di una sirena dei pompieri",
-        "Strofinando un guanto di pelle su un contrabbasso",
-        "Campionando il rumore di un motore d'aereo guasto",
-        "Registrando il verso di un leone marino in una grotta"
+        "Usando esclusivamente un sintetizzatore elettronico",
+        "Editando il verso di un cucciolo di elefante combinato con una tigre e un alligatore",
+        "Registrando il tuono durante una tempesta tropicale",
+        "Sovrapponendo dieci ruggiti di leoni africani"
       ],
-      "risposta_corretta": "Strofinando un guanto di pelle su un contrabbasso"
+      "risposta_corretta": "Editando il verso di un cucciolo di elefante combinato con una tigre e un alligatore"
     },
     {
-      "domanda": "Quale tra questi animali è famoso per produrre deiezioni a forma di cubo perfetto per evitare che rotolino via dal proprio territorio?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless \"Bluetooth\"?",
       "opzioni": [
-        "Il diavolo della Tasmania",
+        "Da un errore di traduzione di un chip di colore blu",
+        "Da un famoso cocktail inventato negli anni '90",
+        "Dal soprannome di un pirata britannico del '700",
+        "Da un re vichingo del X secolo famoso per aver unito la Scandinavia"
+      ],
+      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito la Scandinavia"
+    },
+    {
+      "domanda": "Quale tra questi animali è l'unico al mondo a produrre feci a forma di cubo perfetto?",
+      "opzioni": [
+        "Il pangolino",
         "Il vombato",
-        "Il koala",
-        "Il capibara"
+        "Il capibara",
+        "Il bradipo tridattilo"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Se consideriamo anche tutti i territori d'oltremare, qual è la nazione al mondo con il maggior numero di fusi orari?",
+      "domanda": "Qual è lo Stato con il maggior numero di fusi orari al mondo (inclusi i territori d'oltremare), per un totale di 12?",
       "opzioni": [
-        "La Cina",
-        "Gli Stati Uniti",
+        "Il Regno Unito",
         "La Russia",
+        "Gli Stati Uniti",
         "La Francia"
       ],
       "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "Negli anni '30 dell'Ottocento negli Stati Uniti, il ketchup non veniva venduto come condimento, bensì come...",
+      "domanda": "In quale Paese è stata inventata negli anni '60 la controversa \"pizza hawaiana\" con ananas e prosciutto?",
       "opzioni": [
-        "Lucido per scarpe in pelle",
-        "Medicina per l'indigestione",
-        "Detersivo per piatti",
-        "Carburante per lampade ad olio"
+        "Nel Regno Unito",
+        "In Canada",
+        "Negli Stati Uniti (alle Hawaii)",
+        "In Australia"
       ],
-      "risposta_corretta": "Medicina per l'indigestione"
-    },
-    {
-      "domanda": "Qual è il titolo del primissimo video in assoluto caricato su YouTube il 23 aprile 2005?",
-      "opzioni": [
-        "Me at the zoo",
-        "My first vlog",
-        "Testing video camera",
-        "Hello World!"
-      ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "In Canada"
     }
   ]
 }
