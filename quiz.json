@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della nota tecnologia wireless 'Bluetooth'?",
+      "domanda": "Quale unico animale al mondo produce feci a forma di cubo perfetto per evitare che rotolino via dal proprio territorio?",
       "opzioni": [
-        "Dal titolo di una canzone di David Bowie",
-        "Da un errore di traduzione di un chip di rete",
-        "Dal colore dei primi cavi per le connessioni internet",
-        "Dal soprannome di un antico re vichingo"
+        "Tasso australiano",
+        "Vombato",
+        "Capibara",
+        "Koala"
       ],
-      "risposta_corretta": "Dal soprannome di un antico re vichingo"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Qual è l'ingrediente 'segreto' nascosto dietro i celebri codici verdi a cascata del film Matrix?",
+      "domanda": "Prima di chiamarsi 'Google', qual era il nome originale scelto dai fondatori Larry Page e Sergey Brin per il celebre motore di ricerca?",
       "opzioni": [
-        "Una lista dei nomi della troupe in alfabeto morse",
-        "Pagine della Bibbia scritte in ebraico",
-        "Ricette di sushi scritte in giapponese",
-        "Codici di programmazione del primo Windows"
+        "NetFind",
+        "WebSearch",
+        "PageRank",
+        "BackRub"
       ],
-      "risposta_corretta": "Ricette di sushi scritte in giapponese"
+      "risposta_corretta": "BackRub"
     },
     {
-      "domanda": "Gli vombati, simpatici marsupiali australiani, hanno una particolarità unica nel regno animale. Quale?",
+      "domanda": "Come viene chiamato il famosissimo effetto sonoro di un urlo riutilizzato in oltre 400 film, tra cui Star Wars, Indiana Jones e Il Signore degli Anelli?",
       "opzioni": [
-        "I loro denti diventano blu in inverno",
-        "Dormono a testa in giù come i pipistrelli",
-        "Producono feci perfettamente cubiche",
-        "Possono digerire frammenti di plastica"
+        "L'urlo di Wilhelm",
+        "L'urlo di Hollywood",
+        "L'urlo del Titano",
+        "L'urlo di Spielberg"
       ],
-      "risposta_corretta": "Producono feci perfettamente cubiche"
+      "risposta_corretta": "L'urlo di Wilhelm"
     },
     {
-      "domanda": "Qual è l'unico Paese al mondo ad avere una bandiera nazionale che non è né rettangolare né quadrata?",
+      "domanda": "Considerando anche tutti i suoi territori d'oltremare, quale nazione al mondo possiede il maggior numero di fusi orari differenti?",
       "opzioni": [
-        "Kiribati",
-        "Nepal",
-        "Bhutan",
-        "Svizzera"
+        "Russia",
+        "Cina",
+        "Francia",
+        "Stati Uniti"
       ],
-      "risposta_corretta": "Nepal"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Per quale motivo fu creata la celebre bevanda Fanta negli anni '40?",
+      "domanda": "La guerra più breve della storia, combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar, è durata circa:",
       "opzioni": [
-        "Per errore, mescolando succo d'arancia e birra",
-        "Come razione di emergenza per i piloti di aerei",
-        "Per celebrare la vittoria di una gara automobilistica",
-        "A causa dell'embargo sugli ingredienti della Coca-Cola in Germania"
+        "38 minuti",
+        "2 giorni",
+        "12 ore",
+        "3 giorni"
       ],
-      "risposta_corretta": "A causa dell'embargo sugli ingredienti della Coca-Cola in Germania"
+      "risposta_corretta": "38 minuti"
     },
     {
-      "domanda": "Qual è stata la prima canzone in assoluto a essere suonata nello spazio dagli astronauti?",
+      "domanda": "Prima di diventare un colosso dei videogiochi, cosa produceva la Nintendo quando è stata fondata a Kyoto nel 1889?",
       "opzioni": [
-        "We Will Rock You dei Queen",
-        "Space Oddity di David Bowie",
-        "Jingle Bells suonata con un'armonica",
-        "Fly Me to the Moon di Frank Sinatra"
+        "Carte da gioco artigianali",
+        "Orologi da tasca",
+        "Giocattoli di legno",
+        "Macchine da scrivere"
       ],
-      "risposta_corretta": "Jingle Bells suonata con un'armonica"
+      "risposta_corretta": "Carte da gioco artigianali"
     }
   ]
 }
