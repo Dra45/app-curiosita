@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il soggetto del primissimo video caricato su YouTube nel 2005?",
+      "domanda": "Da dove deriva il nome della nota tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Un ragazzo allo zoo davanti agli elefanti",
-        "Un test tecnico con una schermata blu",
-        "Un gatto che gioca con un gomitolo",
-        "Un'esibizione di chitarra in una cameretta"
+        "Dal titolo di una canzone di David Bowie",
+        "Da un errore di traduzione di un chip di rete",
+        "Dal colore dei primi cavi per le connessioni internet",
+        "Dal soprannome di un antico re vichingo"
       ],
-      "risposta_corretta": "Un ragazzo allo zoo davanti agli elefanti"
+      "risposta_corretta": "Dal soprannome di un antico re vichingo"
     },
     {
-      "domanda": "Come è stato creato il famosissimo ruggito del T-Rex nel film \"Jurassic Park\" del 1993?",
+      "domanda": "Qual è l'ingrediente 'segreto' nascosto dietro i celebri codici verdi a cascata del film Matrix?",
       "opzioni": [
-        "Usando esclusivamente un sintetizzatore elettronico",
-        "Editando il verso di un cucciolo di elefante combinato con una tigre e un alligatore",
-        "Registrando il tuono durante una tempesta tropicale",
-        "Sovrapponendo dieci ruggiti di leoni africani"
+        "Una lista dei nomi della troupe in alfabeto morse",
+        "Pagine della Bibbia scritte in ebraico",
+        "Ricette di sushi scritte in giapponese",
+        "Codici di programmazione del primo Windows"
       ],
-      "risposta_corretta": "Editando il verso di un cucciolo di elefante combinato con una tigre e un alligatore"
+      "risposta_corretta": "Ricette di sushi scritte in giapponese"
     },
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless \"Bluetooth\"?",
+      "domanda": "Gli vombati, simpatici marsupiali australiani, hanno una particolarità unica nel regno animale. Quale?",
       "opzioni": [
-        "Da un errore di traduzione di un chip di colore blu",
-        "Da un famoso cocktail inventato negli anni '90",
-        "Dal soprannome di un pirata britannico del '700",
-        "Da un re vichingo del X secolo famoso per aver unito la Scandinavia"
+        "I loro denti diventano blu in inverno",
+        "Dormono a testa in giù come i pipistrelli",
+        "Producono feci perfettamente cubiche",
+        "Possono digerire frammenti di plastica"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito la Scandinavia"
+      "risposta_corretta": "Producono feci perfettamente cubiche"
     },
     {
-      "domanda": "Quale tra questi animali è l'unico al mondo a produrre feci a forma di cubo perfetto?",
+      "domanda": "Qual è l'unico Paese al mondo ad avere una bandiera nazionale che non è né rettangolare né quadrata?",
       "opzioni": [
-        "Il pangolino",
-        "Il vombato",
-        "Il capibara",
-        "Il bradipo tridattilo"
+        "Kiribati",
+        "Nepal",
+        "Bhutan",
+        "Svizzera"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Nepal"
     },
     {
-      "domanda": "Qual è lo Stato con il maggior numero di fusi orari al mondo (inclusi i territori d'oltremare), per un totale di 12?",
+      "domanda": "Per quale motivo fu creata la celebre bevanda Fanta negli anni '40?",
       "opzioni": [
-        "Il Regno Unito",
-        "La Russia",
-        "Gli Stati Uniti",
-        "La Francia"
+        "Per errore, mescolando succo d'arancia e birra",
+        "Come razione di emergenza per i piloti di aerei",
+        "Per celebrare la vittoria di una gara automobilistica",
+        "A causa dell'embargo sugli ingredienti della Coca-Cola in Germania"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "A causa dell'embargo sugli ingredienti della Coca-Cola in Germania"
     },
     {
-      "domanda": "In quale Paese è stata inventata negli anni '60 la controversa \"pizza hawaiana\" con ananas e prosciutto?",
+      "domanda": "Qual è stata la prima canzone in assoluto a essere suonata nello spazio dagli astronauti?",
       "opzioni": [
-        "Nel Regno Unito",
-        "In Canada",
-        "Negli Stati Uniti (alle Hawaii)",
-        "In Australia"
+        "We Will Rock You dei Queen",
+        "Space Oddity di David Bowie",
+        "Jingle Bells suonata con un'armonica",
+        "Fly Me to the Moon di Frank Sinatra"
       ],
-      "risposta_corretta": "In Canada"
+      "risposta_corretta": "Jingle Bells suonata con un'armonica"
     }
   ]
 }
