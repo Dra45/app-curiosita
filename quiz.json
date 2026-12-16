@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Perché i fenicotteri hanno il caratteristico colore rosa?",
+      "domanda": "Come è stato creato l'iconico e terrificante ruggito del primo Godzilla nel film del 1954?",
       "opzioni": [
-        "Per mimetizzarsi meglio tra i fiori tropicali dei loro habitat",
-        "Perché mangiano principalmente gamberetti e alghe ricchi di carotenoidi",
-        "Per un effetto ottico causato dalla rifrazione della luce sulle piume",
-        "Per via della costante esposizione ai raggi UV del sole"
+        "Un guanto di pelle strofinato sulle corde di un contrabbasso",
+        "Lo stridio di una pesante porta di metallo arrugginita",
+        "Un ruggito di leone rallentato e modificato",
+        "Il rumore di un motore di aereo mandato al contrario"
       ],
-      "risposta_corretta": "Perché mangiano principalmente gamberetti e alghe ricchi di carotenoidi"
+      "risposta_corretta": "Un guanto di pelle strofinato sulle corde di un contrabbasso"
     },
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
+      "domanda": "Qual è stato il primissimo articolo acquistato su Amazon nel lontano 1995?",
       "opzioni": [
-        "Da una parola in codice usata dalla Marina Militare statunitense",
-        "Dal colore blu del primo chip prototipo creato negli anni '90",
-        "Da un re vichingo del X secolo famoso per aver unificato tribù rivali",
-        "Da una metafora sulla trasmissione dei dati attraverso il freddo dell'etere"
+        "Un disco in vinile dei Beatles",
+        "Un libro di concetti informatici e analogie",
+        "Un floppy disk con un gioco per computer",
+        "Una tazza da caffè con il logo della società"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unificato tribù rivali"
+      "risposta_corretta": "Un libro di concetti informatici e analogie"
     },
     {
-      "domanda": "Quale strano suono è stato registrato (e poi rallentato) dal Sound Designer di Jurassic Park per creare il celebre ruggito del T-Rex?",
+      "domanda": "Quale Stato del mondo possiede il maggior numero di fusi orari, conteggiando anche i suoi territori d'oltremare?",
       "opzioni": [
-        "Il muggito di una mucca spaventata",
-        "Il verso di un leone marino arrabbiato",
-        "Il barrito di un cucciolo di elefante",
-        "Il soffio di un alligatore del Mississippi"
+        "Russia",
+        "Stati Uniti",
+        "Cina",
+        "Francia"
       ],
-      "risposta_corretta": "Il barrito di un cucciolo di elefante"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Qual è l'unico Paese al mondo che non ha una capitale ufficiale definita per legge?",
+      "domanda": "Quale unico animale al mondo produce insolite feci a forma di cubo per evitare che rotolino via segnando il territorio?",
       "opzioni": [
-        "Islanda",
-        "Monaco",
-        "Liechtenstein",
-        "Nauru"
+        "L'ornitorinco",
+        "L'istrice",
+        "Il vombato",
+        "Il capibara"
       ],
-      "risposta_corretta": "Nauru"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Nel XVIII secolo in Europa, l'ananas era un simbolo di status così grande che le persone benestanti cosa facevano?",
+      "domanda": "Qual è stato il primo cibo consumato nello spazio da un astronauta americano nel 1962?",
       "opzioni": [
-        "Lo usavano come valuta ufficiale per comprare cavalli e terreni",
-        "Lo regalavano ai sovrani per ottenere un titolo nobiliare",
-        "Lo affittavano per una sera solo per sfoggiarlo e portarlo a braccetto ai party",
-        "Lo dipingevano d'oro e lo appendevano sopra la porta di casa"
+        "Zuppa di pomodoro disidratata",
+        "Formaggio cheddar in tavolette",
+        "Barretta energetica ai cereali",
+        "Mousse di mela in tubetto"
       ],
-      "risposta_corretta": "Lo affittavano per una sera solo per sfoggiarlo e portarlo a braccetto ai party"
+      "risposta_corretta": "Mousse di mela in tubetto"
     },
     {
-      "domanda": "Qual è il soggetto del primissimo video mai caricato su YouTube nel 2005?",
+      "domanda": "Prima di diventare il gigante dei videogiochi che tutti conosciamo, cosa produceva Nintendo alla sua fondazione nel lontano 1889?",
       "opzioni": [
-        "Un gatto che gioca con un gomitolo di lana",
-        "Un ragazzo che suona un assolo di chitarra nella sua cameretta",
-        "Un breve test di trasmissione con la scritta 'Hello World'",
-        "Uno dei fondatori della piattaforma davanti al recinto degli elefanti allo zoo"
+        "Carte da gioco fatte a mano",
+        "Orologi da tasca di precisione",
+        "Carillon e scatole musicali",
+        "Giocattoli meccanici di legno"
       ],
-      "risposta_corretta": "Uno dei fondatori della piattaforma davanti al recinto degli elefanti allo zoo"
+      "risposta_corretta": "Carte da gioco fatte a mano"
     }
   ]
 }
