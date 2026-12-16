@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale unico animale al mondo produce feci a forma di cubo perfetto per evitare che rotolino via dal proprio territorio?",
+      "domanda": "Perché i fenicotteri hanno il caratteristico colore rosa?",
       "opzioni": [
-        "Tasso australiano",
-        "Vombato",
-        "Capibara",
-        "Koala"
+        "Per mimetizzarsi meglio tra i fiori tropicali dei loro habitat",
+        "Perché mangiano principalmente gamberetti e alghe ricchi di carotenoidi",
+        "Per un effetto ottico causato dalla rifrazione della luce sulle piume",
+        "Per via della costante esposizione ai raggi UV del sole"
       ],
-      "risposta_corretta": "Vombato"
+      "risposta_corretta": "Perché mangiano principalmente gamberetti e alghe ricchi di carotenoidi"
     },
     {
-      "domanda": "Prima di chiamarsi 'Google', qual era il nome originale scelto dai fondatori Larry Page e Sergey Brin per il celebre motore di ricerca?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "NetFind",
-        "WebSearch",
-        "PageRank",
-        "BackRub"
+        "Da una parola in codice usata dalla Marina Militare statunitense",
+        "Dal colore blu del primo chip prototipo creato negli anni '90",
+        "Da un re vichingo del X secolo famoso per aver unificato tribù rivali",
+        "Da una metafora sulla trasmissione dei dati attraverso il freddo dell'etere"
       ],
-      "risposta_corretta": "BackRub"
+      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unificato tribù rivali"
     },
     {
-      "domanda": "Come viene chiamato il famosissimo effetto sonoro di un urlo riutilizzato in oltre 400 film, tra cui Star Wars, Indiana Jones e Il Signore degli Anelli?",
+      "domanda": "Quale strano suono è stato registrato (e poi rallentato) dal Sound Designer di Jurassic Park per creare il celebre ruggito del T-Rex?",
       "opzioni": [
-        "L'urlo di Wilhelm",
-        "L'urlo di Hollywood",
-        "L'urlo del Titano",
-        "L'urlo di Spielberg"
+        "Il muggito di una mucca spaventata",
+        "Il verso di un leone marino arrabbiato",
+        "Il barrito di un cucciolo di elefante",
+        "Il soffio di un alligatore del Mississippi"
       ],
-      "risposta_corretta": "L'urlo di Wilhelm"
+      "risposta_corretta": "Il barrito di un cucciolo di elefante"
     },
     {
-      "domanda": "Considerando anche tutti i suoi territori d'oltremare, quale nazione al mondo possiede il maggior numero di fusi orari differenti?",
+      "domanda": "Qual è l'unico Paese al mondo che non ha una capitale ufficiale definita per legge?",
       "opzioni": [
-        "Russia",
-        "Cina",
-        "Francia",
-        "Stati Uniti"
+        "Islanda",
+        "Monaco",
+        "Liechtenstein",
+        "Nauru"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "Nauru"
     },
     {
-      "domanda": "La guerra più breve della storia, combattuta nel 1896 tra il Regno Unito e il Sultanato di Zanzibar, è durata circa:",
+      "domanda": "Nel XVIII secolo in Europa, l'ananas era un simbolo di status così grande che le persone benestanti cosa facevano?",
       "opzioni": [
-        "38 minuti",
-        "2 giorni",
-        "12 ore",
-        "3 giorni"
+        "Lo usavano come valuta ufficiale per comprare cavalli e terreni",
+        "Lo regalavano ai sovrani per ottenere un titolo nobiliare",
+        "Lo affittavano per una sera solo per sfoggiarlo e portarlo a braccetto ai party",
+        "Lo dipingevano d'oro e lo appendevano sopra la porta di casa"
       ],
-      "risposta_corretta": "38 minuti"
+      "risposta_corretta": "Lo affittavano per una sera solo per sfoggiarlo e portarlo a braccetto ai party"
     },
     {
-      "domanda": "Prima di diventare un colosso dei videogiochi, cosa produceva la Nintendo quando è stata fondata a Kyoto nel 1889?",
+      "domanda": "Qual è il soggetto del primissimo video mai caricato su YouTube nel 2005?",
       "opzioni": [
-        "Carte da gioco artigianali",
-        "Orologi da tasca",
-        "Giocattoli di legno",
-        "Macchine da scrivere"
+        "Un gatto che gioca con un gomitolo di lana",
+        "Un ragazzo che suona un assolo di chitarra nella sua cameretta",
+        "Un breve test di trasmissione con la scritta 'Hello World'",
+        "Uno dei fondatori della piattaforma davanti al recinto degli elefanti allo zoo"
       ],
-      "risposta_corretta": "Carte da gioco artigianali"
+      "risposta_corretta": "Uno dei fondatori della piattaforma davanti al recinto degli elefanti allo zoo"
     }
   ]
 }
