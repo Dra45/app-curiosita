@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth' che usiamo quotidianamente sui nostri smartphone?",
+      "domanda": "Qual è il famoso effetto sonoro usato in centinaia di film (da Star Wars a Il Signore degli Anelli) ogni volta che un personaggio cade o viene colpito?",
       "opzioni": [
-        "Da un codice segreto della Guerra Fredda",
-        "Da un antico re vichingo",
-        "Da un errore di traduzione dal giapponese",
-        "Dal soprannome del suo inventore"
+        "L'urlo di Wilhelm",
+        "Il fischio di Hollywood",
+        "Il ruggito THX",
+        "Il colpo di frusta"
       ],
-      "risposta_corretta": "Da un antico re vichingo"
+      "risposta_corretta": "L'urlo di Wilhelm"
     },
     {
-      "domanda": "Nel celebre film 'Jurassic Park' (1993), quale curioso suono reale è stato registrato dai tecnici dell'audio per ricreare i versi di comunicazione tra i Velociraptor?",
+      "domanda": "Nel 2005 è stato caricato il primissimo video nella storia di YouTube. Qual era il soggetto del clip?",
       "opzioni": [
-        "Leoni che ruggiscono a rallentatore",
-        "Tartarughe terrestri durante l'accoppiamento",
-        "Oche infuriate",
-        "Delfini che giocano"
+        "Un co-fondatore del sito allo zoo davanti agli elefanti",
+        "Un gatto che gioca con un gomitolo",
+        "Una canzone suonata con la chitarra",
+        "Un test di ripresa di un paesaggio in montagna"
       ],
-      "risposta_corretta": "Tartarughe terrestri durante l'accoppiamento"
+      "risposta_corretta": "Un co-fondatore del sito allo zoo davanti agli elefanti"
     },
     {
-      "domanda": "Quale Paese al mondo detiene il record per il maggior numero di fusi orari ufficiali (compresi i territori d'oltremare)?",
+      "domanda": "Quale animale marino ha l'abitudine di tenersi per 'mano' con i propri simili mentre dorme per evitare di andare alla deriva con la corrente?",
       "opzioni": [
+        "Il tricheco",
+        "La lontra marina",
+        "Il delfino naso di bottiglia",
+        "La foca monaca"
+      ],
+      "risposta_corretta": "La lontra marina"
+    },
+    {
+      "domanda": "Quale famoso personaggio storico fu costretto a fuggire a gambe levate durante una battuta di caccia perché assalito da un'orda di conigli feroci?",
+      "opzioni": [
+        "Napoleone Bonaparte",
+        "Giulio Cesare",
+        "Enrico VIII",
+        "Winston Churchill"
+      ],
+      "risposta_corretta": "Napoleone Bonaparte"
+    },
+    {
+      "domanda": "In quale Paese del mondo si trova una vera e propria città chiamata ufficialmente 'Batman'?",
+      "opzioni": [
+        "Nuova Zelanda",
         "Stati Uniti",
-        "Francia",
-        "Russia",
-        "Cina"
+        "Turchia",
+        "Sudafrica"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "Turchia"
     },
     {
-      "domanda": "Nel 1932 l'esercito australiano intraprese un'insolita e reale operazione militare d'emergenza nota come 'La Guerra contro...' quale animale?",
+      "domanda": "Prima di scegliere il nome 'Google', qual era il nome provvisorio dato dai fondatori Larry Page e Sergey Brin al loro motore di ricerca?",
       "opzioni": [
-        "I canguri",
-        "I conigli",
-        "I dingo",
-        "Gli emù"
+        "BackRub",
+        "PageRank",
+        "WebSearch",
+        "GlobalFinder"
       ],
-      "risposta_corretta": "Gli emù"
-    },
-    {
-      "domanda": "Prima di diventare l'idraulico più famoso del mondo con il nome di 'Mario', come si chiamava originariamente questo iconico personaggio nei primi videogiochi Nintendo?",
-      "opzioni": [
-        "Red Hat",
-        "Little Carpenter",
-        "Jumpman",
-        "Mr. Video"
-      ],
-      "risposta_corretta": "Jumpman"
-    },
-    {
-      "domanda": "Il regno animale regala sempre grandi sorprese: qual è l'unico animale al mondo noto per produrre feci di forma perfettamente cubica?",
-      "opzioni": [
-        "Il koala",
-        "Il vombato",
-        "L'ornitorinco",
-        "Il diavolo della Tasmania"
-      ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "BackRub"
     }
   ]
 }
