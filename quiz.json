@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Come è stato creato l'iconico e terrificante ruggito del primo Godzilla nel film del 1954?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth' che usiamo quotidianamente sui nostri smartphone?",
       "opzioni": [
-        "Un guanto di pelle strofinato sulle corde di un contrabbasso",
-        "Lo stridio di una pesante porta di metallo arrugginita",
-        "Un ruggito di leone rallentato e modificato",
-        "Il rumore di un motore di aereo mandato al contrario"
+        "Da un codice segreto della Guerra Fredda",
+        "Da un antico re vichingo",
+        "Da un errore di traduzione dal giapponese",
+        "Dal soprannome del suo inventore"
       ],
-      "risposta_corretta": "Un guanto di pelle strofinato sulle corde di un contrabbasso"
+      "risposta_corretta": "Da un antico re vichingo"
     },
     {
-      "domanda": "Qual è stato il primissimo articolo acquistato su Amazon nel lontano 1995?",
+      "domanda": "Nel celebre film 'Jurassic Park' (1993), quale curioso suono reale è stato registrato dai tecnici dell'audio per ricreare i versi di comunicazione tra i Velociraptor?",
       "opzioni": [
-        "Un disco in vinile dei Beatles",
-        "Un libro di concetti informatici e analogie",
-        "Un floppy disk con un gioco per computer",
-        "Una tazza da caffè con il logo della società"
+        "Leoni che ruggiscono a rallentatore",
+        "Tartarughe terrestri durante l'accoppiamento",
+        "Oche infuriate",
+        "Delfini che giocano"
       ],
-      "risposta_corretta": "Un libro di concetti informatici e analogie"
+      "risposta_corretta": "Tartarughe terrestri durante l'accoppiamento"
     },
     {
-      "domanda": "Quale Stato del mondo possiede il maggior numero di fusi orari, conteggiando anche i suoi territori d'oltremare?",
+      "domanda": "Quale Paese al mondo detiene il record per il maggior numero di fusi orari ufficiali (compresi i territori d'oltremare)?",
       "opzioni": [
-        "Russia",
         "Stati Uniti",
-        "Cina",
-        "Francia"
+        "Francia",
+        "Russia",
+        "Cina"
       ],
       "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Quale unico animale al mondo produce insolite feci a forma di cubo per evitare che rotolino via segnando il territorio?",
+      "domanda": "Nel 1932 l'esercito australiano intraprese un'insolita e reale operazione militare d'emergenza nota come 'La Guerra contro...' quale animale?",
       "opzioni": [
-        "L'ornitorinco",
-        "L'istrice",
+        "I canguri",
+        "I conigli",
+        "I dingo",
+        "Gli emù"
+      ],
+      "risposta_corretta": "Gli emù"
+    },
+    {
+      "domanda": "Prima di diventare l'idraulico più famoso del mondo con il nome di 'Mario', come si chiamava originariamente questo iconico personaggio nei primi videogiochi Nintendo?",
+      "opzioni": [
+        "Red Hat",
+        "Little Carpenter",
+        "Jumpman",
+        "Mr. Video"
+      ],
+      "risposta_corretta": "Jumpman"
+    },
+    {
+      "domanda": "Il regno animale regala sempre grandi sorprese: qual è l'unico animale al mondo noto per produrre feci di forma perfettamente cubica?",
+      "opzioni": [
+        "Il koala",
         "Il vombato",
-        "Il capibara"
+        "L'ornitorinco",
+        "Il diavolo della Tasmania"
       ],
       "risposta_corretta": "Il vombato"
-    },
-    {
-      "domanda": "Qual è stato il primo cibo consumato nello spazio da un astronauta americano nel 1962?",
-      "opzioni": [
-        "Zuppa di pomodoro disidratata",
-        "Formaggio cheddar in tavolette",
-        "Barretta energetica ai cereali",
-        "Mousse di mela in tubetto"
-      ],
-      "risposta_corretta": "Mousse di mela in tubetto"
-    },
-    {
-      "domanda": "Prima di diventare il gigante dei videogiochi che tutti conosciamo, cosa produceva Nintendo alla sua fondazione nel lontano 1889?",
-      "opzioni": [
-        "Carte da gioco fatte a mano",
-        "Orologi da tasca di precisione",
-        "Carillon e scatole musicali",
-        "Giocattoli meccanici di legno"
-      ],
-      "risposta_corretta": "Carte da gioco fatte a mano"
     }
   ]
 }
