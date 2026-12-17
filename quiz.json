@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale tra questi animali è famoso per produrre escrementi di forma perfettamente cubica?",
+      "domanda": "Quale famoso attore hollywoodiano ha doppiato personalmente il personaggio di Groot (incluso l'iconico 'Io sono Groot') anche nella versione italiana del film 'I Guardiani della Galassia'?",
       "opzioni": [
-        "L'ornitorinco",
-        "Il diavolo della Tasmania",
-        "Il vombato",
-        "Il koala"
+        "Chris Pratt",
+        "Bradley Cooper",
+        "Vin Diesel",
+        "Dwayne Johnson"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Vin Diesel"
     },
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
+      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Da un re vichingo del X secolo",
-        "Da un errore di battitura di 'BlueToothbrush'",
-        "Dal soprannome del suo inventore",
-        "Da una marca di caramelle alla menta"
+        "Dal colore del primo chip prototipo",
+        "Da un errore di battitura del suo inventore",
+        "Dal titolo di una canzone jazz degli anni '90",
+        "Dal soprannome di un re vichingo"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo"
+      "risposta_corretta": "Dal soprannome di un re vichingo"
     },
     {
-      "domanda": "Da cosa è stato creato il celebre 'codice verde' a cascata che compare all'inizio del film Matrix?",
+      "domanda": "Qual è l'unico paese al mondo la cui bandiera nazionale non ha una forma rettangolare o quadrata?",
       "opzioni": [
-        "Da un generatore casuale di ideogrammi",
-        "Da ricette per il sushi scannerizzate",
-        "Da frammenti del codice sorgente di MS-DOS",
-        "Da equazioni di fisica quantistica"
+        "Nepal",
+        "Bhutan",
+        "Madagascar",
+        "Svizzera"
       ],
-      "risposta_corretta": "Da ricette per il sushi scannerizzate"
+      "risposta_corretta": "Nepal"
     },
     {
-      "domanda": "Quale celebre artista surrealista ha disegnato nel 1969 il logo dei lecca-lecca Chupa Chups?",
+      "domanda": "Nel regno animale esistono adattamenti davvero bizzarri: quale di questi animali è famoso per produrre escrementi a forma di cubo perfetto?",
       "opzioni": [
-        "Salvador Dalí",
-        "René Magritte",
-        "Andy Warhol",
-        "Pablo Picasso"
+        "Ornitorinco",
+        "Koala",
+        "Vombato",
+        "Capibara"
       ],
-      "risposta_corretta": "Salvador Dalí"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Incredibile ma vero: quale stato al mondo possiede il maggior numero di fusi orari al suo interno (considerando anche i territori d'oltremare)?",
+      "domanda": "Nel 1932, l'esercito australiano ha combattuto una vera e propria operazione militare ufficiale (e l'ha persa!) contro quale insolito avversario?",
       "opzioni": [
-        "La Francia",
-        "Gli Stati Uniti",
-        "Il Regno Unito",
-        "La Russia"
-      ],
-      "risposta_corretta": "La Francia"
-    },
-    {
-      "domanda": "Nel 1932, l'esercito australiano combatté una bizzarra 'guerra' ufficiale (e la perse!) contro quale nemico?",
-      "opzioni": [
-        "Un'invasione di dingo",
-        "Una piaga di conigli",
-        "Uno stormo di emù",
-        "Un gruppo di canguri rossi"
+        "Una tribù di canguri",
+        "Un'invasione di conigli",
+        "Un gruppo di pirati",
+        "Uno stormo di emù"
       ],
       "risposta_corretta": "Uno stormo di emù"
+    },
+    {
+      "domanda": "Come è stata scoperta per caso la tecnologia alla base del forno a microonde negli anni '40?",
+      "opzioni": [
+        "Una tazza di caffè si è scaldata vicino a una radio",
+        "Un fulmine ha colpito un'antenna radar ad alta potenza",
+        "Una barretta di cioccolato si è sciolta nella tasca di un ingegnere",
+        "Un esperimento su dei pop-corn è esploso in laboratorio"
+      ],
+      "risposta_corretta": "Una barretta di cioccolato si è sciolta nella tasca di un ingegnere"
     }
   ]
 }
