@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale famoso attore hollywoodiano ha doppiato personalmente il personaggio di Groot (incluso l'iconico 'Io sono Groot') anche nella versione italiana del film 'I Guardiani della Galassia'?",
+      "domanda": "Prima di chiamarsi ufficialmente Google, qual era il nome originale del celebre motore di ricerca creato da Larry Page e Sergey Brin?",
       "opzioni": [
-        "Chris Pratt",
-        "Bradley Cooper",
-        "Vin Diesel",
-        "Dwayne Johnson"
+        "PageRank",
+        "GoNet",
+        "WebSearch",
+        "BackRub"
       ],
-      "risposta_corretta": "Vin Diesel"
+      "risposta_corretta": "BackRub"
     },
     {
-      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
+      "domanda": "Quale animale possiede pupille orizzontali e rettangolari che gli garantiscono una visione panoramica quasi a 300 gradi per avvistare i predatori?",
       "opzioni": [
-        "Dal colore del primo chip prototipo",
-        "Da un errore di battitura del suo inventore",
-        "Dal titolo di una canzone jazz degli anni '90",
-        "Dal soprannome di un re vichingo"
+        "Il camaleonte",
+        "La capra",
+        "Il gatto",
+        "Il gufo"
       ],
-      "risposta_corretta": "Dal soprannome di un re vichingo"
+      "risposta_corretta": "La capra"
     },
     {
-      "domanda": "Qual è l'unico paese al mondo la cui bandiera nazionale non ha una forma rettangolare o quadrata?",
+      "domanda": "Nel 1932, l'esercito australiano ha ingaggiato una bizzarra operazione militare ufficiale contro una prolifica popolazione animale. Di quale specie si trattava?",
+      "opzioni": [
+        "I conigli",
+        "I dingo",
+        "Gli emù",
+        "I canguri"
+      ],
+      "risposta_corretta": "Gli emù"
+    },
+    {
+      "domanda": "Qual è l'unico paese al mondo a possedere una bandiera nazionale che non ha forma rettangolare né quadrata?",
       "opzioni": [
         "Nepal",
+        "Svizzera",
         "Bhutan",
-        "Madagascar",
-        "Svizzera"
+        "Città del Vaticano"
       ],
       "risposta_corretta": "Nepal"
     },
     {
-      "domanda": "Nel regno animale esistono adattamenti davvero bizzarri: quale di questi animali è famoso per produrre escrementi a forma di cubo perfetto?",
+      "domanda": "Nel film 'The Matrix', da cosa è stata creata l'iconica 'pioggia di codice verde' che scorre sugli schermi?",
       "opzioni": [
-        "Ornitorinco",
-        "Koala",
-        "Vombato",
-        "Capibara"
+        "Dai nomi dei membri del cast scritti in katakana",
+        "Da equazioni matematiche complesse",
+        "Da ricette di sushi giapponese al contrario",
+        "Da poesie d'amore in codice binario"
       ],
-      "risposta_corretta": "Vombato"
+      "risposta_corretta": "Da ricette di sushi giapponese al contrario"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano ha combattuto una vera e propria operazione militare ufficiale (e l'ha persa!) contro quale insolito avversario?",
+      "domanda": "Quale famosissima piattaforma web è nata originariamente nel 2005 come sito di incontri online?",
       "opzioni": [
-        "Una tribù di canguri",
-        "Un'invasione di conigli",
-        "Un gruppo di pirati",
-        "Uno stormo di emù"
+        "YouTube",
+        "Twitter",
+        "Instagram",
+        "TikTok"
       ],
-      "risposta_corretta": "Uno stormo di emù"
-    },
-    {
-      "domanda": "Come è stata scoperta per caso la tecnologia alla base del forno a microonde negli anni '40?",
-      "opzioni": [
-        "Una tazza di caffè si è scaldata vicino a una radio",
-        "Un fulmine ha colpito un'antenna radar ad alta potenza",
-        "Una barretta di cioccolato si è sciolta nella tasca di un ingegnere",
-        "Un esperimento su dei pop-corn è esploso in laboratorio"
-      ],
-      "risposta_corretta": "Una barretta di cioccolato si è sciolta nella tasca di un ingegnere"
+      "risposta_corretta": "YouTube"
     }
   ]
 }
