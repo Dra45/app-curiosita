@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Prima di chiamarsi ufficialmente Google, qual era il nome originale del celebre motore di ricerca creato da Larry Page e Sergey Brin?",
+      "domanda": "A chi deve il suo nome la tecnologia wireless 'Bluetooth', inventata negli anni '90?",
       "opzioni": [
-        "PageRank",
-        "GoNet",
-        "WebSearch",
-        "BackRub"
+        "A una specie di squalo bioluminescente",
+        "A un re vichingo del X secolo",
+        "A un progetto segreto della NASA",
+        "Al nickname dello sviluppatore che l'ha ideata"
       ],
-      "risposta_corretta": "BackRub"
+      "risposta_corretta": "A un re vichingo del X secolo"
     },
     {
-      "domanda": "Quale animale possiede pupille orizzontali e rettangolari che gli garantiscono una visione panoramica quasi a 300 gradi per avvistare i predatori?",
+      "domanda": "Quale celebre effetto sonoro viene inserito per scherzo in centinaia di film famosi, da Star Wars ai cinecomic Marvel, ogni volta che un personaggio cade?",
       "opzioni": [
-        "Il camaleonte",
-        "La capra",
-        "Il gatto",
-        "Il gufo"
+        "L'Urlo di Wilhelm",
+        "Il Ruggito THX",
+        "Il Sospiro di Hollywood",
+        "L'Effetto Godzilla"
       ],
-      "risposta_corretta": "La capra"
+      "risposta_corretta": "L'Urlo di Wilhelm"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano ha ingaggiato una bizzarra operazione militare ufficiale contro una prolifica popolazione animale. Di quale specie si trattava?",
+      "domanda": "Quale Stato al mondo possiede il maggior numero di fusi orari ufficiali, se si includono anche i suoi territori d'oltremare?",
       "opzioni": [
-        "I conigli",
-        "I dingo",
-        "Gli emù",
-        "I canguri"
+        "Russia",
+        "Regno Unito",
+        "Francia",
+        "Stati Uniti"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Qual è l'unico paese al mondo a possedere una bandiera nazionale che non ha forma rettangolare né quadrata?",
+      "domanda": "Quale curioso animale produce feci a forma di cubo perfetto per evitare che rotolino via quando marca il territorio?",
       "opzioni": [
-        "Nepal",
-        "Svizzera",
-        "Bhutan",
-        "Città del Vaticano"
+        "Armadillo",
+        "Vombato",
+        "Ippopotamo",
+        "Koala"
       ],
-      "risposta_corretta": "Nepal"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Nel film 'The Matrix', da cosa è stata creata l'iconica 'pioggia di codice verde' che scorre sugli schermi?",
+      "domanda": "Nel 1932 l'esercito australiano venne impiegato in una vera e bizzarra 'guerra' (poi persa) contro l'invasione di quale animale?",
       "opzioni": [
-        "Dai nomi dei membri del cast scritti in katakana",
-        "Da equazioni matematiche complesse",
-        "Da ricette di sushi giapponese al contrario",
-        "Da poesie d'amore in codice binario"
+        "Conigli selvatici",
+        "Dingo",
+        "Canguri rossi",
+        "Emu"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponese al contrario"
+      "risposta_corretta": "Emu"
     },
     {
-      "domanda": "Quale famosissima piattaforma web è nata originariamente nel 2005 come sito di incontri online?",
+      "domanda": "Qual è l'unico alimento naturale conosciuto che potenzialmente non scade mai, tanto da esser stato trovato ancora commestibile nelle tombe degli antichi Egizi?",
       "opzioni": [
-        "YouTube",
-        "Twitter",
-        "Instagram",
-        "TikTok"
+        "Olio d'oliva",
+        "Miele",
+        "Aceto balsamico",
+        "Riso grezzo"
       ],
-      "risposta_corretta": "YouTube"
+      "risposta_corretta": "Miele"
     }
   ]
 }
