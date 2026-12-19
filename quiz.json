@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "A chi deve il suo nome la tecnologia wireless 'Bluetooth', inventata negli anni '90?",
+      "domanda": "Qual è stato il primo prodotto in assoluto ad essere stato acquistato nella vita reale utilizzando Bitcoin nel 2010?",
       "opzioni": [
-        "A una specie di squalo bioluminescente",
-        "A un re vichingo del X secolo",
-        "A un progetto segreto della NASA",
-        "Al nickname dello sviluppatore che l'ha ideata"
+        "Due pizze",
+        "Una felpa con cappuccio",
+        "Un biglietto aereo",
+        "Un videogioco"
       ],
-      "risposta_corretta": "A un re vichingo del X secolo"
+      "risposta_corretta": "Due pizze"
     },
     {
-      "domanda": "Quale celebre effetto sonoro viene inserito per scherzo in centinaia di film famosi, da Star Wars ai cinecomic Marvel, ogni volta che un personaggio cade?",
+      "domanda": "Il famoso urlo cinematografico 'Wilhelm Scream', usato come citazione in centinaia di film tra cui Star Wars e Indiana Jones, da dove prende originariamente il nome?",
       "opzioni": [
-        "L'Urlo di Wilhelm",
-        "Il Ruggito THX",
-        "Il Sospiro di Hollywood",
-        "L'Effetto Godzilla"
+        "Da un personaggio secondario di un film western del 1951",
+        "Da un cane da caccia che emetteva un suono simile",
+        "Da un personaggio di una serie animata degli anni '90",
+        "Da un fonico che l'ha accidentalmente registrato"
       ],
-      "risposta_corretta": "L'Urlo di Wilhelm"
+      "risposta_corretta": "Da un personaggio secondario di un film western del 1951"
     },
     {
-      "domanda": "Quale Stato al mondo possiede il maggior numero di fusi orari ufficiali, se si includono anche i suoi territori d'oltremare?",
+      "domanda": "Quale animale marsupiale è celebre in natura per essere l'unico capace di produrre feci a forma di cubo perfetto?",
       "opzioni": [
-        "Russia",
-        "Regno Unito",
-        "Francia",
-        "Stati Uniti"
+        "L'ornitorinco",
+        "Il diavolo della Tasmania",
+        "Il koala",
+        "Il vombato"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quale curioso animale produce feci a forma di cubo perfetto per evitare che rotolino via quando marca il territorio?",
+      "domanda": "Cos'è il celebre 'Punto Nemo' di cui si sente spesso parlare in geografia e nella scienza spaziale?",
       "opzioni": [
-        "Armadillo",
-        "Vombato",
-        "Ippopotamo",
-        "Koala"
+        "Il punto esatto in cui si incrociano tutti i fusi orari",
+        "La fossa marina più profonda del pianeta",
+        "L'isola con la più alta densità di popolazione al mondo",
+        "Il luogo della Terra più lontano da qualsiasi terra emersa"
       ],
-      "risposta_corretta": "Vombato"
+      "risposta_corretta": "Il luogo della Terra più lontano da qualsiasi terra emersa"
     },
     {
-      "domanda": "Nel 1932 l'esercito australiano venne impiegato in una vera e bizzarra 'guerra' (poi persa) contro l'invasione di quale animale?",
+      "domanda": "Alla fine degli anni '80, la Pepsi divenne per breve tempo la sesta forza militare navale al mondo grazie a un accordo commerciale con quale Paese?",
       "opzioni": [
-        "Conigli selvatici",
-        "Dingo",
-        "Canguri rossi",
-        "Emu"
+        "Cuba",
+        "La Cina",
+        "La Germania Est",
+        "L'Unione Sovietica"
       ],
-      "risposta_corretta": "Emu"
+      "risposta_corretta": "L'Unione Sovietica"
     },
     {
-      "domanda": "Qual è l'unico alimento naturale conosciuto che potenzialmente non scade mai, tanto da esser stato trovato ancora commestibile nelle tombe degli antichi Egizi?",
+      "domanda": "Qual è stato il primo videogioco della storia ad essere stato giocato nello spazio da un astronauta a bordo di una stazione spaziale?",
       "opzioni": [
-        "Olio d'oliva",
-        "Miele",
-        "Aceto balsamico",
-        "Riso grezzo"
+        "Space Invaders",
+        "Tetris",
+        "Pac-Man",
+        "Pong"
       ],
-      "risposta_corretta": "Miele"
+      "risposta_corretta": "Tetris"
     }
   ]
 }
