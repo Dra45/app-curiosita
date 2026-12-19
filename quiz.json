@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primo prodotto in assoluto ad essere stato acquistato nella vita reale utilizzando Bitcoin nel 2010?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Due pizze",
-        "Una felpa con cappuccio",
-        "Un biglietto aereo",
-        "Un videogioco"
+        "Da un codice segreto usato nella Seconda Guerra Mondiale",
+        "Da una razza di cane da caccia scandinava",
+        "Dal nickname del programmatore che l'ha creata",
+        "Da un re vichingo noto per avere un dente scuro o rovinato"
       ],
-      "risposta_corretta": "Due pizze"
+      "risposta_corretta": "Da un re vichingo noto per avere un dente scuro o rovinato"
     },
     {
-      "domanda": "Il famoso urlo cinematografico 'Wilhelm Scream', usato come citazione in centinaia di film tra cui Star Wars e Indiana Jones, da dove prende originariamente il nome?",
+      "domanda": "Per quale motivo i fenicotteri hanno il caratteristico piumaggio rosa?",
       "opzioni": [
-        "Da un personaggio secondario di un film western del 1951",
-        "Da un cane da caccia che emetteva un suono simile",
-        "Da un personaggio di una serie animata degli anni '90",
-        "Da un fonico che l'ha accidentalmente registrato"
+        "Per mimetizzarsi meglio al tramonto dai predatori",
+        "A causa dei carotenoidi presenti nei gamberetti e nelle alghe di cui si nutrono",
+        "Per via di una reazione chimica della pelle al sole tropicale",
+        "Per attirare i partner durante la stagione del corteggiamento"
       ],
-      "risposta_corretta": "Da un personaggio secondario di un film western del 1951"
+      "risposta_corretta": "A causa dei carotenoidi presenti nei gamberetti e nelle alghe di cui si nutrono"
     },
     {
-      "domanda": "Quale animale marsupiale è celebre in natura per essere l'unico capace di produrre feci a forma di cubo perfetto?",
+      "domanda": "Qual è il nome del celebre urlo sonoro riutilizzato come 'inside joke' in centinaia di film, tra cui Star Wars e Indiana Jones?",
       "opzioni": [
-        "L'ornitorinco",
-        "Il diavolo della Tasmania",
-        "Il koala",
-        "Il vombato"
+        "The Tarzan Yell",
+        "The Wilhelm Scream",
+        "The Hollywood Scream",
+        "The Godzilla Roar"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "The Wilhelm Scream"
     },
     {
-      "domanda": "Cos'è il celebre 'Punto Nemo' di cui si sente spesso parlare in geografia e nella scienza spaziale?",
+      "domanda": "Se si contano anche tutti i territori d'oltremare, quale Paese possiede il maggior numero di fusi orari al mondo?",
       "opzioni": [
-        "Il punto esatto in cui si incrociano tutti i fusi orari",
-        "La fossa marina più profonda del pianeta",
-        "L'isola con la più alta densità di popolazione al mondo",
-        "Il luogo della Terra più lontano da qualsiasi terra emersa"
+        "Cina",
+        "Stati Uniti",
+        "Francia",
+        "Russia"
       ],
-      "risposta_corretta": "Il luogo della Terra più lontano da qualsiasi terra emersa"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Alla fine degli anni '80, la Pepsi divenne per breve tempo la sesta forza militare navale al mondo grazie a un accordo commerciale con quale Paese?",
+      "domanda": "Quale alimento ha ispirato il designer Toru Iwatani per la forma iconica del videogioco Pac-Man?",
       "opzioni": [
-        "Cuba",
-        "La Cina",
-        "La Germania Est",
-        "L'Unione Sovietica"
+        "Una forma di formaggio svizzero",
+        "Una pizza a cui mancava una fetta",
+        "Un limone tagliato a metà",
+        "Un biscotto della fortuna aperto"
       ],
-      "risposta_corretta": "L'Unione Sovietica"
+      "risposta_corretta": "Una pizza a cui mancava una fetta"
     },
     {
-      "domanda": "Qual è stato il primo videogioco della storia ad essere stato giocato nello spazio da un astronauta a bordo di una stazione spaziale?",
+      "domanda": "Nel 1932, l'esercito australiano ingaggiò un'insolita 'guerra' (e fu sconfitto!) contro quale specie di animali?",
       "opzioni": [
-        "Space Invaders",
-        "Tetris",
-        "Pac-Man",
-        "Pong"
+        "I dingo",
+        "Gli emù",
+        "I coccodrilli",
+        "I canguri"
       ],
-      "risposta_corretta": "Tetris"
+      "risposta_corretta": "Gli emù"
     }
   ]
 }
