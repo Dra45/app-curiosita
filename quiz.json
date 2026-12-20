@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è l'unico animale conosciuto al mondo a produrre feci di forma quasi perfettamente cubica?",
+      "domanda": "Da dove deriva il celebre nome della tecnologia wireless 'Bluetooth' che usiamo tutti i giorni?",
       "opzioni": [
-        "Il wombat",
-        "L'ornitorinco",
-        "Il bradipo",
-        "Il koala"
+        "Dal nome del laboratorio di ricerca in cui è stata creata",
+        "Dal soprannome di un re vichingo amante delle more",
+        "Da un acronimo inventato dai fondatori di Nokia ed Ericsson",
+        "Da un codice segreto svedese della Seconda Guerra Mondiale"
       ],
-      "risposta_corretta": "Il wombat"
+      "risposta_corretta": "Dal soprannome di un re vichingo amante delle more"
     },
     {
-      "domanda": "Quale celebre attore ha rifiutato il ruolo di Neo nel film 'Matrix' per girare 'Wild Wild West', ammettendo poi di non aver capito la trama del film dei fratelli Wachowski?",
+      "domanda": "Nel film cult 'Jurassic Park' (1993), l'iconico e terrorizzante ruggito del T-Rex è stato creato combinando vari versi di animali. Quale di questi era l'elemento principale?",
       "opzioni": [
-        "Will Smith",
-        "Nicolas Cage",
-        "Tom Cruise",
-        "Brad Pitt"
+        "Il barrito di un piccolo elefante",
+        "Il verso di un orso grizzly",
+        "Il ruggito di un leone marino",
+        "Il soffio di un alligatore"
       ],
-      "risposta_corretta": "Will Smith"
+      "risposta_corretta": "Il barrito di un piccolo elefante"
     },
     {
-      "domanda": "Il primissimo video mai caricato su YouTube nel 2005 dura solo 19 secondi e mostra uno dei co-fondatori della piattaforma. Dove è stato girato?",
+      "domanda": "Nel regno animale esistono infinite curiosità: qual è l'unico animale conosciuto al mondo capace di produrre feci a forma di cubo perfetto?",
       "opzioni": [
-        "Durante una festa di laurea",
-        "Allo zoo di San Diego",
-        "In un garage a San Francisco",
-        "In una pizzeria di New York"
+        "Il vombato",
+        "Il tasso del miele",
+        "Il capibara",
+        "Il pangolino"
       ],
-      "risposta_corretta": "Allo zoo di San Diego"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Considerando tutti i suoi territori d'oltremare, quale Paese detiene il record mondiale per il maggior numero di fusi orari differenti?",
+      "domanda": "Oggi è un colosso mondiale dei videogiochi, ma cosa produceva originariamente la Nintendo quando è stata fondata nel lontano 1889?",
       "opzioni": [
-        "La Russia",
-        "La Francia",
-        "Il Regno Unito",
-        "Gli Stati Uniti"
+        "Orologi da tasca in argento",
+        "Strumenti musicali per il teatro",
+        "Carte da gioco tradizionali fatte a mano",
+        "Giocattoli meccanici di legno"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Carte da gioco tradizionali fatte a mano"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano venne impiegato in una bizzarra operazione militare (da cui uscì sconfitto) contro l'invasione di quale animale?",
+      "domanda": "Esiste un piccolo Stato insulare nel Pacifico che detiene un record geografico bizzarro: qual è l'unico Paese al mondo a NON avere una capitale ufficiale?",
       "opzioni": [
-        "I rospi delle canne",
-        "I dingo",
-        "Gli emù",
-        "I canguri"
+        "Lussemburgo",
+        "Islanda",
+        "Nauru",
+        "Liechtenstein"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Nauru"
     },
     {
-      "domanda": "Da dove deriva il celebre nome della tecnologia di connessione wireless 'Bluetooth'?",
+      "domanda": "Negli anni '30 fu invenzione geniale per pulire la carta da parati dalla fuliggine dei camini. Oggi è uno dei giochi per bambini più famosi di sempre: di cosa si tratta?",
       "opzioni": [
-        "Da una metafora sulla profondità dell'oceano",
-        "Da un errore di battitura del creatore",
-        "Dal soprannome del cane del suo inventore",
-        "Da un re vichingo del X secolo"
+        "Il Das",
+        "Lo Slinky (la molla colorata)",
+        "I mattoncini Lego",
+        "La pasta da modellare Play-Doh"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo"
+      "risposta_corretta": "La pasta da modellare Play-Doh"
     }
   ]
 }
