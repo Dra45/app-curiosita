@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless 'Bluetooth'?",
+      "domanda": "Qual è l'unico animale conosciuto al mondo a produrre feci di forma quasi perfettamente cubica?",
       "opzioni": [
-        "Da un codice segreto usato nella Seconda Guerra Mondiale",
-        "Da una razza di cane da caccia scandinava",
-        "Dal nickname del programmatore che l'ha creata",
-        "Da un re vichingo noto per avere un dente scuro o rovinato"
+        "Il wombat",
+        "L'ornitorinco",
+        "Il bradipo",
+        "Il koala"
       ],
-      "risposta_corretta": "Da un re vichingo noto per avere un dente scuro o rovinato"
+      "risposta_corretta": "Il wombat"
     },
     {
-      "domanda": "Per quale motivo i fenicotteri hanno il caratteristico piumaggio rosa?",
+      "domanda": "Quale celebre attore ha rifiutato il ruolo di Neo nel film 'Matrix' per girare 'Wild Wild West', ammettendo poi di non aver capito la trama del film dei fratelli Wachowski?",
       "opzioni": [
-        "Per mimetizzarsi meglio al tramonto dai predatori",
-        "A causa dei carotenoidi presenti nei gamberetti e nelle alghe di cui si nutrono",
-        "Per via di una reazione chimica della pelle al sole tropicale",
-        "Per attirare i partner durante la stagione del corteggiamento"
+        "Will Smith",
+        "Nicolas Cage",
+        "Tom Cruise",
+        "Brad Pitt"
       ],
-      "risposta_corretta": "A causa dei carotenoidi presenti nei gamberetti e nelle alghe di cui si nutrono"
+      "risposta_corretta": "Will Smith"
     },
     {
-      "domanda": "Qual è il nome del celebre urlo sonoro riutilizzato come 'inside joke' in centinaia di film, tra cui Star Wars e Indiana Jones?",
+      "domanda": "Il primissimo video mai caricato su YouTube nel 2005 dura solo 19 secondi e mostra uno dei co-fondatori della piattaforma. Dove è stato girato?",
       "opzioni": [
-        "The Tarzan Yell",
-        "The Wilhelm Scream",
-        "The Hollywood Scream",
-        "The Godzilla Roar"
+        "Durante una festa di laurea",
+        "Allo zoo di San Diego",
+        "In un garage a San Francisco",
+        "In una pizzeria di New York"
       ],
-      "risposta_corretta": "The Wilhelm Scream"
+      "risposta_corretta": "Allo zoo di San Diego"
     },
     {
-      "domanda": "Se si contano anche tutti i territori d'oltremare, quale Paese possiede il maggior numero di fusi orari al mondo?",
+      "domanda": "Considerando tutti i suoi territori d'oltremare, quale Paese detiene il record mondiale per il maggior numero di fusi orari differenti?",
       "opzioni": [
-        "Cina",
-        "Stati Uniti",
-        "Francia",
-        "Russia"
+        "La Russia",
+        "La Francia",
+        "Il Regno Unito",
+        "Gli Stati Uniti"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "Quale alimento ha ispirato il designer Toru Iwatani per la forma iconica del videogioco Pac-Man?",
+      "domanda": "Nel 1932, l'esercito australiano venne impiegato in una bizzarra operazione militare (da cui uscì sconfitto) contro l'invasione di quale animale?",
       "opzioni": [
-        "Una forma di formaggio svizzero",
-        "Una pizza a cui mancava una fetta",
-        "Un limone tagliato a metà",
-        "Un biscotto della fortuna aperto"
-      ],
-      "risposta_corretta": "Una pizza a cui mancava una fetta"
-    },
-    {
-      "domanda": "Nel 1932, l'esercito australiano ingaggiò un'insolita 'guerra' (e fu sconfitto!) contro quale specie di animali?",
-      "opzioni": [
+        "I rospi delle canne",
         "I dingo",
         "Gli emù",
-        "I coccodrilli",
         "I canguri"
       ],
       "risposta_corretta": "Gli emù"
+    },
+    {
+      "domanda": "Da dove deriva il celebre nome della tecnologia di connessione wireless 'Bluetooth'?",
+      "opzioni": [
+        "Da una metafora sulla profondità dell'oceano",
+        "Da un errore di battitura del creatore",
+        "Dal soprannome del cane del suo inventore",
+        "Da un re vichingo del X secolo"
+      ],
+      "risposta_corretta": "Da un re vichingo del X secolo"
     }
   ]
 }
