@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primissimo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Nel famoso film 'The Matrix', da cosa sono davvero composti i caratteri verdi del codice che scende sullo schermo?",
       "opzioni": [
-        "Un gatto che suona il pianoforte",
-        "Una dimostrazione di uno skateboard",
-        "Un videoclip musicale di una band emergente",
-        "Un ragazzo allo zoo davanti agli elefanti"
+        "Frammenti di codice C++ di un vecchio sistema operativo",
+        "Ricette di sushi scannerizzate da un libro di cucina giapponese",
+        "Traduzioni in giapponese di poesie tradizionali haiku",
+        "Simboli casuali creati da un algoritmo di crittografia"
       ],
-      "risposta_corretta": "Un ragazzo allo zoo davanti agli elefanti"
+      "risposta_corretta": "Ricette di sushi scannerizzate da un libro di cucina giapponese"
     },
     {
-      "domanda": "Nel celebre film 'Jurassic Park' (1993), come è stato creato il terrorizzante ruggito del T-Rex?",
+      "domanda": "Nel maggio 2010 è stato effettuato il primo acquisto documentato nella storia usando Bitcoin. Che cosa è stato comprato?",
       "opzioni": [
-        "Amplificando il suono di una leonessa che ruggisce sott'acqua",
-        "Mixando il verso di un cucciolo d'elefante, una tigre e un alligatore",
-        "Registrando un orso polare furioso combinato con un leone marino",
-        "Usando sintetizzatori elettronici e il suono di un motore d'aereo"
+        "Una maglietta di marca",
+        "Un computer portatile usato",
+        "Due pizze a domicilio",
+        "Un biglietto aereo per Tokyo"
       ],
-      "risposta_corretta": "Mixando il verso di un cucciolo d'elefante, una tigre e un alligatore"
+      "risposta_corretta": "Due pizze a domicilio"
     },
     {
-      "domanda": "Perché le lontre marine hanno l'abitudine di tenersi per mano mentre dormono in acqua?",
+      "domanda": "Nel 1989, in seguito a uno scambio commerciale per la fornitura di bibite, quale azienda divenne temporaneamente proprietaria di una delle più grandi flotte militari di sottomarini al mondo?",
       "opzioni": [
-        "Per mostrare affetto al proprio partner per tutta la vita",
-        "Per evitare di andare alla deriva a causa delle correnti",
-        "Per spaventare i predatori fingendo di essere un animale più grande",
-        "Per regolare la temperatura corporea durante la notte"
+        "Coca-Cola",
+        "Pepsi",
+        "Red Bull",
+        "Sprite"
       ],
-      "risposta_corretta": "Per evitare di andare alla deriva a causa delle correnti"
+      "risposta_corretta": "Pepsi"
     },
     {
-      "domanda": "In quale Paese è stata inventata la famigerata 'Pizza con l'ananas' (Pizza Hawaiana)?",
+      "domanda": "Nel regno animale esistono molte curiosità bizzarre. Quale tra questi animali è l'unico noto per produrre feci a forma di cubo perfetto?",
       "opzioni": [
-        "Stati Uniti (Hawaii)",
-        "Australia",
-        "Regno Unito",
-        "Canada"
+        "L'ornitorinco",
+        "Il capibara",
+        "Il koala",
+        "Il vombato"
       ],
-      "risposta_corretta": "Canada"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quale tra questi Paesi è famoso per essere completamente privo di popolazione nativa di zanzare?",
+      "domanda": "Quale tra questi alimenti ha la straordinaria proprietà di non andare mai a male, al punto che ne sono stati trovati campioni ancora commestibili nelle tombe degli antichi egizi?",
       "opzioni": [
-        "Islanda",
-        "Svizzera",
-        "Norvegia",
-        "Nuova Zelanda"
+        "L'olio d'oliva",
+        "Il sale marino",
+        "Il miele",
+        "Il riso bianco"
       ],
-      "risposta_corretta": "Islanda"
+      "risposta_corretta": "Il miele"
     },
     {
-      "domanda": "Da dove deriva il nome della famosa tecnologia wireless 'Bluetooth'?",
+      "domanda": "La bambola Barbie è un'icona mondiale della cultura pop fin dal 1959. Ma qual è il suo nome completo ufficiale?",
       "opzioni": [
-        "Da un personaggio della mitologia greca legato ai messaggi",
-        "Da un errore di traduzione di un brevetto di trasmissione dati",
-        "Dal soprannome di un re vichingo del X secolo",
-        "Dal nome in codice di un sottomarino della Seconda Guerra Mondiale"
+        "Barbara Margaret Smith",
+        "Barbara Ann Montgomery",
+        "Barbara Millicent Roberts",
+        "Barbara Jean Taylor"
       ],
-      "risposta_corretta": "Dal soprannome di un re vichingo del X secolo"
+      "risposta_corretta": "Barbara Millicent Roberts"
     }
   ]
 }
