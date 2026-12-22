@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il celebre nome della tecnologia wireless 'Bluetooth' che usiamo tutti i giorni?",
+      "domanda": "Qual è stato il primissimo video in assoluto caricato su YouTube nel 2005?",
       "opzioni": [
-        "Dal nome del laboratorio di ricerca in cui è stata creata",
-        "Dal soprannome di un re vichingo amante delle more",
-        "Da un acronimo inventato dai fondatori di Nokia ed Ericsson",
-        "Da un codice segreto svedese della Seconda Guerra Mondiale"
+        "Un gatto che suona il pianoforte",
+        "Una dimostrazione di uno skateboard",
+        "Un videoclip musicale di una band emergente",
+        "Un ragazzo allo zoo davanti agli elefanti"
       ],
-      "risposta_corretta": "Dal soprannome di un re vichingo amante delle more"
+      "risposta_corretta": "Un ragazzo allo zoo davanti agli elefanti"
     },
     {
-      "domanda": "Nel film cult 'Jurassic Park' (1993), l'iconico e terrorizzante ruggito del T-Rex è stato creato combinando vari versi di animali. Quale di questi era l'elemento principale?",
+      "domanda": "Nel celebre film 'Jurassic Park' (1993), come è stato creato il terrorizzante ruggito del T-Rex?",
       "opzioni": [
-        "Il barrito di un piccolo elefante",
-        "Il verso di un orso grizzly",
-        "Il ruggito di un leone marino",
-        "Il soffio di un alligatore"
+        "Amplificando il suono di una leonessa che ruggisce sott'acqua",
+        "Mixando il verso di un cucciolo d'elefante, una tigre e un alligatore",
+        "Registrando un orso polare furioso combinato con un leone marino",
+        "Usando sintetizzatori elettronici e il suono di un motore d'aereo"
       ],
-      "risposta_corretta": "Il barrito di un piccolo elefante"
+      "risposta_corretta": "Mixando il verso di un cucciolo d'elefante, una tigre e un alligatore"
     },
     {
-      "domanda": "Nel regno animale esistono infinite curiosità: qual è l'unico animale conosciuto al mondo capace di produrre feci a forma di cubo perfetto?",
+      "domanda": "Perché le lontre marine hanno l'abitudine di tenersi per mano mentre dormono in acqua?",
       "opzioni": [
-        "Il vombato",
-        "Il tasso del miele",
-        "Il capibara",
-        "Il pangolino"
+        "Per mostrare affetto al proprio partner per tutta la vita",
+        "Per evitare di andare alla deriva a causa delle correnti",
+        "Per spaventare i predatori fingendo di essere un animale più grande",
+        "Per regolare la temperatura corporea durante la notte"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Per evitare di andare alla deriva a causa delle correnti"
     },
     {
-      "domanda": "Oggi è un colosso mondiale dei videogiochi, ma cosa produceva originariamente la Nintendo quando è stata fondata nel lontano 1889?",
+      "domanda": "In quale Paese è stata inventata la famigerata 'Pizza con l'ananas' (Pizza Hawaiana)?",
       "opzioni": [
-        "Orologi da tasca in argento",
-        "Strumenti musicali per il teatro",
-        "Carte da gioco tradizionali fatte a mano",
-        "Giocattoli meccanici di legno"
+        "Stati Uniti (Hawaii)",
+        "Australia",
+        "Regno Unito",
+        "Canada"
       ],
-      "risposta_corretta": "Carte da gioco tradizionali fatte a mano"
+      "risposta_corretta": "Canada"
     },
     {
-      "domanda": "Esiste un piccolo Stato insulare nel Pacifico che detiene un record geografico bizzarro: qual è l'unico Paese al mondo a NON avere una capitale ufficiale?",
+      "domanda": "Quale tra questi Paesi è famoso per essere completamente privo di popolazione nativa di zanzare?",
       "opzioni": [
-        "Lussemburgo",
         "Islanda",
-        "Nauru",
-        "Liechtenstein"
+        "Svizzera",
+        "Norvegia",
+        "Nuova Zelanda"
       ],
-      "risposta_corretta": "Nauru"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Negli anni '30 fu invenzione geniale per pulire la carta da parati dalla fuliggine dei camini. Oggi è uno dei giochi per bambini più famosi di sempre: di cosa si tratta?",
+      "domanda": "Da dove deriva il nome della famosa tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Il Das",
-        "Lo Slinky (la molla colorata)",
-        "I mattoncini Lego",
-        "La pasta da modellare Play-Doh"
+        "Da un personaggio della mitologia greca legato ai messaggi",
+        "Da un errore di traduzione di un brevetto di trasmissione dati",
+        "Dal soprannome di un re vichingo del X secolo",
+        "Dal nome in codice di un sottomarino della Seconda Guerra Mondiale"
       ],
-      "risposta_corretta": "La pasta da modellare Play-Doh"
+      "risposta_corretta": "Dal soprannome di un re vichingo del X secolo"
     }
   ]
 }
