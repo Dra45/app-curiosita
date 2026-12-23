@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel famoso film 'The Matrix', da cosa sono davvero composti i caratteri verdi del codice che scende sullo schermo?",
+      "domanda": "Qual è stato il soggetto del primissimo video caricato su YouTube nel 2005?",
       "opzioni": [
-        "Frammenti di codice C++ di un vecchio sistema operativo",
-        "Ricette di sushi scannerizzate da un libro di cucina giapponese",
-        "Traduzioni in giapponese di poesie tradizionali haiku",
-        "Simboli casuali creati da un algoritmo di crittografia"
+        "Un breve tutorial su come creare un sito web",
+        "Una visita allo zoo davanti al recinto degli elefanti",
+        "Un ragazzo che suona la chitarra elettrica",
+        "Un gatto che gioca con un gomitolo"
       ],
-      "risposta_corretta": "Ricette di sushi scannerizzate da un libro di cucina giapponese"
+      "risposta_corretta": "Una visita allo zoo davanti al recinto degli elefanti"
     },
     {
-      "domanda": "Nel maggio 2010 è stato effettuato il primo acquisto documentato nella storia usando Bitcoin. Che cosa è stato comprato?",
+      "domanda": "Da cosa è stato originariamente creato l'iconico 'codice verde' che scorre a cascata nel film Matrix?",
       "opzioni": [
-        "Una maglietta di marca",
-        "Un computer portatile usato",
-        "Due pizze a domicilio",
-        "Un biglietto aereo per Tokyo"
+        "Da equazioni matematiche relative alla fisica quantistica",
+        "Da ricette di sushi scansionate da un libro di cucina giapponese",
+        "Da coordinate geografiche di tutte le capitali del mondo",
+        "Da righe di codice sorgente del sistema operativo Linux"
       ],
-      "risposta_corretta": "Due pizze a domicilio"
+      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina giapponese"
     },
     {
-      "domanda": "Nel 1989, in seguito a uno scambio commerciale per la fornitura di bibite, quale azienda divenne temporaneamente proprietaria di una delle più grandi flotte militari di sottomarini al mondo?",
+      "domanda": "In termini di larghezza da est a ovest, l'Australia è più grande del diametro di quale tra questi corpi celesti?",
       "opzioni": [
-        "Coca-Cola",
-        "Pepsi",
-        "Red Bull",
-        "Sprite"
+        "La Luna",
+        "Marte",
+        "Ganimede",
+        "Venere"
       ],
-      "risposta_corretta": "Pepsi"
+      "risposta_corretta": "La Luna"
     },
     {
-      "domanda": "Nel regno animale esistono molte curiosità bizzarre. Quale tra questi animali è l'unico noto per produrre feci a forma di cubo perfetto?",
+      "domanda": "Quale tra questi animali è famoso in natura per produrre escrementi di forma perfettamente cubica?",
       "opzioni": [
         "L'ornitorinco",
-        "Il capibara",
-        "Il koala",
-        "Il vombato"
+        "Il bradipo",
+        "Il vombato",
+        "Il capibara"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Quale tra questi alimenti ha la straordinaria proprietà di non andare mai a male, al punto che ne sono stati trovati campioni ancora commestibili nelle tombe degli antichi egizi?",
+      "domanda": "Per quale scopo originale era stato inventato nel 1957 il 'Bubble Wrap' (il celebre imballaggio a bolle d'aria)?",
       "opzioni": [
-        "L'olio d'oliva",
-        "Il sale marino",
-        "Il miele",
-        "Il riso bianco"
+        "Come isolante termico per le tute spaziali della NASA",
+        "Come protezione per le spedizioni di vetro di Murano",
+        "Come carta da parati tridimensionale e lavabile",
+        "Come pavimentazione ammortizzante per palestre"
       ],
-      "risposta_corretta": "Il miele"
+      "risposta_corretta": "Come carta da parati tridimensionale e lavabile"
     },
     {
-      "domanda": "La bambola Barbie è un'icona mondiale della cultura pop fin dal 1959. Ma qual è il suo nome completo ufficiale?",
+      "domanda": "La tecnologia wireless 'Bluetooth' prende il suo nome da una figura storica: chi era?",
       "opzioni": [
-        "Barbara Margaret Smith",
-        "Barbara Ann Montgomery",
-        "Barbara Millicent Roberts",
-        "Barbara Jean Taylor"
+        "Un leggendario pirata inglese del XVII secolo",
+        "Un ingegnere scozzese dell'era industriale",
+        "Un re vichingo del X secolo noto per aver unificato le tribù scandinave",
+        "Un astronomo danese dell'era rinascimentale"
       ],
-      "risposta_corretta": "Barbara Millicent Roberts"
+      "risposta_corretta": "Un re vichingo del X secolo noto per aver unificato le tribù scandinave"
     }
   ]
 }
