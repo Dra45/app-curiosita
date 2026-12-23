@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il soggetto del primissimo video caricato su YouTube nel 2005?",
+      "domanda": "Qual è l'unico animale conosciuto al mondo in grado di produrre feci a forma di cubo perfetto?",
       "opzioni": [
-        "Un breve tutorial su come creare un sito web",
-        "Una visita allo zoo davanti al recinto degli elefanti",
-        "Un ragazzo che suona la chitarra elettrica",
-        "Un gatto che gioca con un gomitolo"
+        "Il Tasso del miele",
+        "Il Vombato",
+        "L'Otorinco",
+        "Il Koala"
       ],
-      "risposta_corretta": "Una visita allo zoo davanti al recinto degli elefanti"
+      "risposta_corretta": "Il Vombato"
     },
     {
-      "domanda": "Da cosa è stato originariamente creato l'iconico 'codice verde' che scorre a cascata nel film Matrix?",
+      "domanda": "Quale animale ha fornito il contributo sonoro principale per creare l'iconico ruggito del T-Rex nel film 'Jurassic Park' del 1993?",
       "opzioni": [
-        "Da equazioni matematiche relative alla fisica quantistica",
-        "Da ricette di sushi scansionate da un libro di cucina giapponese",
-        "Da coordinate geografiche di tutte le capitali del mondo",
-        "Da righe di codice sorgente del sistema operativo Linux"
+        "Una tigre della Siberia",
+        "Un elefantino",
+        "Un alligatore americano",
+        "Un leone marino"
       ],
-      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina giapponese"
+      "risposta_corretta": "Un elefantino"
     },
     {
-      "domanda": "In termini di larghezza da est a ovest, l'Australia è più grande del diametro di quale tra questi corpi celesti?",
+      "domanda": "Qual è stato il primo prodotto in assoluto ad essere scansionato tramite codice a barre alla cassa di un supermercato nel 1974?",
       "opzioni": [
-        "La Luna",
-        "Marte",
-        "Ganimede",
-        "Venere"
+        "Un pacchetto di sigarette",
+        "Una bottiglia di Coca-Cola",
+        "Una scatola di cereali Kellogg's",
+        "Un pacchetto di chewing-gum Wrigley's"
       ],
-      "risposta_corretta": "La Luna"
+      "risposta_corretta": "Un pacchetto di chewing-gum Wrigley's"
     },
     {
-      "domanda": "Quale tra questi animali è famoso in natura per produrre escrementi di forma perfettamente cubica?",
+      "domanda": "In quale di questi Paesi puoi viaggiare senza mai incontrare nemmeno una zanzara, grazie al suo clima e ambiente unico?",
       "opzioni": [
-        "L'ornitorinco",
-        "Il bradipo",
-        "Il vombato",
-        "Il capibara"
+        "Islanda",
+        "Finlandia",
+        "Madagascar",
+        "Nuova Zelanda"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Per quale scopo originale era stato inventato nel 1957 il 'Bubble Wrap' (il celebre imballaggio a bolle d'aria)?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless che tutti usiamo oggi, il 'Bluetooth'?",
       "opzioni": [
-        "Come isolante termico per le tute spaziali della NASA",
-        "Come protezione per le spedizioni di vetro di Murano",
-        "Come carta da parati tridimensionale e lavabile",
-        "Come pavimentazione ammortizzante per palestre"
+        "Da un codice segreto usato dalla marina americana",
+        "Da un tipo di cavo sottomarino di colore blu",
+        "Da un re vichingo del X secolo noto per i suoi denti scuri",
+        "Da una famosa canzone rock degli anni '90"
       ],
-      "risposta_corretta": "Come carta da parati tridimensionale e lavabile"
+      "risposta_corretta": "Da un re vichingo del X secolo noto per i suoi denti scuri"
     },
     {
-      "domanda": "La tecnologia wireless 'Bluetooth' prende il suo nome da una figura storica: chi era?",
+      "domanda": "Per quale scopo originale era stato inventato nel 1957 il celebre materiale con le bolle d'aria noto come Pluriball (Bubble Wrap)?",
       "opzioni": [
-        "Un leggendario pirata inglese del XVII secolo",
-        "Un ingegnere scozzese dell'era industriale",
-        "Un re vichingo del X secolo noto per aver unificato le tribù scandinave",
-        "Un astronomo danese dell'era rinascimentale"
+        "Isolante termico per serre agricole",
+        "Carta da parati tridimensionale e lavabile",
+        "Imbottitura per sedili d'automobile",
+        "Fodera protettiva per caschi militari"
       ],
-      "risposta_corretta": "Un re vichingo del X secolo noto per aver unificato le tribù scandinave"
+      "risposta_corretta": "Carta da parati tridimensionale e lavabile"
     }
   ]
 }
