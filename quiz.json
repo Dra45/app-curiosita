@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è l'unico animale conosciuto al mondo in grado di produrre feci a forma di cubo perfetto?",
+      "domanda": "Nel 2010 è stata effettuata la primissima transazione commerciale usando i Bitcoin. Cosa è stato acquistato?",
       "opzioni": [
-        "Il Tasso del miele",
-        "Il Vombato",
-        "L'Otorinco",
-        "Il Koala"
+        "Due pizze a domicilio",
+        "Una maglietta dei Simpson",
+        "Un libro su Amazon",
+        "Un biglietto aereo"
       ],
-      "risposta_corretta": "Il Vombato"
+      "risposta_corretta": "Due pizze a domicilio"
     },
     {
-      "domanda": "Quale animale ha fornito il contributo sonoro principale per creare l'iconico ruggito del T-Rex nel film 'Jurassic Park' del 1993?",
+      "domanda": "Quale simpatico animale australiano è famoso per essere l'unico al mondo a produrre feci a forma di cubo?",
       "opzioni": [
-        "Una tigre della Siberia",
-        "Un elefantino",
-        "Un alligatore americano",
-        "Un leone marino"
+        "Il vombato",
+        "Il diavolo della Tasmania",
+        "Il koala",
+        "Il dingo"
       ],
-      "risposta_corretta": "Un elefantino"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Qual è stato il primo prodotto in assoluto ad essere scansionato tramite codice a barre alla cassa di un supermercato nel 1974?",
+      "domanda": "Il celebre suono della spada laser nella saga di Star Wars è stato creato unendo il ronzio di un vecchio televisore al rumore di quale oggetto?",
       "opzioni": [
-        "Un pacchetto di sigarette",
-        "Una bottiglia di Coca-Cola",
-        "Una scatola di cereali Kellogg's",
-        "Un pacchetto di chewing-gum Wrigley's"
+        "Un forno a microonde",
+        "Un frullatore da cucina",
+        "Un proiettore cinematografico a pellicola",
+        "Il motore di un'automobile"
       ],
-      "risposta_corretta": "Un pacchetto di chewing-gum Wrigley's"
+      "risposta_corretta": "Un proiettore cinematografico a pellicola"
     },
     {
-      "domanda": "In quale di questi Paesi puoi viaggiare senza mai incontrare nemmeno una zanzara, grazie al suo clima e ambiente unico?",
+      "domanda": "In quale di questi Paesi europei non esistono le zanzare a causa del suo particolare clima ed ecosistema?",
       "opzioni": [
         "Islanda",
         "Finlandia",
-        "Madagascar",
-        "Nuova Zelanda"
+        "Norvegia",
+        "Svizzera"
       ],
       "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless che tutti usiamo oggi, il 'Bluetooth'?",
+      "domanda": "Nel 1989, a seguito di un singolare accordo commerciale con l'Unione Sovietica, quale famosa azienda si ritrovò a possedere per breve tempo la sesta flotta militare più grande del mondo?",
       "opzioni": [
-        "Da un codice segreto usato dalla marina americana",
-        "Da un tipo di cavo sottomarino di colore blu",
-        "Da un re vichingo del X secolo noto per i suoi denti scuri",
-        "Da una famosa canzone rock degli anni '90"
+        "IKEA",
+        "Coca-Cola",
+        "Pepsi",
+        "McDonald's"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo noto per i suoi denti scuri"
+      "risposta_corretta": "Pepsi"
     },
     {
-      "domanda": "Per quale scopo originale era stato inventato nel 1957 il celebre materiale con le bolle d'aria noto come Pluriball (Bubble Wrap)?",
+      "domanda": "Qual è il soggetto del primissimo video in assoluto caricato su YouTube nell'aprile del 2005?",
       "opzioni": [
-        "Isolante termico per serre agricole",
-        "Carta da parati tridimensionale e lavabile",
-        "Imbottitura per sedili d'automobile",
-        "Fodera protettiva per caschi militari"
+        "Un ragazzo su uno skateboard",
+        "Uno dei fondatori allo zoo davanti agli elefanti",
+        "Un test di ripresa in uno studio musicale",
+        "Un gattino che gioca con un gomitolo"
       ],
-      "risposta_corretta": "Carta da parati tridimensionale e lavabile"
+      "risposta_corretta": "Uno dei fondatori allo zoo davanti agli elefanti"
     }
   ]
 }
