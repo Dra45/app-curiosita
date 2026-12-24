@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel 2010 è stata effettuata la primissima transazione commerciale usando i Bitcoin. Cosa è stato acquistato?",
+      "domanda": "Come è stato creato il celebre ronzio della spada laser nei film di Star Wars?",
       "opzioni": [
-        "Due pizze a domicilio",
-        "Una maglietta dei Simpson",
-        "Un libro su Amazon",
-        "Un biglietto aereo"
+        "Agitando un microfono davanti a un condizionatore d'aria",
+        "Registrando il ronzio di un vecchio televisore combinato con un proiettore cinematografico",
+        "Sovrapponendo il suono di un alveare a quello di un flauto traverso",
+        "Campionando l'amplificatore di una chitarra elettrica difettosa"
       ],
-      "risposta_corretta": "Due pizze a domicilio"
+      "risposta_corretta": "Registrando il ronzio di un vecchio televisore combinato con un proiettore cinematografico"
     },
     {
-      "domanda": "Quale simpatico animale australiano è famoso per essere l'unico al mondo a produrre feci a forma di cubo?",
+      "domanda": "Quale simpatico animale australiano è noto per produrre feci a forma di cubo?",
       "opzioni": [
-        "Il vombato",
-        "Il diavolo della Tasmania",
         "Il koala",
-        "Il dingo"
+        "Il quokka",
+        "Il diavolo della Tasmania",
+        "Il vombato"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Il celebre suono della spada laser nella saga di Star Wars è stato creato unendo il ronzio di un vecchio televisore al rumore di quale oggetto?",
+      "domanda": "Qual è stato il primissimo oggetto in assoluto venduto sul sito di e-commerce eBay nel 1995?",
       "opzioni": [
-        "Un forno a microonde",
-        "Un frullatore da cucina",
-        "Un proiettore cinematografico a pellicola",
-        "Il motore di un'automobile"
+        "Un puntatore laser rotto",
+        "Una scheda madre usata",
+        "Un videogioco per la console Atari",
+        "Una figurina rara di baseball"
       ],
-      "risposta_corretta": "Un proiettore cinematografico a pellicola"
+      "risposta_corretta": "Un puntatore laser rotto"
     },
     {
-      "domanda": "In quale di questi Paesi europei non esistono le zanzare a causa del suo particolare clima ed ecosistema?",
+      "domanda": "Se si contano anche tutti i territori d'oltremare, qual è lo Stato al mondo con il maggior numero di fusi orari?",
       "opzioni": [
-        "Islanda",
-        "Finlandia",
-        "Norvegia",
-        "Svizzera"
+        "La Francia",
+        "La Russia",
+        "La Cina",
+        "Gli Stati Uniti"
       ],
-      "risposta_corretta": "Islanda"
+      "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "Nel 1989, a seguito di un singolare accordo commerciale con l'Unione Sovietica, quale famosa azienda si ritrovò a possedere per breve tempo la sesta flotta militare più grande del mondo?",
+      "domanda": "Per quale motivo storico è stata inventata la celebre bevanda Fanta negli anni '40?",
       "opzioni": [
-        "IKEA",
-        "Coca-Cola",
-        "Pepsi",
-        "McDonald's"
+        "Da una ricetta segreta trovata a bordo di un sottomarino affondato",
+        "Per dare energia alle truppe militari al fronte",
+        "Nasce come rimedio farmaceutico contro l'influenza stagionale",
+        "Per sostituire la Coca-Cola in Germania a causa dell'embargo commerciale"
       ],
-      "risposta_corretta": "Pepsi"
+      "risposta_corretta": "Per sostituire la Coca-Cola in Germania a causa dell'embargo commerciale"
     },
     {
-      "domanda": "Qual è il soggetto del primissimo video in assoluto caricato su YouTube nell'aprile del 2005?",
+      "domanda": "Perché provi una sensazione di leggero pizzicore sulla lingua quando mangi l'ananas fresco?",
       "opzioni": [
-        "Un ragazzo su uno skateboard",
-        "Uno dei fondatori allo zoo davanti agli elefanti",
-        "Un test di ripresa in uno studio musicale",
-        "Un gattino che gioca con un gomitolo"
+        "Per la presenza di micro-spine invisibili presenti sulla polpa",
+        "Perché contiene zuccheri che si cristallizzano a contatto con la saliva",
+        "A causa dell'elevata concentrazione di acido citrico puro",
+        "Perché contiene un enzima che scompone le proteine"
       ],
-      "risposta_corretta": "Uno dei fondatori allo zoo davanti agli elefanti"
+      "risposta_corretta": "Perché contiene un enzima che scompone le proteine"
     }
   ]
 }
