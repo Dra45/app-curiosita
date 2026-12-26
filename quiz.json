@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale famoso film d'animazione della Pixar è stato il primo lungometraggio nella storia del cinema a essere interamente realizzato in computer grafica?",
+      "domanda": "Da cosa prende il nome la tecnologia 'Bluetooth', presente su quasi tutti i nostri smartphone?",
       "opzioni": [
-        "A Bug's Life - Megaminimondo",
-        "Toy Story - Il mondo dei giocattoli",
-        "Monsters & Co.",
-        "Alla ricerca di Nemo"
+        "Da un cane da caccia molto famoso",
+        "Da un codice segreto della Seconda Guerra Mondiale",
+        "Da un re vichingo del X secolo",
+        "Da un errore di traduzione di un chip"
       ],
-      "risposta_corretta": "Toy Story - Il mondo dei giocattoli"
+      "risposta_corretta": "Da un re vichingo del X secolo"
     },
     {
-      "domanda": "Quale celebre simbolo è stato introdotto nel 1971 da Ray Tomlinson per distinguere il nome dell'utente da quello della macchina nel primissimo sistema di e-mail?",
+      "domanda": "Come è stato creato l'iconico e terrorizzante ruggito del T-Rex nel film 'Jurassic Park' del 1993?",
       "opzioni": [
-        "Il punto esclamativo (!)",
-        "L'asterisco (*)",
-        "La barra obliqua (/)",
-        "La chiocciola (@)"
+        "Usando esclusivamente sintetizzatori digitali",
+        "Modificando il suono di un motore di motocicletta",
+        "Sovrapponendo i ruggiti di tre leoni maschi",
+        "Registrando un leone marino, un alligatore e un cucciolo di elefante"
       ],
-      "risposta_corretta": "La chiocciola (@)"
+      "risposta_corretta": "Registrando un leone marino, un alligatore e un cucciolo di elefante"
     },
     {
-      "domanda": "Nel regno animale esistono molte particolarità bizzarre: qual è l'unico animale conosciuto al mondo che produce feci a forma di cubo perfetto?",
+      "domanda": "La natura non smette mai di sorprenderci: quale animale è famoso per produrre deiezioni a forma di cubo perfetto?",
       "opzioni": [
-        "Il koala",
         "L'ornitorinco",
-        "Il diavolo della Tasmania",
-        "Il vombato"
+        "Il bradipo",
+        "Il vombato",
+        "Il capibara"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Nel 1932, l'esercito di quale Paese ha combattuto e clamorosamente 'perso' una bizzarra guerra ufficiale contro migliaia di emù che devastavano i campi agricoli?",
+      "domanda": "Sorprendentemente, quale città europea vanta più ponti di Venezia e Amsterdam messe insieme?",
       "opzioni": [
-        "Sudafrica",
-        "Nuova Zelanda",
-        "Canada",
-        "Australia"
+        "Parigi",
+        "Budapest",
+        "Amburgo",
+        "Praga"
       ],
-      "risposta_corretta": "Australia"
+      "risposta_corretta": "Amburgo"
     },
     {
-      "domanda": "In quale Paese europeo si trova il comune che nel 2021 ha cambiato il proprio nome da 'Fucking' a 'Fugging' per porre fine ai continui furti del cartello stradale da parte dei turisti?",
+      "domanda": "Qual era lo scopo originale del celebre gioco da tavolo 'Monopoly' quando fu ideato all'inizio del '900?",
       "opzioni": [
-        "Austria",
-        "Svizzera",
-        "Germania",
-        "Paesi Bassi"
+        "Insegnare ai bambini la matematica finanziaria",
+        "Raccogliere fondi per le ferrovie americane",
+        "Promuovere l'acquisto di case ad Atlantic City",
+        "Dimostrare i pericoli dei monopoli economici"
       ],
-      "risposta_corretta": "Austria"
+      "risposta_corretta": "Dimostrare i pericoli dei monopoli economici"
     },
     {
-      "domanda": "Quando è stata fondata nel 1997, qual era l'attività principale di Netflix molto prima di trasformarsi nella famosa piattaforma di streaming?",
+      "domanda": "Qual è il soggetto del primissimo video caricato nella storia di YouTube nel 2005?",
       "opzioni": [
-        "Lo sviluppo di software per sale cinematografiche",
-        "La vendita di personal computer usati",
-        "La creazione di videogiochi arcade",
-        "Il noleggio di DVD tramite spedizione postale"
+        "Un ragazzo al parco davanti al recinto degli elefanti",
+        "Un gattino che gioca con un gomitolo",
+        "Il chitarrista di una band che fa un assolo",
+        "Una dimostrazione di come montare un computer"
       ],
-      "risposta_corretta": "Il noleggio di DVD tramite spedizione postale"
+      "risposta_corretta": "Un ragazzo al parco davanti al recinto degli elefanti"
     }
   ]
 }
