@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale tra questi simpatici animali australiani è l'unico mammifero noto al mondo a produrre feci di forma cubica?",
+      "domanda": "Quale famoso film d'animazione della Pixar è stato il primo lungometraggio nella storia del cinema a essere interamente realizzato in computer grafica?",
       "opzioni": [
-        "Diavolo della Tasmania",
-        "Koala",
-        "Wombat",
-        "Ornitorinco"
+        "A Bug's Life - Megaminimondo",
+        "Toy Story - Il mondo dei giocattoli",
+        "Monsters & Co.",
+        "Alla ricerca di Nemo"
       ],
-      "risposta_corretta": "Wombat"
+      "risposta_corretta": "Toy Story - Il mondo dei giocattoli"
     },
     {
-      "domanda": "La celebre tecnologia wireless 'Bluetooth' deve il suo nome e il suo logo a un famoso personaggio storico. Chi era?",
+      "domanda": "Quale celebre simbolo è stato introdotto nel 1971 da Ray Tomlinson per distinguere il nome dell'utente da quello della macchina nel primissimo sistema di e-mail?",
       "opzioni": [
-        "Un fisico danese dell'Ottocento",
-        "Un generale dell'Impero Romano",
-        "Un re vichingo del X secolo",
-        "Un pirata inglese del XVII secolo"
+        "Il punto esclamativo (!)",
+        "L'asterisco (*)",
+        "La barra obliqua (/)",
+        "La chiocciola (@)"
       ],
-      "risposta_corretta": "Un re vichingo del X secolo"
+      "risposta_corretta": "La chiocciola (@)"
     },
     {
-      "domanda": "Nel film cult 'The Matrix' (1999), da dove proviene l'iconico codice verde a cascata visibile nella celebre sequenza iniziale?",
+      "domanda": "Nel regno animale esistono molte particolarità bizzarre: qual è l'unico animale conosciuto al mondo che produce feci a forma di cubo perfetto?",
       "opzioni": [
-        "Da ricette di sushi giapponesi digitalizzate",
-        "Da frammenti di poesie in sanscrito",
-        "Da vere righe di codice del sistema MS-DOS",
-        "Da un algoritmo di crittografia della CIA"
+        "Il koala",
+        "L'ornitorinco",
+        "Il diavolo della Tasmania",
+        "Il vombato"
       ],
-      "risposta_corretta": "Da ricette di sushi giapponesi digitalizzate"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Se ti trovassi nel 'Punto Nemo', il punto dell'oceano più lontano da qualsiasi terra emersa, quali sarebbero di norma gli esseri umani più vicini a te?",
+      "domanda": "Nel 1932, l'esercito di quale Paese ha combattuto e clamorosamente 'perso' una bizzarra guerra ufficiale contro migliaia di emù che devastavano i campi agricoli?",
       "opzioni": [
-        "Gli astronauti a bordo della Stazione Spaziale Internazionale",
-        "Gli abitanti delle isole Pitcairn",
-        "I ricercatori di una base scientifica antartica",
-        "I marinai di passaggio sulle rotte commerciali pacifiche"
+        "Sudafrica",
+        "Nuova Zelanda",
+        "Canada",
+        "Australia"
       ],
-      "risposta_corretta": "Gli astronauti a bordo della Stazione Spaziale Internazionale"
+      "risposta_corretta": "Australia"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano fu impiegato in una bizzarra operazione militare ufficiale (con tanto di mitragliatrici) contro l'invasione di quali animali?",
+      "domanda": "In quale Paese europeo si trova il comune che nel 2021 ha cambiato il proprio nome da 'Fucking' a 'Fugging' per porre fine ai continui furti del cartello stradale da parte dei turisti?",
       "opzioni": [
-        "Canguri rossi",
-        "Emu",
-        "Dingo",
-        "Conigli selvatici"
+        "Austria",
+        "Svizzera",
+        "Germania",
+        "Paesi Bassi"
       ],
-      "risposta_corretta": "Emu"
+      "risposta_corretta": "Austria"
     },
     {
-      "domanda": "La parola 'Robot' è stata usata per la prima volta nel 1920 nell'opera teatrale R.U.R. Da quale lingua deriva e cosa significava in origine?",
+      "domanda": "Quando è stata fondata nel 1997, qual era l'attività principale di Netflix molto prima di trasformarsi nella famosa piattaforma di streaming?",
       "opzioni": [
-        "Dal russo, che significa 'compagno metallico'",
-        "Dal ceco, che significa 'lavoro forzato'",
-        "Dal polacco, che significa 'macchina automatica'",
-        "Dal tedesco, che significa 'ingegno'"
+        "Lo sviluppo di software per sale cinematografiche",
+        "La vendita di personal computer usati",
+        "La creazione di videogiochi arcade",
+        "Il noleggio di DVD tramite spedizione postale"
       ],
-      "risposta_corretta": "Dal ceco, che significa 'lavoro forzato'"
+      "risposta_corretta": "Il noleggio di DVD tramite spedizione postale"
     }
   ]
 }
