@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da cosa prende il nome la tecnologia 'Bluetooth', presente su quasi tutti i nostri smartphone?",
+      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Da un cane da caccia molto famoso",
-        "Da un codice segreto della Seconda Guerra Mondiale",
-        "Da un re vichingo del X secolo",
-        "Da un errore di traduzione di un chip"
+        "Dal colore blu del primo prototipo di trasmettitore",
+        "Da un re vichingo noto per il suo dente scuro",
+        "Da un famoso romanzo di fantascienza di Isaac Asimov",
+        "Da un acronimo militare americano degli anni '90"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo"
+      "risposta_corretta": "Da un re vichingo noto per il suo dente scuro"
     },
     {
-      "domanda": "Come è stato creato l'iconico e terrorizzante ruggito del T-Rex nel film 'Jurassic Park' del 1993?",
+      "domanda": "I vombati (wombats), simpatici marsupiali australiani, sono famosi per una caratteristica unica nel regno animale. Quale?",
       "opzioni": [
-        "Usando esclusivamente sintetizzatori digitali",
-        "Modificando il suono di un motore di motocicletta",
-        "Sovrapponendo i ruggiti di tre leoni maschi",
-        "Registrando un leone marino, un alligatore e un cucciolo di elefante"
+        "Cambiano colore della pelliccia in base all'umore",
+        "Producono feci a forma di cubo",
+        "Dormono sempre a testa in giù come i pipistrelli",
+        "Possono trattenere il respiro sott'acqua per 30 minuti"
       ],
-      "risposta_corretta": "Registrando un leone marino, un alligatore e un cucciolo di elefante"
+      "risposta_corretta": "Producono feci a forma di cubo"
     },
     {
-      "domanda": "La natura non smette mai di sorprenderci: quale animale è famoso per produrre deiezioni a forma di cubo perfetto?",
+      "domanda": "Nel film 'Matrix', da cosa è stato creato il celebre codice verde a cascata che scorre sugli schermi?",
       "opzioni": [
-        "L'ornitorinco",
-        "Il bradipo",
-        "Il vombato",
-        "Il capibara"
+        "Da poesie tradizionali giapponesi tradotte in binario",
+        "Da ricette di sushi scansionate da un libro di cucina",
+        "Da un algoritmo crittografico della CIA",
+        "Da stringhe di codice sorgente del primo sistema Linux"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina"
     },
     {
-      "domanda": "Sorprendentemente, quale città europea vanta più ponti di Venezia e Amsterdam messe insieme?",
+      "domanda": "Esiste un punto geografico chiamato 'Punto Nemo'. Qual è la sua particolarità?",
       "opzioni": [
-        "Parigi",
-        "Budapest",
-        "Amburgo",
-        "Praga"
+        "È l'unico luogo della Terra dove non piove mai",
+        "È l'isola più densamente popolata del pianeta",
+        "È la fossa oceanica più profonda mai esplorata",
+        "È il punto dell'oceano più lontano da qualsiasi terra emersa"
       ],
-      "risposta_corretta": "Amburgo"
+      "risposta_corretta": "È il punto dell'oceano più lontano da qualsiasi terra emersa"
     },
     {
-      "domanda": "Qual era lo scopo originale del celebre gioco da tavolo 'Monopoly' quando fu ideato all'inizio del '900?",
+      "domanda": "Nel 1932, l'esercito australiano combatté un'insolita 'guerra' ufficiale contro quale tipo di animale, venendo clamorosamente sconfitto?",
       "opzioni": [
-        "Insegnare ai bambini la matematica finanziaria",
-        "Raccogliere fondi per le ferrovie americane",
-        "Promuovere l'acquisto di case ad Atlantic City",
-        "Dimostrare i pericoli dei monopoli economici"
+        "I dingo",
+        "Gli emù",
+        "I conigli selvatici",
+        "I canguri rossi"
       ],
-      "risposta_corretta": "Dimostrare i pericoli dei monopoli economici"
+      "risposta_corretta": "Gli emù"
     },
     {
-      "domanda": "Qual è il soggetto del primissimo video caricato nella storia di YouTube nel 2005?",
+      "domanda": "Per quale scopo originale fu inventato il Pluriball (la famosa plastica con le bolle d'aria da scoppiare)?",
       "opzioni": [
-        "Un ragazzo al parco davanti al recinto degli elefanti",
-        "Un gattino che gioca con un gomitolo",
-        "Il chitarrista di una band che fa un assolo",
-        "Una dimostrazione di come montare un computer"
+        "Come imballaggio protettivo per trasportare uova",
+        "Come isolante termico per le tute spaziali",
+        "Come carta da parati di design lavabile",
+        "Come galleggiante economico per le reti da pesca"
       ],
-      "risposta_corretta": "Un ragazzo al parco davanti al recinto degli elefanti"
+      "risposta_corretta": "Come carta da parati di design lavabile"
     }
   ]
 }
