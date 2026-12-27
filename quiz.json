@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
+      "domanda": "Quale tra questi animali è famoso per produrre escrementi a forma di cubo perfetto?",
       "opzioni": [
-        "Dal colore blu del primo prototipo di trasmettitore",
-        "Da un re vichingo noto per il suo dente scuro",
-        "Da un famoso romanzo di fantascienza di Isaac Asimov",
-        "Da un acronimo militare americano degli anni '90"
+        "Vombato",
+        "Koala",
+        "Tasso australiano",
+        "Capibara"
       ],
-      "risposta_corretta": "Da un re vichingo noto per il suo dente scuro"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "I vombati (wombats), simpatici marsupiali australiani, sono famosi per una caratteristica unica nel regno animale. Quale?",
+      "domanda": "Nel 1995 è stato acquistato il primo oggetto in assoluto sulla piattaforma Amazon. Di cosa si trattava?",
       "opzioni": [
-        "Cambiano colore della pelliccia in base all'umore",
-        "Producono feci a forma di cubo",
-        "Dormono sempre a testa in giù come i pipistrelli",
-        "Possono trattenere il respiro sott'acqua per 30 minuti"
+        "Un disco in vinile",
+        "Un libro",
+        "Un videogioco",
+        "Una tazza da caffè"
       ],
-      "risposta_corretta": "Producono feci a forma di cubo"
+      "risposta_corretta": "Un libro"
     },
     {
-      "domanda": "Nel film 'Matrix', da cosa è stato creato il celebre codice verde a cascata che scorre sugli schermi?",
+      "domanda": "Nel film 'Jurassic Park', l'iconico e spaventoso ruggito del T-Rex è stato creato combinando i versi di una tigre, un alligatore e quale altro inaspettato animale?",
       "opzioni": [
-        "Da poesie tradizionali giapponesi tradotte in binario",
-        "Da ricette di sushi scansionate da un libro di cucina",
-        "Da un algoritmo crittografico della CIA",
-        "Da stringhe di codice sorgente del primo sistema Linux"
+        "Un cane carlino",
+        "Un delfino",
+        "Un cucciolo di elefante",
+        "Un koala infuriato"
       ],
-      "risposta_corretta": "Da ricette di sushi scansionate da un libro di cucina"
+      "risposta_corretta": "Un cucciolo di elefante"
     },
     {
-      "domanda": "Esiste un punto geografico chiamato 'Punto Nemo'. Qual è la sua particolarità?",
+      "domanda": "In quale tra questi paesi non esistono le zanzare a causa delle sue particolari condizioni climatiche e geologiche?",
       "opzioni": [
-        "È l'unico luogo della Terra dove non piove mai",
-        "È l'isola più densamente popolata del pianeta",
-        "È la fossa oceanica più profonda mai esplorata",
-        "È il punto dell'oceano più lontano da qualsiasi terra emersa"
+        "Islanda",
+        "Nuova Zelanda",
+        "Groenlandia",
+        "Finlandia"
       ],
-      "risposta_corretta": "È il punto dell'oceano più lontano da qualsiasi terra emersa"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano combatté un'insolita 'guerra' ufficiale contro quale tipo di animale, venendo clamorosamente sconfitto?",
+      "domanda": "Nonostante il nome richiami la storia romana, in quale paese è stata inventata la celebre 'Caesar Salad'?",
       "opzioni": [
-        "I dingo",
-        "Gli emù",
-        "I conigli selvatici",
-        "I canguri rossi"
+        "Francia",
+        "Stati Uniti",
+        "Canada",
+        "Messico"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "Messico"
     },
     {
-      "domanda": "Per quale scopo originale fu inventato il Pluriball (la famosa plastica con le bolle d'aria da scoppiare)?",
+      "domanda": "Qual è stato il primissimo videoclip musicale trasmesso dal canale MTV al suo debutto nel 1981?",
       "opzioni": [
-        "Come imballaggio protettivo per trasportare uova",
-        "Come isolante termico per le tute spaziali",
-        "Come carta da parati di design lavabile",
-        "Come galleggiante economico per le reti da pesca"
+        "Bohemian Rhapsody dei Queen",
+        "Video Killed the Radio Star dei Buggles",
+        "Take on Me degli A-ha",
+        "Thriller di Michael Jackson"
       ],
-      "risposta_corretta": "Come carta da parati di design lavabile"
+      "risposta_corretta": "Video Killed the Radio Star dei Buggles"
     }
   ]
 }
