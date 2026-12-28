@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale tra questi animali è famoso in natura per produrre deiezioni a forma di cubo perfetto?",
+      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Koala",
-        "Capibara",
-        "Pangolino",
-        "Vombato"
+        "Da un errore di traduzione di un codice navale americano",
+        "Dal soprannome di un re vichingo del X secolo",
+        "Dal nome del cane del fondatore dell'azienda Ericsson",
+        "Dalla prima trasmissione radiofonica riuscita sott'acqua"
       ],
-      "risposta_corretta": "Vombato"
+      "risposta_corretta": "Dal soprannome di un re vichingo del X secolo"
     },
     {
-      "domanda": "Nel celebre classico d'animazione Disney 'Il Re Leone' (1994), quale leggendario attore ha prestato la sua voce inconfondibile a Mufasa nella versione originale?",
+      "domanda": "Qual è il celebre effetto sonoro usato come 'inside joke' in centinaia di film (da Star Wars a Titanic) ogni volta che un personaggio cade o viene colpito?",
       "opzioni": [
-        "Morgan Freeman",
-        "James Earl Jones",
-        "Samuel L. Jackson",
-        "Denzel Washington"
+        "L'urlo di Wilhelm",
+        "Il ruggito del Leone MGM",
+        "Il fischio del coyote",
+        "L'urlo di Tarzan"
       ],
-      "risposta_corretta": "James Earl Jones"
+      "risposta_corretta": "L'urlo di Wilhelm"
     },
     {
-      "domanda": "Qual è stato il soggetto del primissimo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Quale tra questi animali possiede impronte digitali così simili a quelle umane da poter persino confondere la polizia scientifica?",
       "opzioni": [
-        "Un co-fondatore allo zoo davanti agli elefanti",
-        "Un gatto che suona un pianoforte giocattolo",
-        "Un breve tutorial su come creare un sito web",
-        "L'esibizione di una band musicale in un garage"
+        "Il koala",
+        "Il procione",
+        "Il bradipo",
+        "Lo scimpanzé"
       ],
-      "risposta_corretta": "Un co-fondatore allo zoo davanti agli elefanti"
+      "risposta_corretta": "Il koala"
     },
     {
-      "domanda": "Quale nazione al mondo possiede il maggior numero di fusi orari ufficiali, se si contano anche i suoi territori d'oltremare?",
+      "domanda": "Considerando anche tutti i suoi territori d'oltremare, qual è lo Stato con il maggior numero di fusi orari al mondo?",
       "opzioni": [
-        "Francia",
+        "Regno Unito",
         "Russia",
         "Stati Uniti",
-        "Cina"
+        "Francia"
       ],
       "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Prima di diventare un colosso mondiale dei videogiochi, cosa produceva la Nintendo quando è stata fondata alla fine del XIX secolo?",
+      "domanda": "Prima di diventare una salsa da fast-food, per cosa veniva venduto il Ketchup nell'America degli anni '30 dell'Ottocento?",
       "opzioni": [
-        "Macchine da cucire",
-        "Giocattoli meccanici in legno",
-        "Orologi da tasca",
-        "Carte da gioco tradizionali"
+        "Come lucidante per ottoni e rame",
+        "Come veleno per scacciare gli insetti dai campi",
+        "Come inchiostro economico per i giornali",
+        "Come medicina per curare l'indigestione"
       ],
-      "risposta_corretta": "Carte da gioco tradizionali"
+      "risposta_corretta": "Come medicina per curare l'indigestione"
     },
     {
-      "domanda": "Quale tra questi alimenti ha la straordinaria proprietà di non scadere praticamente mai, tanto da essere stato trovato ancora commestibile nelle tombe degli antichi egizi?",
+      "domanda": "Quale iconico videogioco è stato ideato nel 1984 da un ingegnere sovietico mentre lavorava all'Accademia delle Scienze di Mosca?",
       "opzioni": [
-        "Miele",
-        "Olio d'oliva",
-        "Cioccolato fondente",
-        "Riso basmati"
+        "Tetris",
+        "Space Invaders",
+        "Pac-Man",
+        "Prince of Persia"
       ],
-      "risposta_corretta": "Miele"
+      "risposta_corretta": "Tetris"
     }
   ]
 }
