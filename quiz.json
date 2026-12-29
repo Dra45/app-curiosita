@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primissimo video mai caricato su YouTube nel 2005?",
+      "domanda": "Quale animale è famoso per produrre i suoi escrementi in un'insolita forma perfettamente cubica?",
       "opzioni": [
-        "Il trailer del film Avatar",
-        "Un gatto che suona il pianoforte",
-        "Me at the zoo (Un ragazzo allo zoo)",
-        "Una canzone eseguita alla chitarra"
+        "Platipo",
+        "Vombato",
+        "Koala",
+        "Capibara"
       ],
-      "risposta_corretta": "Me at the zoo (Un ragazzo allo zoo)"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Quale tra questi animali è famoso in tutto il mondo per produrre escrementi a forma di cubo perfetto?",
+      "domanda": "Qual è stato il soggetto del primissimo video mai caricato su YouTube nel lontano 2005?",
       "opzioni": [
-        "Il capibara",
-        "Il vombato",
-        "Il koala",
-        "Il bradipo"
+        "Un gatto che suona la tastiera",
+        "Uno dei fondatori allo zoo davanti agli elefanti",
+        "La recensione di un videogioco",
+        "Un ragazzo su uno skateboard"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Uno dei fondatori allo zoo davanti agli elefanti"
     },
     {
-      "domanda": "Da cosa è stata ispirata l'iconica forma del celebre personaggio dei videogiochi Pac-Man?",
+      "domanda": "Nel film 'Jurassic Park' (1993), quale di questi suoni è stato utilizzato come elemento base per creare l'iconico ruggito del T-Rex?",
       "opzioni": [
-        "Da una ruota di formaggio svizzero",
-        "Da una pizza a cui mancava una fetta",
-        "Dalla luna piena",
-        "Da un biscotto spezzato"
+        "Il barrito di un cucciolo di elefante",
+        "Un ruggito di leone",
+        "L'ululato di un lupo",
+        "Il soffio di un coccodrillo"
       ],
-      "risposta_corretta": "Da una pizza a cui mancava una fetta"
+      "risposta_corretta": "Il barrito di un cucciolo di elefante"
     },
     {
-      "domanda": "In quale di questi Paesi europei è praticamente impossibile venire punti da una zanzara perché questi insetti non vi abitano?",
+      "domanda": "Quale nazione al mondo possiede ufficialmente il maggior numero di fusi orari (considerando anche i territori d'oltremare)?",
       "opzioni": [
-        "Finlandia",
-        "Svizzera",
-        "Islanda",
-        "Irlanda"
+        "Cina",
+        "Russia",
+        "Francia",
+        "Stati Uniti"
       ],
-      "risposta_corretta": "Islanda"
+      "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Da cosa proviene in realtà il celebre codice verde a pioggia che scorre nei titoli di testa del film Matrix?",
+      "domanda": "Il famoso imballaggio a bolle d'aria (Pluriball) è stato inventato nel 1957 per uno scopo del tutto diverso da quello attuale. Quale?",
       "opzioni": [
-        "Da formule matematiche sull'astrofisica della NASA",
-        "Da un codice sorgente del sistema operativo Linux",
-        "Da ricette del sushi scansionate da un libro da cucina",
-        "Da un elenco telefonico di Tokyo"
+        "Come carta da parati lavabile e 3D",
+        "Come isolante termico per tute spaziali",
+        "Come galleggiante per giubbotti salvagente",
+        "Come tappetino economico da ginnastica"
       ],
-      "risposta_corretta": "Da ricette del sushi scansionate da un libro da cucina"
+      "risposta_corretta": "Come carta da parati lavabile e 3D"
     },
     {
-      "domanda": "Il volo commerciale di linea più breve al mondo dura poco meno di due minuti (circa 90 secondi). Dove si trova questa rotta?",
+      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
       "opzioni": [
-        "Tra due atolli delle Maldive",
-        "Tra due isole della Scozia",
-        "Tra due isole delle Hawaii",
-        "Tra due fiordi della Norvegia"
+        "Da un errore di traduzione di un brevetto giapponese",
+        "Da un re vichingo del X secolo famoso per aver unito i popoli",
+        "Dal colore del primo chip prototipo",
+        "Dal titolo di una canzone di successo degli anni '90"
       ],
-      "risposta_corretta": "Tra two isole della Scozia"
+      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito i popoli"
     }
   ]
 }
