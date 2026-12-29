@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
+      "domanda": "Qual è stato il primissimo video mai caricato su YouTube nel 2005?",
       "opzioni": [
-        "Da un errore di traduzione di un codice navale americano",
-        "Dal soprannome di un re vichingo del X secolo",
-        "Dal nome del cane del fondatore dell'azienda Ericsson",
-        "Dalla prima trasmissione radiofonica riuscita sott'acqua"
+        "Il trailer del film Avatar",
+        "Un gatto che suona il pianoforte",
+        "Me at the zoo (Un ragazzo allo zoo)",
+        "Una canzone eseguita alla chitarra"
       ],
-      "risposta_corretta": "Dal soprannome di un re vichingo del X secolo"
+      "risposta_corretta": "Me at the zoo (Un ragazzo allo zoo)"
     },
     {
-      "domanda": "Qual è il celebre effetto sonoro usato come 'inside joke' in centinaia di film (da Star Wars a Titanic) ogni volta che un personaggio cade o viene colpito?",
+      "domanda": "Quale tra questi animali è famoso in tutto il mondo per produrre escrementi a forma di cubo perfetto?",
       "opzioni": [
-        "L'urlo di Wilhelm",
-        "Il ruggito del Leone MGM",
-        "Il fischio del coyote",
-        "L'urlo di Tarzan"
-      ],
-      "risposta_corretta": "L'urlo di Wilhelm"
-    },
-    {
-      "domanda": "Quale tra questi animali possiede impronte digitali così simili a quelle umane da poter persino confondere la polizia scientifica?",
-      "opzioni": [
+        "Il capibara",
+        "Il vombato",
         "Il koala",
-        "Il procione",
-        "Il bradipo",
-        "Lo scimpanzé"
+        "Il bradipo"
       ],
-      "risposta_corretta": "Il koala"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Considerando anche tutti i suoi territori d'oltremare, qual è lo Stato con il maggior numero di fusi orari al mondo?",
+      "domanda": "Da cosa è stata ispirata l'iconica forma del celebre personaggio dei videogiochi Pac-Man?",
       "opzioni": [
-        "Regno Unito",
-        "Russia",
-        "Stati Uniti",
-        "Francia"
+        "Da una ruota di formaggio svizzero",
+        "Da una pizza a cui mancava una fetta",
+        "Dalla luna piena",
+        "Da un biscotto spezzato"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "Da una pizza a cui mancava una fetta"
     },
     {
-      "domanda": "Prima di diventare una salsa da fast-food, per cosa veniva venduto il Ketchup nell'America degli anni '30 dell'Ottocento?",
+      "domanda": "In quale di questi Paesi europei è praticamente impossibile venire punti da una zanzara perché questi insetti non vi abitano?",
       "opzioni": [
-        "Come lucidante per ottoni e rame",
-        "Come veleno per scacciare gli insetti dai campi",
-        "Come inchiostro economico per i giornali",
-        "Come medicina per curare l'indigestione"
+        "Finlandia",
+        "Svizzera",
+        "Islanda",
+        "Irlanda"
       ],
-      "risposta_corretta": "Come medicina per curare l'indigestione"
+      "risposta_corretta": "Islanda"
     },
     {
-      "domanda": "Quale iconico videogioco è stato ideato nel 1984 da un ingegnere sovietico mentre lavorava all'Accademia delle Scienze di Mosca?",
+      "domanda": "Da cosa proviene in realtà il celebre codice verde a pioggia che scorre nei titoli di testa del film Matrix?",
       "opzioni": [
-        "Tetris",
-        "Space Invaders",
-        "Pac-Man",
-        "Prince of Persia"
+        "Da formule matematiche sull'astrofisica della NASA",
+        "Da un codice sorgente del sistema operativo Linux",
+        "Da ricette del sushi scansionate da un libro da cucina",
+        "Da un elenco telefonico di Tokyo"
       ],
-      "risposta_corretta": "Tetris"
+      "risposta_corretta": "Da ricette del sushi scansionate da un libro da cucina"
+    },
+    {
+      "domanda": "Il volo commerciale di linea più breve al mondo dura poco meno di due minuti (circa 90 secondi). Dove si trova questa rotta?",
+      "opzioni": [
+        "Tra due atolli delle Maldive",
+        "Tra due isole della Scozia",
+        "Tra due isole delle Hawaii",
+        "Tra due fiordi della Norvegia"
+      ],
+      "risposta_corretta": "Tra two isole della Scozia"
     }
   ]
 }
