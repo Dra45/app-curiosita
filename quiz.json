@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale animale è famoso per produrre i suoi escrementi in un'insolita forma perfettamente cubica?",
+      "domanda": "Quale animale, nativo dell'Australia, è famoso per produrre feci dalla singolare forma a cubo?",
       "opzioni": [
-        "Platipo",
+        "Capibara",
+        "Diavolo della Tasmania",
         "Vombato",
-        "Koala",
-        "Capibara"
+        "Koala"
       ],
       "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Qual è stato il soggetto del primissimo video mai caricato su YouTube nel lontano 2005?",
+      "domanda": "Nel 2010 è avvenuta la prima transazione reale della storia utilizzando i Bitcoin. Che cosa fu acquistato?",
       "opzioni": [
-        "Un gatto che suona la tastiera",
-        "Uno dei fondatori allo zoo davanti agli elefanti",
-        "La recensione di un videogioco",
-        "Un ragazzo su uno skateboard"
+        "Un paio di scarpe",
+        "Due pizze",
+        "Un videogioco",
+        "Un biglietto aereo"
       ],
-      "risposta_corretta": "Uno dei fondatori allo zoo davanti agli elefanti"
+      "risposta_corretta": "Due pizze"
     },
     {
-      "domanda": "Nel film 'Jurassic Park' (1993), quale di questi suoni è stato utilizzato come elemento base per creare l'iconico ruggito del T-Rex?",
+      "domanda": "Il terrorizzante ruggito del T-Rex nel film 'Jurassic Park' (1993) è stato creato mixando vari suoni. Da quale animale proviene l'elemento principale?",
       "opzioni": [
-        "Il barrito di un cucciolo di elefante",
-        "Un ruggito di leone",
-        "L'ululato di un lupo",
-        "Il soffio di un coccodrillo"
+        "Un alligatore",
+        "Un leone marino",
+        "Un cucciolo di elefante",
+        "Un orso grizzly"
       ],
-      "risposta_corretta": "Il barrito di un cucciolo di elefante"
+      "risposta_corretta": "Un cucciolo di elefante"
     },
     {
-      "domanda": "Quale nazione al mondo possiede ufficialmente il maggior numero di fusi orari (considerando anche i territori d'oltremare)?",
+      "domanda": "Considerando anche tutti i suoi territori d'oltremare, quale nazione al mondo possiede il maggior numero di fusi orari differenti?",
       "opzioni": [
+        "Stati Uniti",
         "Cina",
-        "Russia",
         "Francia",
-        "Stati Uniti"
+        "Russia"
       ],
       "risposta_corretta": "Francia"
     },
     {
-      "domanda": "Il famoso imballaggio a bolle d'aria (Pluriball) è stato inventato nel 1957 per uno scopo del tutto diverso da quello attuale. Quale?",
+      "domanda": "Nel 1932, l'esercito australiano ingaggiò una bizzarra e infruttuosa 'guerra' ufficiale contro quale animale per fermarne l'invasione nei campi coltivati?",
       "opzioni": [
-        "Come carta da parati lavabile e 3D",
-        "Come isolante termico per tute spaziali",
-        "Come galleggiante per giubbotti salvagente",
-        "Come tappetino economico da ginnastica"
+        "Gli emù",
+        "I conigli",
+        "I dingo",
+        "I canguri"
       ],
-      "risposta_corretta": "Come carta da parati lavabile e 3D"
+      "risposta_corretta": "Gli emù"
     },
     {
-      "domanda": "Da dove deriva il nome della celebre tecnologia wireless 'Bluetooth'?",
+      "domanda": "La tecnologia 'Bluetooth' deve il suo nome al re vichingo Harald Bluetooth. Perché gli ingegneri hanno scelto proprio lui?",
       "opzioni": [
-        "Da un errore di traduzione di un brevetto giapponese",
-        "Da un re vichingo del X secolo famoso per aver unito i popoli",
-        "Dal colore del primo chip prototipo",
-        "Dal titolo di una canzone di successo degli anni '90"
+        "Perché in battaglia indossava sempre un elmo di colore blu",
+        "Perché era noto per essere un grande consumatore di mirtilli",
+        "Perché usava segnali di fumo blu per comunicare a distanza",
+        "Perché ha unificato la Scandinavia, come il Bluetooth unisce i dispositivi"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito i popoli"
+      "risposta_corretta": "Perché ha unificato la Scandinavia, come il Bluetooth unisce i dispositivi"
     }
   ]
 }
