@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Quale animale, nativo dell'Australia, è famoso per produrre feci dalla singolare forma a cubo?",
+      "domanda": "Nel 2005 è stato caricato il primissimo video nella storia di YouTube: di cosa parlava?",
       "opzioni": [
-        "Capibara",
-        "Diavolo della Tasmania",
-        "Vombato",
-        "Koala"
+        "Un ragazzo che suona la chitarra",
+        "Un gatto che gioca con un gomitolo",
+        "Un ragazzo al bioparco davanti agli elefanti",
+        "Una recensione del primo iPod"
       ],
-      "risposta_corretta": "Vombato"
+      "risposta_corretta": "Un ragazzo al bioparco davanti agli elefanti"
     },
     {
-      "domanda": "Nel 2010 è avvenuta la prima transazione reale della storia utilizzando i Bitcoin. Che cosa fu acquistato?",
+      "domanda": "Qual è l'unico animale conosciuto al mondo in grado di produrre feci di forma perfettamente cubica?",
       "opzioni": [
-        "Un paio di scarpe",
-        "Due pizze",
-        "Un videogioco",
-        "Un biglietto aereo"
+        "Il koala",
+        "Il vombato",
+        "Il diavolo della Tasmania",
+        "L'ornitorinco"
       ],
-      "risposta_corretta": "Due pizze"
+      "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Il terrorizzante ruggito del T-Rex nel film 'Jurassic Park' (1993) è stato creato mixando vari suoni. Da quale animale proviene l'elemento principale?",
+      "domanda": "La celebre pioggia di codice verde a cascata all'inizio del film 'Matrix' è composta in realtà da cosa?",
       "opzioni": [
-        "Un alligatore",
-        "Un leone marino",
-        "Un cucciolo di elefante",
-        "Un orso grizzly"
+        "Poesie d'amore scritte in alfabeto alieno",
+        "Ricette di sushi giapponese scansionate",
+        "Frammenti di codice del sistema operativo MS-DOS",
+        "Coordinate geografiche dei set del film"
       ],
-      "risposta_corretta": "Un cucciolo di elefante"
+      "risposta_corretta": "Ricette di sushi giapponese scansionate"
     },
     {
-      "domanda": "Considerando anche tutti i suoi territori d'oltremare, quale nazione al mondo possiede il maggior numero di fusi orari differenti?",
+      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro e costoso che le persone ricche lo affittavano per una sera solo per sfoggiarlo ai party?",
       "opzioni": [
-        "Stati Uniti",
-        "Cina",
-        "Francia",
-        "Russia"
+        "Il mango",
+        "L'ananas",
+        "Il frutto della passione",
+        "La banana"
       ],
-      "risposta_corretta": "Francia"
+      "risposta_corretta": "L'ananas"
     },
     {
-      "domanda": "Nel 1932, l'esercito australiano ingaggiò una bizzarra e infruttuosa 'guerra' ufficiale contro quale animale per fermarne l'invasione nei campi coltivati?",
+      "domanda": "Quale Paese al mondo possiede il maggior numero di fusi orari ufficiali (12), superando persino la Russia e gli Stati Uniti grazie ai suoi territori d'oltremare?",
       "opzioni": [
-        "Gli emù",
-        "I conigli",
-        "I dingo",
-        "I canguri"
+        "La Russia",
+        "L'Australia",
+        "La Francia",
+        "Il Regno Unito"
       ],
-      "risposta_corretta": "Gli emù"
+      "risposta_corretta": "La Francia"
     },
     {
-      "domanda": "La tecnologia 'Bluetooth' deve il suo nome al re vichingo Harald Bluetooth. Perché gli ingegneri hanno scelto proprio lui?",
+      "domanda": "Prima di diventare il colosso dei videogiochi che tutti conosciamo, con quale prodotto iniziò la sua attività la Nintendo nel 1889?",
       "opzioni": [
-        "Perché in battaglia indossava sempre un elmo di colore blu",
-        "Perché era noto per essere un grande consumatore di mirtilli",
-        "Perché usava segnali di fumo blu per comunicare a distanza",
-        "Perché ha unificato la Scandinavia, come il Bluetooth unisce i dispositivi"
+        "Scatole musicali",
+        "Giocattoli in legno",
+        "Orologi da tasca",
+        "Carte da gioco tradizionali"
       ],
-      "risposta_corretta": "Perché ha unificato la Scandinavia, come il Bluetooth unisce i dispositivi"
+      "risposta_corretta": "Carte da gioco tradizionali"
     }
   ]
 }
