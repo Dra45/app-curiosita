@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è il titolo del primissimo video in assoluto caricato su YouTube nel 2005?",
+      "domanda": "Da dove deriva il nome della tecnologia wireless \"Bluetooth\"?",
       "opzioni": [
-        "Hello World!",
-        "Charlie bit my finger",
-        "Keyboard Cat",
-        "Me at the zoo"
+        "Da un acronimo inventato dagli ingegneri della Nokia",
+        "Da un re vichingo del X secolo famoso per aver unito diverse tribù",
+        "Dal soprannome del cane del fondatore di Intel",
+        "Dal colore del cavo di connessione dei primi prototipi"
       ],
-      "risposta_corretta": "Me at the zoo"
+      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito diverse tribù"
     },
     {
-      "domanda": "Quale animale australiano è noto per essere l'unico al mondo a produrre deiezioni a forma di cubo?",
+      "domanda": "Come è stato creato l'iconico e spaventoso ruggito del T-Rex nel film cult \"Jurassic Park\" (1993)?",
+      "opzioni": [
+        "Miscelando i versi di un cucciolo d'elefante, una tigre e un alligatore",
+        "Modificando al computer il verso di un leone marino",
+        "Registrando il rumore di una motosega al rallentatore",
+        "Campionando le urla del regista Steven Spielberg"
+      ],
+      "risposta_corretta": "Miscelando i versi di un cucciolo d'elefante, una tigre e un alligatore"
+    },
+    {
+      "domanda": "Quale tra questi animali è l'unico al mondo a produrre feci di forma cubica?",
       "opzioni": [
         "L'ornitorinco",
-        "Il vombato",
-        "Il diavolo della Tasmania",
-        "Il koala"
+        "Il camaleonte pantera",
+        "Il capibara",
+        "Il vombato"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "Come si chiama l'iconico effetto sonoro di un urlo inserito come 'inside joke' in oltre 400 film, da Star Wars a Il Signore degli Anelli?",
+      "domanda": "Nel 1866, l'esercito del Liechtenstein partecipò a una guerra inviando 80 soldati al fronte. Quanti soldati tornarono a casa alla fine del conflitto?",
       "opzioni": [
-        "L'urlo di Hollywood",
-        "L'urlo di Wilhelm",
-        "L'urlo di Spielberg",
-        "Il grido di Tarzan"
+        "40 soldati, a causa di un'epidemia",
+        "81 soldati, perché strinsero amicizia con un ufficiale austriaco",
+        "80 soldati, nessuno morì",
+        "0 soldati, si arresero subito"
       ],
-      "risposta_corretta": "L'urlo di Wilhelm"
+      "risposta_corretta": "81 soldati, perché strinsero amicizia con un ufficiale austriaco"
     },
     {
-      "domanda": "Quale tra queste nazioni detiene il record mondiale per il maggior numero di isole sul suo territorio (oltre 260.000)?",
+      "domanda": "Qual è il paese più grande del mondo a non avere neanche un fiume naturale permanente?",
       "opzioni": [
-        "Svezia",
-        "Indonesia",
-        "Filippine",
-        "Canada"
-      ],
-      "risposta_corretta": "Svezia"
-    },
-    {
-      "domanda": "In quale Paese è stata inventata nel 1962 la famosa e controversa 'Pizza Hawaiana' a base di ananas e prosciutto?",
-      "opzioni": [
-        "Germania",
-        "Stati Uniti",
+        "Mongolia",
+        "Arabia Saudita",
         "Australia",
-        "Canada"
+        "Egitto"
+      ],
+      "risposta_corretta": "Arabia Saudita"
+    },
+    {
+      "domanda": "In quale paese è stata inventata la celebre (e discussa) \"Pizza Hawaiana\" con prosciutto e ananas?",
+      "opzioni": [
+        "Regno Unito",
+        "Australia",
+        "Canada",
+        "Stati Uniti (nelle isole Hawaii)"
       ],
       "risposta_corretta": "Canada"
-    },
-    {
-      "domanda": "Nel 2018 SpaceX ha lanciato un'automobile personale nello spazio a bordo del razzo Falcon Heavy. Di quale modello si trattava?",
-      "opzioni": [
-        "Ford Mustang",
-        "Chevrolet Corvette",
-        "DeLorean DMC-12",
-        "Tesla Roadster"
-      ],
-      "risposta_corretta": "Tesla Roadster"
     }
   ]
 }
