@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Nel 2005 è stato caricato il primissimo video nella storia di YouTube: di cosa parlava?",
+      "domanda": "Qual è il titolo del primissimo video in assoluto caricato su YouTube nel 2005?",
       "opzioni": [
-        "Un ragazzo che suona la chitarra",
-        "Un gatto che gioca con un gomitolo",
-        "Un ragazzo al bioparco davanti agli elefanti",
-        "Una recensione del primo iPod"
+        "Hello World!",
+        "Charlie bit my finger",
+        "Keyboard Cat",
+        "Me at the zoo"
       ],
-      "risposta_corretta": "Un ragazzo al bioparco davanti agli elefanti"
+      "risposta_corretta": "Me at the zoo"
     },
     {
-      "domanda": "Qual è l'unico animale conosciuto al mondo in grado di produrre feci di forma perfettamente cubica?",
+      "domanda": "Quale animale australiano è noto per essere l'unico al mondo a produrre deiezioni a forma di cubo?",
       "opzioni": [
-        "Il koala",
+        "L'ornitorinco",
         "Il vombato",
         "Il diavolo della Tasmania",
-        "L'ornitorinco"
+        "Il koala"
       ],
       "risposta_corretta": "Il vombato"
     },
     {
-      "domanda": "La celebre pioggia di codice verde a cascata all'inizio del film 'Matrix' è composta in realtà da cosa?",
+      "domanda": "Come si chiama l'iconico effetto sonoro di un urlo inserito come 'inside joke' in oltre 400 film, da Star Wars a Il Signore degli Anelli?",
       "opzioni": [
-        "Poesie d'amore scritte in alfabeto alieno",
-        "Ricette di sushi giapponese scansionate",
-        "Frammenti di codice del sistema operativo MS-DOS",
-        "Coordinate geografiche dei set del film"
+        "L'urlo di Hollywood",
+        "L'urlo di Wilhelm",
+        "L'urlo di Spielberg",
+        "Il grido di Tarzan"
       ],
-      "risposta_corretta": "Ricette di sushi giapponese scansionate"
+      "risposta_corretta": "L'urlo di Wilhelm"
     },
     {
-      "domanda": "Nel XVIII secolo in Europa, quale frutto era così raro e costoso che le persone ricche lo affittavano per una sera solo per sfoggiarlo ai party?",
+      "domanda": "Quale tra queste nazioni detiene il record mondiale per il maggior numero di isole sul suo territorio (oltre 260.000)?",
       "opzioni": [
-        "Il mango",
-        "L'ananas",
-        "Il frutto della passione",
-        "La banana"
+        "Svezia",
+        "Indonesia",
+        "Filippine",
+        "Canada"
       ],
-      "risposta_corretta": "L'ananas"
+      "risposta_corretta": "Svezia"
     },
     {
-      "domanda": "Quale Paese al mondo possiede il maggior numero di fusi orari ufficiali (12), superando persino la Russia e gli Stati Uniti grazie ai suoi territori d'oltremare?",
+      "domanda": "In quale Paese è stata inventata nel 1962 la famosa e controversa 'Pizza Hawaiana' a base di ananas e prosciutto?",
       "opzioni": [
-        "La Russia",
-        "L'Australia",
-        "La Francia",
-        "Il Regno Unito"
+        "Germania",
+        "Stati Uniti",
+        "Australia",
+        "Canada"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Canada"
     },
     {
-      "domanda": "Prima di diventare il colosso dei videogiochi che tutti conosciamo, con quale prodotto iniziò la sua attività la Nintendo nel 1889?",
+      "domanda": "Nel 2018 SpaceX ha lanciato un'automobile personale nello spazio a bordo del razzo Falcon Heavy. Di quale modello si trattava?",
       "opzioni": [
-        "Scatole musicali",
-        "Giocattoli in legno",
-        "Orologi da tasca",
-        "Carte da gioco tradizionali"
+        "Ford Mustang",
+        "Chevrolet Corvette",
+        "DeLorean DMC-12",
+        "Tesla Roadster"
       ],
-      "risposta_corretta": "Carte da gioco tradizionali"
+      "risposta_corretta": "Tesla Roadster"
     }
   ]
 }
