@@ -738,5 +738,15 @@
       "1991 - L'Unione Sovietica viene ufficialmente dissolta con l'ammainamento della bandiera dal Cremlino.",
       "1999 - Boris El'cin si dimette da presidente della Russia, lasciando la carica ad interim a Vladimir Putin."
     ]
+  },
+  "01-01": {
+    "santo": "Maria Santissima Madre di Dio, solennità liturgica della Chiesa cattolica che celebra la maternità divina della Vergine nell'ottavo giorno dopo il Natale.",
+    "ricorrenze": "Capodanno (Primo giorno dell'anno nel calendario gregoriano); Giornata Mondiale della Pace.",
+    "storia": [
+      "45 a.C. - Entra ufficialmente in vigore il calendario giuliano promulgato da Giulio Cesare",
+      "1801 - L'astronomo italiano Giuseppe Piazzi scopre Cerere, il primo asteroide e pianeta nano individuato dall'uomo",
+      "1948 - Entra in vigore la Costituzione della Repubblica Italiana",
+      "1999 - Viene introdotto l'Euro come moneta contabile nei mercati finanziari di undici Paesi dell'Unione Europea"
+    ]
   }
 }
