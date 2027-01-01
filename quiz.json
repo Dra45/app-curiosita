@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Da dove deriva il nome della tecnologia wireless \"Bluetooth\"?",
+      "domanda": "Qual è stato il primo bene fisico acquistato nella storia utilizzando Bitcoin nel 2010?",
       "opzioni": [
-        "Da un acronimo inventato dagli ingegneri della Nokia",
-        "Da un re vichingo del X secolo famoso per aver unito diverse tribù",
-        "Dal soprannome del cane del fondatore di Intel",
-        "Dal colore del cavo di connessione dei primi prototipi"
+        "Due pizze",
+        "Una maglietta dei Simpson",
+        "Un paio di scarpe da ginnastica",
+        "Un biglietto del cinema"
       ],
-      "risposta_corretta": "Da un re vichingo del X secolo famoso per aver unito diverse tribù"
+      "risposta_corretta": "Due pizze"
     },
     {
-      "domanda": "Come è stato creato l'iconico e spaventoso ruggito del T-Rex nel film cult \"Jurassic Park\" (1993)?",
+      "domanda": "Quale celebre effetto sonoro, nato nel 1951, è stato riutilizzato in centinaia di film (da Star Wars a Indiana Jones) ogni volta che un personaggio cade o viene colpito?",
       "opzioni": [
-        "Miscelando i versi di un cucciolo d'elefante, una tigre e un alligatore",
-        "Modificando al computer il verso di un leone marino",
-        "Registrando il rumore di una motosega al rallentatore",
-        "Campionando le urla del regista Steven Spielberg"
+        "L'Urlo del Tarzan",
+        "Il Sospiro di Howard",
+        "Il Ruggito del Leone",
+        "Il Grido di Wilhelm"
       ],
-      "risposta_corretta": "Miscelando i versi di un cucciolo d'elefante, una tigre e un alligatore"
+      "risposta_corretta": "Il Grido di Wilhelm"
     },
     {
-      "domanda": "Quale tra questi animali è l'unico al mondo a produrre feci di forma cubica?",
+      "domanda": "Quale tra questi animali ha l'adorabile abitudine di tenersi per 'mano' mentre dorme in acqua per evitare di andare alla deriva?",
       "opzioni": [
-        "L'ornitorinco",
-        "Il camaleonte pantera",
-        "Il capibara",
-        "Il vombato"
+        "I pinguini imperatore",
+        "Le lontre marine",
+        "I delfini",
+        "I bradipi"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Le lontre marine"
     },
     {
-      "domanda": "Nel 1866, l'esercito del Liechtenstein partecipò a una guerra inviando 80 soldati al fronte. Quanti soldati tornarono a casa alla fine del conflitto?",
+      "domanda": "Nel 1932, l'esercito australiano combatté un'insolita 'guerra' ufficiale contro una prolifica specie di volatili... e perse! Di quali uccelli si trattava?",
       "opzioni": [
-        "40 soldati, a causa di un'epidemia",
-        "81 soldati, perché strinsero amicizia con un ufficiale austriaco",
-        "80 soldati, nessuno morì",
-        "0 soldati, si arresero subito"
+        "Gli struzzi",
+        "Gli emù",
+        "I pappagalli Kakapo",
+        "I pellicani"
       ],
-      "risposta_corretta": "81 soldati, perché strinsero amicizia con un ufficiale austriaco"
+      "risposta_corretta": "Gli emù"
     },
     {
-      "domanda": "Qual è il paese più grande del mondo a non avere neanche un fiume naturale permanente?",
+      "domanda": "Quale nazione insulare dell'Oceano Pacifico è la prima al mondo a festeggiare il Capodanno ad ogni scatto di mezzanotte?",
       "opzioni": [
-        "Mongolia",
-        "Arabia Saudita",
-        "Australia",
-        "Egitto"
+        "Hawaii",
+        "Kiribati",
+        "Fiji",
+        "Nuova Zelanda"
       ],
-      "risposta_corretta": "Arabia Saudita"
+      "risposta_corretta": "Kiribati"
     },
     {
-      "domanda": "In quale paese è stata inventata la celebre (e discussa) \"Pizza Hawaiana\" con prosciutto e ananas?",
+      "domanda": "Quale iconico personaggio dei videogiochi era originariamente chiamato 'Jumpman' al suo debutto nel 1981?",
       "opzioni": [
-        "Regno Unito",
-        "Australia",
-        "Canada",
-        "Stati Uniti (nelle isole Hawaii)"
+        "Mario",
+        "Mega Man",
+        "Sonic",
+        "Pac-Man"
       ],
-      "risposta_corretta": "Canada"
+      "risposta_corretta": "Mario"
     }
   ]
 }
