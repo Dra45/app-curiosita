@@ -1,64 +1,64 @@
 {
   "domande": [
     {
-      "domanda": "Qual è stato il primissimo video mai caricato su YouTube nel lontano 2005?",
+      "domanda": "Nel famoso film 'Matrix' (1999), da dove proviene in realtà il codice verde che scende a cascata sullo schermo?",
       "opzioni": [
-        "Me at the zoo (Io allo zoo)",
-        "Un gatto che suona il pianoforte",
-        "Un videoclip musicale dei Coldplay",
-        "Un trailer cinematografico"
+        "Da righe di codice sorgente in C++",
+        "Da ricette di sushi scanned da un libro di cucina giapponese",
+        "Da equazioni di fisica quantistica",
+        "Da estratti criptati del Codice da Vinci"
       ],
-      "risposta_corretta": "Me at the zoo (Io allo zoo)"
+      "risposta_corretta": "Da ricette di sushi scanned da un libro di cucina giapponese"
     },
     {
-      "domanda": "Quale tra questi animali è famoso per produrre escrementi a forma perfettamente cubica?",
+      "domanda": "Quale tra questi animali è l'unico al mondo noto per produrre feci di forma perfettamente cubica?",
       "opzioni": [
-        "Il vombato",
-        "Il bradipo",
-        "L'ornitorinco",
-        "Il koala"
+        "Capibara",
+        "Tasso",
+        "Koala",
+        "Vombato"
       ],
-      "risposta_corretta": "Il vombato"
+      "risposta_corretta": "Vombato"
     },
     {
-      "domanda": "Il mitico ruggito del T-Rex nel film 'Jurassic Park' (1993) è stato creato mixando vari animali: qual era la voce principale?",
+      "domanda": "Da dove prende il nome la famosa tecnologia di connessione wireless 'Bluetooth'?",
       "opzioni": [
-        "Un cucciolo di elefante",
-        "Una tigre del Bengala",
-        "Un leone marino",
-        "Un alligatore americano"
+        "Da un antico re vichingo danese",
+        "Da un acronimo di telecomunicazioni militari",
+        "Dal soprannome d'infanzia del suo creatore",
+        "Da un errore di traduzione dal svedese all'inglese"
       ],
-      "risposta_corretta": "Un cucciolo di elefante"
+      "risposta_corretta": "Da un antico re vichingo danese"
     },
     {
-      "domanda": "Nel 1932 l'esercito australiano combatté una bizzarra 'guerra' ufficiale contro quale specie animale, finendo per perdere?",
+      "domanda": "Qual è l'unico stato al mondo ad estendersi contemporaneamente in tutti e quattro gli emisferi (Nord, Sud, Est e Ovest)?",
       "opzioni": [
-        "Dromedari",
-        "Dingo",
-        "Canguri",
-        "Emù"
+        "Filippine",
+        "Indonesia",
+        "Madagascar",
+        "Kiribati"
       ],
-      "risposta_corretta": "Emù"
+      "risposta_corretta": "Kiribati"
     },
     {
-      "domanda": "Quale nazione al mondo possiede il maggior numero di fusi orari in assoluto, contando anche i suoi territori d'oltremare?",
+      "domanda": "Per quale motivo pratico il pane tradizionale è stato vietato a bordo delle missioni spaziali della NASA?",
       "opzioni": [
-        "La Russia",
-        "La Cina",
-        "Gli Stati Uniti",
-        "La Francia"
+        "Perché provoca un'eccessiva fermentazione intestinale negli astronauti",
+        "Perché le briciole fluttuanti possono essere inalate o danneggiare i pannelli elettrici",
+        "Perché scade troppo rapidamente in assenza di gravità",
+        "Perché occupa troppo volume all'interno delle navicelle"
       ],
-      "risposta_corretta": "La Francia"
+      "risposta_corretta": "Perché le briciole fluttuanti possono essere inalate o danneggiare i pannelli elettrici"
     },
     {
-      "domanda": "In quale paese è stata inventata negli anni '60 la celebre (e discussa) pizza con l'ananas, nota come 'Hawaiana'?",
+      "domanda": "Qual è stato il primo video musicale nella storia di YouTube a superare la soglia del miliardo di visualizzazioni?",
       "opzioni": [
-        "Stati Uniti",
-        "Regno Unito",
-        "Canada",
-        "Australia"
+        "See You Again - Wiz Khalifa",
+        "Gangnam Style - PSY",
+        "Baby Shark Dance",
+        "Despacito - Luis Fonsi"
       ],
-      "risposta_corretta": "Canada"
+      "risposta_corretta": "Gangnam Style - PSY"
     }
   ]
 }
